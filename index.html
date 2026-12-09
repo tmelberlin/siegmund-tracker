@@ -35,6 +35,9 @@
   @media (max-width:640px){ .two{ grid-template-columns:1fr; } }
   ul { margin:6px 0 0; padding-left:18px; } li { margin-bottom:4px; }
   .empty { color:var(--muted); font-style:italic; }
+  .btn { display:inline-block; margin:6px 0; padding:6px 14px; border-radius:99px; border:1px solid var(--accent); color:var(--accent); text-decoration:none; font-size:.9rem; }
+  .b-markiert{color:var(--warn)}
+  #news .card { padding:10px 14px; }
   footer { margin-top:40px; color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); padding-top:12px; }
 </style>
 </head>
@@ -55,6 +58,15 @@
   <div class="filters" id="filters"></div>
   <div id="eintraege"></div>
 
+  <h2>Neueste Meldungen (automatisch gesammelt)</h2>
+  <div class="card">
+    <p class="small" id="newsStand"></p>
+    <p class="small">Nur Schlagzeilen mit Link, automatisch gesammelt und nicht von mir geprüft. Markierte Einträge enthalten Stichwörter wie Erlass, Kabinett oder Staatsvertrag.</p>
+    <a class="btn" id="updateBtn" href="https://github.com/tmelberlin/siegmund-tracker/actions/workflows/update.yml" target="_blank" rel="noopener">Jetzt aktualisieren</a>
+    <span class="small"> Öffnet GitHub, dort auf „Run workflow“ klicken. Nach etwa 1–2 Minuten die Seite neu laden.</span>
+  </div>
+  <div id="news"></div>
+
   <h2>Was geht per Erlass, was braucht den Landtag?</h2>
   <div class="two">
     <div class="card"><div class="name">Ohne Landtag möglich</div><ul id="ohne"></ul></div>
@@ -69,6 +81,7 @@
 </div>
 
 <script src="data.js"></script>
+<script src="news.js"></script>
 <script>
 (function () {
   var D = window.DATA;
@@ -128,6 +141,20 @@
   D.befugnisse.ohneLandtag.forEach(function (t) { document.getElementById("ohne").appendChild(el("li", null, esc(t))); });
   D.befugnisse.mitLandtag.forEach(function (t) { document.getElementById("mit").appendChild(el("li", null, esc(t))); });
   document.getElementById("befQuellen").innerHTML = "Quellen: " + D.befugnisse.quellen.map(link).join(" · ");
+
+  var N = window.NEWS || { aktualisiert: null, items: [] };
+  var ns = document.getElementById("newsStand");
+  ns.textContent = N.aktualisiert
+    ? "Zuletzt automatisch aktualisiert: " + new Date(N.aktualisiert).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" })
+    : "Noch nicht automatisch aktualisiert.";
+  var nl = document.getElementById("news");
+  if (!N.items.length) nl.appendChild(el("div", {class:"card empty"}, "Noch keine automatischen Meldungen."));
+  N.items.slice(0, 25).forEach(function (n) {
+    nl.appendChild(el("div", {class:"card"},
+      (n.markiert ? '<span class="badge b-markiert">Stichwort</span>' : '') +
+      '<span class="small">' + new Date(n.datum).toLocaleDateString("de-DE") + ' · ' + esc(n.quelle) + '</span>' +
+      '<div><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.titel) + '</a></div>'));
+  });
 
   var a = document.getElementById("amtlich");
   D.amtlicheQuellen.forEach(function (q) { a.appendChild(el("div", {class:"card"}, "<strong>" + link(q) + "</strong><div class='small'>" + esc(q.text) + "</div>")); });
