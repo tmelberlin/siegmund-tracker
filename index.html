@@ -38,6 +38,9 @@
   .btn { display:inline-block; margin:6px 0; padding:6px 14px; border-radius:99px; border:1px solid var(--accent); color:var(--accent); text-decoration:none; font-size:.9rem; }
   .b-markiert{color:var(--warn)}
   #news .card { padding:10px 14px; }
+  #news .card.hit { border-left:4px solid var(--warn); }
+  #newsSearch { width:100%; font:inherit; padding:8px 12px; margin:0 0 12px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--text); }
+  .day { margin:14px 0 6px; font-size:.85rem; color:var(--muted); font-weight:600; }
   footer { margin-top:40px; color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); padding-top:12px; }
 </style>
 </head>
@@ -61,10 +64,12 @@
   <h2>Neueste Meldungen (automatisch gesammelt)</h2>
   <div class="card">
     <p class="small" id="newsStand"></p>
-    <p class="small">Nur Schlagzeilen mit Link, automatisch gesammelt und nicht von mir geprüft. Markierte Einträge enthalten Stichwörter wie Erlass, Kabinett oder Staatsvertrag.</p>
+    <p class="small">Nur Schlagzeilen mit Link, automatisch gesammelt und nicht von mir geprüft. Standardmäßig siehst du nur Meldungen mit Stichwörtern wie Erlass, Verordnung, Weisung, Staatsvertrag oder Kündigung. „Alle Meldungen“ zeigt die komplette Liste.</p>
     <a class="btn" id="updateBtn" href="https://github.com/tmelberlin/siegmund-tracker/actions/workflows/update.yml" target="_blank" rel="noopener">Jetzt aktualisieren</a>
     <span class="small"> Öffnet GitHub, dort auf „Run workflow“ klicken. Nach etwa 1–2 Minuten die Seite neu laden.</span>
   </div>
+  <div class="filters" id="newsFilters"></div>
+  <input type="search" id="newsSearch" placeholder="In Meldungen suchen, z. B. Schule, Polizei, Rundfunk" aria-label="Meldungen durchsuchen">
   <div id="news"></div>
 
   <h2>Was geht per Erlass, was braucht den Landtag?</h2>
@@ -148,13 +153,44 @@
     ? "Zuletzt automatisch aktualisiert: " + new Date(N.aktualisiert).toLocaleString("de-DE", { dateStyle: "medium", timeStyle: "short" })
     : "Noch nicht automatisch aktualisiert.";
   var nl = document.getElementById("news");
-  if (!N.items.length) nl.appendChild(el("div", {class:"card empty"}, "Noch keine automatischen Meldungen."));
-  N.items.slice(0, 25).forEach(function (n) {
-    nl.appendChild(el("div", {class:"card"},
-      (n.markiert ? '<span class="badge b-markiert">Stichwort</span>' : '') +
-      '<span class="small">' + new Date(n.datum).toLocaleDateString("de-DE") + ' · ' + esc(n.quelle) + '</span>' +
-      '<div><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.titel) + '</a></div>'));
+  // Erlass- und Maßnahmen-Stichwörter, hier berechnet, damit ältere Einträge nicht veraltet markiert sind
+  var HIT = /erlass|verordnung|anordn|weisung|staatsvertrag|staatsverträge|kündig|dekret|verbot|abschaff|streich|per erlass|richtlinie|beschließt|beschloss/i;
+  var nMode = "hit", nQuery = "";
+  var nf = document.getElementById("newsFilters");
+  function renderNews() {
+    nl.innerHTML = "";
+    var q = nQuery.trim().toLowerCase();
+    var items = (N.items || []).filter(function (n) {
+      if (nMode === "hit" && !HIT.test(n.titel)) return false;
+      if (q && (n.titel + " " + n.quelle).toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+    if (!N.items.length) { nl.appendChild(el("div", {class:"card empty"}, "Noch keine automatischen Meldungen.")); return; }
+    if (!items.length) {
+      nl.appendChild(el("div", {class:"card empty"}, nMode === "hit"
+        ? "Keine Meldungen zu Erlassen oder Maßnahmen gefunden. Mit „Alle Meldungen“ siehst du die komplette Liste."
+        : "Keine Treffer."));
+      return;
+    }
+    var lastDay = "";
+    items.slice(0, 60).forEach(function (n) {
+      var day = new Date(n.datum).toLocaleDateString("de-DE", { weekday: "long", day: "2-digit", month: "2-digit", year: "numeric" });
+      if (day !== lastDay) { nl.appendChild(el("div", {class:"day"}, esc(day))); lastDay = day; }
+      var hit = HIT.test(n.titel);
+      nl.appendChild(el("div", {class:"card" + (hit ? " hit" : "")},
+        (hit ? '<span class="badge b-markiert">Erlass/Maßnahme</span>' : '') +
+        '<span class="small">' + esc(n.quelle) + '</span>' +
+        '<div><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.titel) + '</a></div>'));
+    });
+  }
+  [["hit", "Erlasse und Maßnahmen"], ["all", "Alle Meldungen"]].forEach(function (f) {
+    var b = el("button", null, esc(f[1]));
+    if (f[0] === nMode) b.className = "on";
+    b.onclick = function () { nMode = f[0]; Array.prototype.forEach.call(nf.children, function (c) { c.className = ""; }); b.className = "on"; renderNews(); };
+    nf.appendChild(b);
   });
+  document.getElementById("newsSearch").addEventListener("input", function (e) { nQuery = e.target.value; renderNews(); });
+  renderNews();
 
   var a = document.getElementById("amtlich");
   D.amtlicheQuellen.forEach(function (q) { a.appendChild(el("div", {class:"card"}, "<strong>" + link(q) + "</strong><div class='small'>" + esc(q.text) + "</div>")); });
