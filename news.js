@@ -1,7 +1,35 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-09T08:26:04Z",
+ "aktualisiert": "2026-12-09T09:07:52Z",
  "items": [
+  {
+   "titel": "Ulrich Siegmund zum ersten AfD-Ministerpräsidenten Deutschlands gewählt",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQnE0ZTI1VkRXVTU4U011QWgyZDBiOFlpMkNIUGVIeGk1Z3VzS1FEZElUaUVzaU1UbWdET09rLVdvcmFlcG1XbDFZbklGMzctTkt4OXRvUmZtZWNtTENRTUduUkxTQl9xandOLWlTc0ZScWY0Szdka1RXSHJfbXRUWWJFYVZqaE1ZYU1TTi02Rml3Vmd1UDI3SkphRHFPUzdFQnlZUWstSzdjS2J2a0VBMnN0T3FJUEdYQTBDWnJreFZGMnByTHllaXpB?oc=5",
+   "quelle": "MDR.de",
+   "datum": "2026-12-09T08:57:31Z",
+   "markiert": false
+  },
+  {
+   "titel": "Ulrich Siegmund: Die Furcht der Wirtschaft vor der AfD-Regierung",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbXVNd2phR2YxZ0pJbDBDS3prLURnMVpIWldSc3JxdEl4WU1CV19kY0Z4aV9UMTZNdlRSdE12a1NSSVN3OWJOeHNwUWRTTWs5UEtxNEpDU1FUTUI5Sk5tbUNVSTBrNmc2RFllbF9DbE9EeXYzRy1reEV3ZVJzYXNmcHNad3ZrcEJLUUZ4WjA4WEhBaUZJX3p2NktodkxVQWczWW8xOTk0VV9vWW1yOEZYSmtfYUVtMnJEaXU4X1NocU0tMk9HVTdEZExrUWtmTGNFR0pGZ2dkbDZxRTQ4dUFmY3d3?oc=5",
+   "quelle": "Spiegel",
+   "datum": "2026-12-09T08:51:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Sachsen-Anhalt - AfD-geführte Landesregierung in Magdeburg vereidigt",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVE9lU09wWXk0bnRKc0JCcm0xZEoxdHVMVjZ3WS00LVVveHBvNlZnYV9DRDg1bXQxYWN6RW5vVTI3QVc3RC1iVlZ0eFYyazkwWWJtWkNCNDcyOEFuSDJSeHpyVlVNMlZmTE10M3RDWDlQUFFmZG5zYVZUU05zNTZKT2FRcFl2N1VlUldqZ1psV1JuVFllZkZr?oc=5",
+   "quelle": "Deutschlandfunk",
+   "datum": "2026-12-09T08:48:50Z",
+   "markiert": false
+  },
+  {
+   "titel": "Nach der Wahl in Sachsen-Anhalt - Siegmund führt erste Punkte künftiger Arbeit auf",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbzFwbjNDVGRtNkhwcFgwdm9zZG40NGtrbHpvWGUzR05mQWZpX0FhbGc0TWVxX0g2QkNvdEEyZ3pIVkFiQ1JhanNpdG9sSjhyenVDWmNsOFBzcFdVX2hCakNVRmV3SGRWRVYwWUJrYVZTaFo5dU82VExIMFJ6SGNIUWM4Vm5GaXB2U2tZNTJ1d0NKSTJQ?oc=5",
+   "quelle": "Deutschlandfunk",
+   "datum": "2026-12-09T08:28:00Z",
+   "markiert": false
+  },
   {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Wird sich Siegmunds Truppe an der Macht „entzaubern“?",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNENXei03dHhVbU5WZzBLYjBGRTQtZkJZcjBqVWVJallYUDJDMDQ0MzNvaDI0Y2QzT09yWnRaVzZraE5aMUxpX3R0bDhUaU4zY3NxclM3NGptSHQyVnRqUkFXR3RVYmgtbE5FUlYzRVRSal9idEl2MlBNUFJaZmpjemVXUHdqOGtTVC1fVl9EQjNsZDZrMU5HLTlGMlBZcUVxZThGTXM4ZzBHTTBtZnFfc01VbE1zY0hPR0tBa2JhSmhQWXJ1UnBpVVVUS01GU0dWTlRYR1ViTEs?oc=5",
@@ -22,6 +50,13 @@ window.NEWS = {
    "quelle": "WEB.DE",
    "datum": "2026-12-09T07:22:58Z",
    "markiert": false
+  },
+  {
+   "titel": "Sachsen-Anhalt: Ex-CDU-Landeschef wird Staatssekretär – Das ist Ulrich Siegmunds Kabinett",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZXlKUWswMFdQOXlyaklYVTl2emtXM2I4VUZZNWNnNEZ1YndTQnpnRm42RHhfV0c4Uk9SSGxHRlV3cWdGYjhoTTdsSXhTeUpGcjAxTjBhZmN2U1pIai1jT09tdnpETDRTUWEtQUw3Sl9Hcko2TFd1c0xwVWMtT2ZQNklnUDI3NEc4RmhsQjVpaTFhSHNKX001bExmbHlxMHFHZWpiZmIxSHRrRFZiN3FqcXNhYXJnX1JJX3p0cVdkTVN3cUZLNzlwTlhWYXVuRTRyZ2lDTzU4TFNSOERZdHFUNFFkY2EzNUhJb2RWYXZvU3JxX1VSbWZZ?oc=5",
+   "quelle": "WELT",
+   "datum": "2026-12-09T07:15:26Z",
+   "markiert": true
   },
   {
    "titel": "Sachsen-Anhalt: Siegmund will „unkontrollierte Migration“ als Erstes angehen – Das ist der 100-Tage-Plan der AfD",
@@ -59,13 +94,6 @@ window.NEWS = {
    "markiert": true
   },
   {
-   "titel": "Nach der Wahl in Sachsen-Anhalt - Siegmund führt erste Punkte künftiger Arbeit auf",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbzFwbjNDVGRtNkhwcFgwdm9zZG40NGtrbHpvWGUzR05mQWZpX0FhbGc0TWVxX0g2QkNvdEEyZ3pIVkFiQ1JhanNpdG9sSjhyenVDWmNsOFBzcFdVX2hCakNVRmV3SGRWRVYwWUJrYVZTaFo5dU82VExIMFJ6SGNIUWM4Vm5GaXB2U2tZNTJ1d0NKSTJQ?oc=5",
-   "quelle": "Deutschlandfunk",
-   "datum": "2026-12-09T05:29:54Z",
-   "markiert": false
-  },
-  {
    "titel": "AfD in Sachsen-Anhalt: Sie haben jetzt die Macht – das ist das Kabinett von Ulrich Siegmund",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZUIzcVREYVpVQXlRNk9iRnVkdlhKQXViQzFoZlNrNjRfaGt5ZWgxTXpaX21oU1N1Q3lKelpoaks2OTd6UVR5Y0s0dUpfSmpyQmJTallIajNzVTc3NVc3cWRqc0pPb3Z5ZW0zVHlxbTU4NlNRYWFfSzJBc3Zwbjc1N2NYWmdwMnVOajZDMVprakphWlJBWml2Q01yQ2dZdEltbVE?oc=5",
    "quelle": "DIE ZEIT",
@@ -73,11 +101,11 @@ window.NEWS = {
    "markiert": true
   },
   {
-   "titel": "Sachsen-Anhalt - AfD-geführte Landesregierung in Magdeburg vereidigt",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVE9lU09wWXk0bnRKc0JCcm0xZEoxdHVMVjZ3WS00LVVveHBvNlZnYV9DRDg1bXQxYWN6RW5vVTI3QVc3RC1iVlZ0eFYyazkwWWJtWkNCNDcyOEFuSDJSeHpyVlVNMlZmTE10M3RDWDlQUFFmZG5zYVZUU05zNTZKT2FRcFl2N1VlUldqZ1psV1JuVFllZkZr?oc=5",
-   "quelle": "Deutschlandfunk",
-   "datum": "2026-12-09T03:47:55Z",
-   "markiert": false
+   "titel": "Erste AfD-Landesregierung: Siegmunds Kabinett: Männer mit brisanten Biografien",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZHluQVUzVXZ4UXllMndNNUdLT3drLWluNjIzcV9CUjBCQ1hmNDRFZ19rSG9Sd2ktb3NkNFBXeE9XOGotMU1qV2RFbWhOYWEyTDA3M2lyemtlc1kzVlcyNGlDYURMSlFNS3drdE85c01jTFpXYzM0TzY2Zm5sbU1hQkkwcVR4c2c2LUtoSkRkbTNkUUtJcWJfVDJONmZxSDB4T3M3MW9RM2hkU3gzVnhBWnlR?oc=5",
+   "quelle": "n-tv.de",
+   "datum": "2026-12-09T05:19:14Z",
+   "markiert": true
   },
   {
    "titel": "Siegmunds Kabinett: Ein früherer Berliner Senator führt Sachsen-Anhalts Wirtschaftsministerium",
@@ -119,6 +147,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSGw2eWhDcm9LMFBrVnBlamV2d0hpV0tJRzEtYmxXR2hzOGxIN2JvUGFOdi1lM3VubTUtSlo4T3FMV2Y5VUx4aVE1T1QtZTU0U25HbC1xbllicVRpRWxtUHc2anU5NWpvTlRyX0RvdWpmcTdHN2piNmhKY2liZ1hBMFQ4dWFpYkxJTGtIcGY5MVl1a3ZKZTBHT0M4a1JNek9HSUx0ZjU2SFRpcUpwZzhIVDlEOW96cFV3cU9fTWtzYlRoODVpX3c?oc=5",
    "quelle": "NDR.de",
    "datum": "2026-12-08T22:50:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Rheinland-Pfalz: AfD-Regierung in Sachsen-Anhalt - Menschen in RLP versammeln sich zu Mahnwachen",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmlKNUxwQkF2OWVQdnF4Z0I1NXZYUW1aMXQ0cDY3TnRqRjZtMi1uU2lhYUs3S0RpTDI2ODZHX19DX2YtREZkOE1XTzBfdGkzS052cmZYX1F0MkJjelh2MmdLaUJKbkdjZjA5d1VjUUF0Y1RFdTNpbDRCQ052a0cxQWxPRXpTSEJrd1pIYThaZDFKWGVCTHhwVUdLZ3NFdzctWjdiTG5YRExDTW1rYlJYYXJWR3YzRGY1MlBWcWRUM05UWlFYaHN2R2VBbjVhQW5uSk8yREVmZGsxeHc?oc=5",
+   "quelle": "tagesschau.de",
+   "datum": "2026-12-08T22:40:00Z",
    "markiert": false
   },
   {
@@ -206,6 +241,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Ex-Senator, Bürgerrechtler, Hitlergruß-Vorwürfe: Das ist Ulrich Siegmunds Kabinett",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHYyc2xBZl9tUzdlWVl4YjcwSzA3LW5kZmxQQlpVcWJfa0JJOTAzcDJOb1dvcVktLVZhWGtvVFE5UnM5ZVNacWtfMHRwVGt0VkJPelY1aERTOVBmZ2k5TTNpd1o2dXBKS3ZJTFZnSUtIOTM0UGhNd3JmajVaNDV1cXl5ejdGR1NYOTRDOUxTYXkxX1czdW5IQTZtcmUtYXNEOUNRQzVQUEJGUQ?oc=5",
+   "quelle": "Tagesspiegel",
+   "datum": "2026-12-08T19:29:03Z",
+   "markiert": true
+  },
+  {
    "titel": "Acht Männer, keine Frau: Das ist Ulrich Siegmunds Kabinett",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHYyc2xBZl9tUzdlWVl4YjcwSzA3LW5kZmxQQlpVcWJfa0JJOTAzcDJOb1dvcVktLVZhWGtvVFE5UnM5ZVNacWtfMHRwVGt0VkJPelY1aERTOVBmZ2k5TTNpd1o2dXBKS3ZJTFZnSUtIOTM0UGhNd3JmajVaNDV1cXl5ejdGR1NYOTRDOUxTYXkxX1czdW5IQTZtcmUtYXNEOUNRQzVQUEJGUQ?oc=5",
    "quelle": "Tagesspiegel",
@@ -220,17 +262,17 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Sachsen-Anhalt: CDU-Stimmen für Siegmund? Merz widerspricht",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORldCeDVtQ0swT25NaXBZM3NndTMyeVp6dWxERlU5NncxbDhub2dIQTFvT0Zwbk14Z3BuZFBxd3JGQmMxRmJUZnBVZHhNcG1RYXlvVUI1bUtpZUt0X1QzWXo1RFRXbmRXQVRBOGlIcF9RdmNQOVB2NVJCUkRZQkM1S0Z5R1YyRHRZQVlpaTBqV3RmWktrVExNQldxRU5oMUI0NVZ3cXQxZThnTWI1MW9PUGk2MHRQRzJyVGRycUVBdw?oc=5",
+   "quelle": "Handelsblatt",
+   "datum": "2026-12-08T18:38:00Z",
+   "markiert": false
+  },
+  {
    "titel": "Ministerpräsidenten-Wahl in Sachsen-Anhalt: So sind Sie live dabei",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0cxR2RWdjBPeWFmRFNUU0ZJNkFWRTlOV2t2U25FdVNkRnBYQTN1Rnc4RVdINGxvdmZxU3R4SGstNWZRZGZXejVYbVJ2bVZtM2pNY1dHWXFYVm5EOE5ocDhOekprVm5hbWNORWwwZk4tNkZDbkhuYUlhTUpOaUZmeFViX0FTTmx3cmJvWHpnOTVGQzBKTTJrY2ZaN2lDT2RVSXItbGgta2hudVN6THZwX2F6ZGRDa2NQSFd2TjdzQXJ5OXRtSmc?oc=5",
    "quelle": "MDR.de",
    "datum": "2026-12-08T18:24:45Z",
-   "markiert": false
-  },
-  {
-   "titel": "Rheinland-Pfalz: AfD-Regierung in Sachsen-Anhalt - Menschen in RLP versammeln sich zu Mahnwachen",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNmlKNUxwQkF2OWVQdnF4Z0I1NXZYUW1aMXQ0cDY3TnRqRjZtMi1uU2lhYUs3S0RpTDI2ODZHX19DX2YtREZkOE1XTzBfdGkzS052cmZYX1F0MkJjelh2MmdLaUJKbkdjZjA5d1VjUUF0Y1RFdTNpbDRCQ052a0cxQWxPRXpTSEJrd1pIYThaZDFKWGVCTHhwVUdLZ3NFdzctWjdiTG5YRExDTW1rYlJYYXJWR3YzRGY1MlBWcWRUM05UWlFYaHN2R2VBbjVhQW5uSk8yREVmZGsxeHc?oc=5",
-   "quelle": "tagesschau.de",
-   "datum": "2026-12-08T18:19:00Z",
    "markiert": false
   },
   {
@@ -280,6 +322,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYUJhNEhLbk9kR1V5Z3VXSDg3cVA5VGI2UFB2S3M5SnpnT09sb1d1aTdZWkhwb2RDUy1pajdBc2k1SVNpU0RUUm1tVW5EeFdVSmQ2dTZRZkUyVGZ6bzdoU3hiNFpQVU5FSklwOEJwVVJtOFJCWW9XY3daSUoya2tQMUgyTXByUTBLc21kVDBxbkI5RF84dWZYUk92SFR0eTg?oc=5",
    "quelle": "ZDFheute",
    "datum": "2026-12-08T17:23:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Jubel und Bestürzung: Heftige Reaktionen aus RLP auf die Siegmund-Wahl in Sachsen-Anhalt",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMkNqMUVlQzZnRThJZWQxNS1zRkR1ZEttZlNZY3BJWTdoaEFrdTlWbXM3NUpfcXFtQ0xQQkVKR0ZyYnBaa2k3TWdTTlQydlFtSjUzekpyU056TFlYQjBGR0RyX1YyRFNsVm1vYkJyRDVKMnNyb24xVFpObEFiMTV0dlJaUUViMldBdTI3b0hEY2psQkhicW40eVR0ei1JRzhEaWNEVEdEbmt1MWNjVGwwakIzdTdXSng0SUp3NWY4QzJoU2tKNzBvV1p6Yw?oc=5",
+   "quelle": "SWR",
+   "datum": "2026-12-08T17:10:00Z",
    "markiert": false
   },
   {
@@ -371,55 +420,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWF96NDA3UzdMUEtEVmdQbU91YklHcTNsU2QtZEQ3Z2lQY0hrd1ZnenNScWc1Nm5fMzBqZWR4RU85aU42MjhSRWxZTHJaZXUzbnF0d0k1RGxxNk92TjcxckxVSVg3ckd0eHhxR0hJOUNiMGtsdXA1T3VEVnI0dVpYWm9Mcy0zR2M?oc=5",
    "quelle": "DIE ZEIT",
    "datum": "2026-12-08T16:20:56Z",
-   "markiert": true
-  },
-  {
-   "titel": "Sachsen-Anhalt - Neues Kabinett - diese Minister arbeiten an Siegmunds Seite - Politik - SZ.de",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc3VZWnk0VnY1SkNCUnFjZ2VUMm9PcUNBUXQwSXhSbEJzbzBnalNKRThSODFDSVJNdmJpVk5mWkNOb1JOdm5yWXpSbkhFTnpiU0JHOFV3T0F1bDZiaHZLM3AybktaQ29FNE93U2NsNHRsd3N1RHpMbUUwTzR1RHlCZlZ6X183bVc1aDlXcnZoMExTMm9ZUkhxTlVmeXY4Nm9NTU1oUjNDLUxzamRxdm5VeDNvVE5FY0U1NlY4Z0JpX1hxTVpMMHliVjBLSWNHVU10UzNaWS1yZlZhTFpOQWJPalpybjBiTzVETFp3eEdJdw?oc=5",
-   "quelle": "SZ.de",
-   "datum": "2026-12-08T16:20:56Z",
-   "markiert": true
-  },
-  {
-   "titel": "Keine einzige Frau in Siegmunds Kabinett „Ich bewerte Menschen niemals nach ihrem Geschlecht“",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMGxkY0ZiNXAxaXh1QU1FeFZ3Ym5kbDdrcnlLUl91RUR6Z3VvT2ZDM2VvbE9ZOUhiSGdGSmxybUFXNThNNnV6cXRBekwwNmNaeUl6ckdPMDhYTHo3YVpOUWt6MEJZYk1QUkVFWjl3Ni1hN1BwcWljR3RxbDROb3FGQm5GYjYwR3lpYzFveExpZGtTbEV2X3huMURlV0djZGozWGNhcEg4TWJUZw?oc=5",
-   "quelle": "Tagesspiegel",
-   "datum": "2026-12-08T16:15:23Z",
-   "markiert": true
-  },
-  {
-   "titel": "AfD-Minister alles Männer: Warum Siegmund keine Frauen im Kabinett hat",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTmtBQ0g2ZDB6a3hXQlFyV3B6SkJiZEx2NWVFdHJ6V3JMQWN4eFB3SXo3UWMxMkUwdlhlLXhwX3NIejhQSTJudUdoV0lESkV6MzBlQlFZc3FfcHlLSWlTWnVEZHRvTVVtckQxYlQ1bHpXakVqdlpyZzNRZ3kyODNFZnVzVUNITEtOa1FZY3h1UWU?oc=5",
-   "quelle": "n-tv.de",
-   "datum": "2026-12-08T16:14:00Z",
-   "markiert": true
-  },
-  {
-   "titel": "Internationale Presse zum Wahlsieg von Ulrich Siegmund",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWpVYzZBQWhrSWo0UERrNUo5b1l0NG9jWjFGRTUtUkNpcHZ6cUM3VEpFZDZUeWpQb0Ftd0djOTltcVZYS3ZySWZZZm1GTk5WRWpsUmhneENVY1BtZGlQNHlFOHR0eXFaeU9xU1h4QVdKM3BpcmZ4VGlwbVh1OER5RHo2bVh1MF9LamF0U195SW8tSjVmWWtET1RpOE1HZGcyN1RfQ19NMWg4WjM1YWRvb0hBOWJQS3U1ZFNSN0lmTEo?oc=5",
-   "quelle": "STERN.de",
-   "datum": "2026-12-08T16:12:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Ministerpräsident Siegmund stellt Minister vor",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVjFaampUbVM0Z01sS004czBTQlFOWlU3dnJ2VkZtNGJBTnhFbGFqX2pkNDZ0amU1RTNiaVVJcndPWjBxTHVlc1pxeFhzVGlSWmxaNmV0ZnlsajFRblN4NFBWOC1uSHhXWFZiQW5tblI2THB0UzFESDlacXZQdEU4OUxqajNPZk9UX0xINmdjOGJGdjlnU0JlanVCMlJlYW5uMWFUTUdWZFB0OExmUHU4?oc=5",
-   "quelle": "MDR.de",
-   "datum": "2026-12-08T16:11:35Z",
-   "markiert": false
-  },
-  {
-   "titel": "Kabinett von Ministerpräsident Siegmund in Sachsen-Anhalt steht",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZjJTdEtDMXdsNEV5Nkg3bGpnSUJWNnlzb0M4YkVuc1pJczlpTjljN3ExNzFEQ3RqTUJDbHoxblhCMDR3TFA2SjNKVFVkVHFlTjBtM25HRzhZYW8zNklkM25rNXVDVUxsZVVVQ0ZTWkx4d0Z4cmNlYU9kTUpSVVJnaEU3dk50SzdURkFONkVqQjhzaUhnUlJzeWtOT09vaDg?oc=5",
-   "quelle": "DIE ZEIT",
-   "datum": "2026-12-08T16:06:59Z",
-   "markiert": true
-  },
-  {
-   "titel": "Kabinett von Ministerpräsident Siegmund in Sachsen-Anhalt steht - Panorama - SZ.de",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTjB0NjRxTFhpLXAtMmZ0bEl3b0UxS3hrWGdjVFNSdnpTMFN6b0d4WUxVV0R2dlJmMUJKQkEteVkzM2thZXdlblQtUGtmUjlIRFY2a0ZQYTNPZXQyUFQ4alJvZVV1NXRHYnVPRXNkdHRpZUtYREh3OUNuTG5sS0g3NGhaYXdLWl85RnlrTEFYekxyUHlBTlZCZlQzeF81SzdnUDNNb3RXc3JrbmhHb2JWaE53?oc=5",
-   "quelle": "SZ.de",
-   "datum": "2026-12-08T16:02:41Z",
    "markiert": true
   }
  ]
