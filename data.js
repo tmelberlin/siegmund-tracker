@@ -1,4 +1,4 @@
-// Diese Datei enthält alle Inhalte der Seite. Zum Aktualisieren wird nur sie ersetzt.
+// Diese Datei enthält alle Inhalte der Seite. Zum Aktualisieren wird nur sie ersetzt. 
 window.DATA = {
   stand: "09.12.2026",
   titel: "Regierung Siegmund – Sachsen-Anhalt",
