@@ -1,7 +1,28 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-13T20:49:12Z",
+ "aktualisiert": "2026-12-14T08:24:07Z",
  "items": [
+  {
+   "titel": "„Ich habe für mich als Bürger reflektiert“ – Siegmund sieht 20 Prozent seines 100-Tage-Plans erfüllt",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdjg1R0hLVE1lcS1YcDRmV1luRkRGWFBTVU0xbG4xX1BGLXVlNkVjUlJuN0t0ZllXa1laSmpQUjZpTXQ3dlJyTzVERklCQ3RYdGVCOWdSbWx0SmpoVzdYend2amVtUnhaaEQ4ajI1QlMxY3RkZnozTmJtWW5USGRsVFNpS0xaanNnYmRPdlBDRmh6aHg3LWI3VFF1UWlPV1lGbElQcllwNVdLMGo1WEUxRTcwd0ZFNnVLZ0htYnhqc3hKczdWMzNveHNHd08ybzRqMHdja2NvcDhmeDF3VXF6eHRIOS1QSFZ3OHhjaWZmU1RLWU4yTDllMkZrS0U1cC1NRG0tZGs5eUFMalp4TzFMblNSN21XUUxCSndn?oc=5",
+   "quelle": "WELT",
+   "datum": "2026-12-14T06:09:43Z",
+   "markiert": false
+  },
+  {
+   "titel": "Kretschmer zu neuer AfD-Regierung in Sachsen-Anhalt: „Werden uns nicht verschließen“",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVHpVbGM3SjUxQlFOclNuVDB4bHRNRHFEaTR6ckk4ZVprY2RtY3JjbUs1cWdEVERqWDB4SGxjRGt6TGw5SjUxcVZUNEV2c1BYUlh1NDZIdzJPeWkyMjhDWUwyZ25wYWY3U1BSbzB0aTNlZTQ5SDRHWkxsZEFmX3RTLTZsQjJQTzdLVXpjcWdYUHBDVmk2aTZ5TkFGa0dBekFIN1g5Z1pEQVRZVUZHVl9wcDRsUUs0OFkxR0tUaWYtU3JpSS12bUpyb3ZYdW1NelJkMGdncVZuUmIxVTdQQ0w3SHBxX25XNXhkaklCV3lEONIBiwJBVV95cUxPVDQwSWxVNlVzSWpzN2E1V1UtQ3o1VG43SUx5UXhTeW0tRnFrWHk2TFI5dEp3TXhYcVhtMzNEaUtPWmhVTGpMb2pCZ0lia2hmREJCV3JFYmcxSEJ6UTBlWW9veDg5cUxHdzVPcVFwY2lGWHpKbGExUVpZbGN4X2x3Rm5wQV83aVBKbW5Wb1UtVGN5N2xuejVpZU56QzJnUGRva0pqb3NndHhxcHBNMWhMTFdsU2xUdVRIOHl6Ykdwcm03VnBXclNvSnVMQUdoRFJrbHczNWJMVkRzZUkyZ1lkTktudk5RWjFxck5RaE9EdDY4ODEtNWJYV3ZIb0p5aEpvX3Bsa1Y2eWZqSkE?oc=5",
+   "quelle": "Sächsische Zeitung",
+   "datum": "2026-12-14T05:36:14Z",
+   "markiert": false
+  },
+  {
+   "titel": "Politologin Römmele: „Demokratie in Sachsen-Anhalt hat Schlagseite hin zu autoritären Strukturen bekommen“",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbV9rOFFmNmg5NDJXUHZhNjZjd3c1WXRadnFnOTRhRVEyb0sxcnBoTXhBdjJ5bjJZcEVuVFQ1SjFhZnlJVThaQ05ZaWotOVlUU3c3TU5JakVTcWVWUXkzeXFHZGhzRm9RQzc4VFhVaHRPSFJkeXNES3pDdE54aTIyaURuMzM1cGx0WUlwUEdEbFVRYzNRQndVeVRJWDFKWTUyWVFkdy16cGw4Y3NUTkdaQ3ZIRGVFazdjSzlxWlpkY1FrN2g5b3BGczlDQnFfLWQ2SzhrdU1xUQ?oc=5",
+   "quelle": "Deutschlandfunk",
+   "datum": "2026-12-13T22:30:13Z",
+   "markiert": false
+  },
   {
    "titel": "Ulrich Siegmund wirbt um Elon Musk als Investor für Sachsen-Anhalt",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTlFVVTZzVWpranE0eFFLQ1FSMWRLTlp4cGhHWDF1RWtDb051SXdRT2NFSlF6cHBnckFDTHBHdlVQeF96NjByQ3JNbXpqMUNiYnNDR28wYTZmU0Vod3FXcXRfa0tOWkhHejlVcGR6aHRlRkh2VEJuaWZDVTN4QlY2MWY2SmstNEdVUkVIbXFpOEtyVXFhS3F0d3BiY0JhYmEwTndqZWxpdW9ua1ZOdWhRdzFib191STV0TUZ3NzJOQXI4Z2xQZHl1RVNqMlZFZw?oc=5",
@@ -28,13 +49,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT3pTQWp4UXBhZndWckFYTzNTZ2ZyWVhNVTBDYVFDd0N0dDZuX3VkNkRTVDBxVzlCMm9VNTJ2eTNRZG1KemNyYm9lYk9XX0VDM0hQUVMtSkREZFNUWHFUMFdqcFJINGRCQ1NBazhKLTFrLUYxUUUyR0NCbnRBcHpIdXNpQkhxVU5OWVByNUhJZkpWb0RJMWVmMS1FaWNSUDhNcm1IZkk3Mlh6UWhXMmhlMk5NVmQzaG15alkyWExkY2s2NEhqanczdjY3MGpkamlENkxGVUVvMl9NdFJsYW5fX245TkNpSnJFYVYtcTBxNFNpZ3R3WlE?oc=5",
    "quelle": "TAG24",
    "datum": "2026-12-13T11:50:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Kretschmer zu neuer AfD-Regierung in Sachsen-Anhalt: „Werden uns nicht verschließen“",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVHpVbGM3SjUxQlFOclNuVDB4bHRNRHFEaTR6ckk4ZVprY2RtY3JjbUs1cWdEVERqWDB4SGxjRGt6TGw5SjUxcVZUNEV2c1BYUlh1NDZIdzJPeWkyMjhDWUwyZ25wYWY3U1BSbzB0aTNlZTQ5SDRHWkxsZEFmX3RTLTZsQjJQTzdLVXpjcWdYUHBDVmk2aTZ5TkFGa0dBekFIN1g5Z1pEQVRZVUZHVl9wcDRsUUs0OFkxR0tUaWYtU3JpSS12bUpyb3ZYdW1NelJkMGdncVZuUmIxVTdQQ0w3SHBxX25XNXhkaklCV3lEONIBiwJBVV95cUxPVDQwSWxVNlVzSWpzN2E1V1UtQ3o1VG43SUx5UXhTeW0tRnFrWHk2TFI5dEp3TXhYcVhtMzNEaUtPWmhVTGpMb2pCZ0lia2hmREJCV3JFYmcxSEJ6UTBlWW9veDg5cUxHdzVPcVFwY2lGWHpKbGExUVpZbGN4X2x3Rm5wQV83aVBKbW5Wb1UtVGN5N2xuejVpZU56QzJnUGRva0pqb3NndHhxcHBNMWhMTFdsU2xUdVRIOHl6Ykdwcm03VnBXclNvSnVMQUdoRFJrbHczNWJMVkRzZUkyZ1lkTktudk5RWjFxck5RaE9EdDY4ODEtNWJYV3ZIb0p5aEpvX3Bsa1Y2eWZqSkE?oc=5",
-   "quelle": "Sächsische Zeitung",
-   "datum": "2026-12-13T11:39:33Z",
    "markiert": false
   },
   {
@@ -168,6 +182,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOU1ReDR4TEZ2X2lpLTIzdDlaUmlZX3FfYVltcFRrZ1pjUElYWnI2Ri1uUGdCd1RZaXRHN3ZzbE15Q3VTS1l6UHRFS2FfaXJHb1BRX29WeHJ3X1BaVzhlLTVLZXZxR0RBTURFU3ljY1RnODhMV0l6VTVZb2N4OWE3bzhZMmtwMkVKOHVWMjVyZmw4UXpQMVExS1MtMktnMFdiOHVtUmNZdHgzMXVEbDZ4Qkp6SEliNkhjdTNTVzdKYWE4MzFGVVJ0NlV1eWV2czA?oc=5",
    "quelle": "BILD",
    "datum": "2026-12-11T19:40:47Z",
+   "markiert": false
+  },
+  {
+   "titel": "Sachsen-Anhalt: AfD-Minister fordert Verfassungsschutz-Akten an",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS19FU3ZUTjJMVzlUd0dkZmJDT1pNSDhfenNYTlB2NjBtd2RXaHpXNGpuZ01qSFlVUzA4RUhGTmJBYWFQU1VSRzNwclZXZWZKRnhfRW1OTWJXaFRDaVVuVXJaTVJtU05vc181RjlLSS03eXl0bzgzSGpHa1pDQzYyTjM1R1FXX2xYWVdCQS1zcVdmWnV4eUZQSnduSQ?oc=5",
+   "quelle": "ZDFheute",
+   "datum": "2026-12-11T19:38:52Z",
    "markiert": false
   },
   {
@@ -399,27 +420,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNS2VOUHg3S0kwQTg3MDU1SEY4a3lWNmVCRS1RUU03ZU1Wa05Gb3M5ekpIZkJwMGlqYVM4SG1EQ2ZUTHplVWNiNEVzZmgxbEw0Vkp4MlliZ2hjWlNzRXh5TVRuaEZSUUZMb3ZvbzF0VXFobVdON2JOcnlUak5wc1RuUW1zVGloWGFrdUg4WlpyeGp0T1FiaXBpTEdCWUViU29nWnZaN3RoUHRFZ3ctWFBZQURzanI3MGE4WHVYaGp1WWttWncyMVBGZExWTTRON21yYlF0cjlhcXNOVjFlVm1jNG9ZSVp5Z2MxQnYtanhRLTdwVUkweUNua0hIbHBpQQ?oc=5",
    "quelle": "Du bist Halle",
    "datum": "2026-12-11T10:27:08Z",
-   "markiert": false
-  },
-  {
-   "titel": "Haushaltssperre in Sachsen-Anhalt: Jetzt trifft es Lehrer und Polizisten",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS2V3YVgyc2J1M0xDWmtTWktwNUtNVmZXY1QtT0hNWnliZXNwMWkycGdpbHEtOF9lV3pyOWNJVThtWDY4SnJWX2RXamp3SVdKaGRHLTc3Q1FQZkp3alJISzZKaEZXMzExME5BcF9fVmtrZ2dJRzJnWlN1M3BpcEdfZW9yT2Zzai1XQWpUZlp5WEFTSWxQY0FaNm9Vd3cwQUk2TG1Bck9EQQ?oc=5",
-   "quelle": "Mitteldeutsche Zeitung",
-   "datum": "2026-12-11T10:20:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "\"Jetzt muss er die Hosen runterlassen\": Was Sachsen-Anhalter von Siegmund erwarten",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSGtYM2t5LU56VWxIX1pucW03dUVFX0RFWVZoWVRmeEFGeGRxNHpCT01TUXQzQ2hVYnE0c214ZDYyb1h0bnNvZHZzQUJ5SjBYVnh4QmJva282TkhWdnpCVC1tM01DVnhpb2RFZk9udWprQUpobnJKbGdsSU9IcF9DZDdiSm9XUnlDTHhadlNrVFo2RjJFS1BZY214Q2VJbklRblJUeXlsSXFtTWs4eTR1bEp2WlBRcWpLbGdUeTF0TmR1MlpzTzVBSktMRHpiU1htQm9kZW85dGhBOTljdEdJZlByLUR3NkVrUFF1Tw?oc=5",
-   "quelle": "MDR.de",
-   "datum": "2026-12-11T10:16:43Z",
-   "markiert": true
-  },
-  {
-   "titel": "Unternehmen über Sachsen-Anhalts neue Regierung: \"Uns wäre Handlungsfähigkeit das Wichtigste\"",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYkJnOG9aUFplZTRKNEJraHFYYlMtbnNhSjVpUUkzZkFzM2RiWm41UjJUSmdoMWU2TktSekEyM01hNUdKNEdPVkVqYU9CRmdXbE1pYVVsT2ZVd040elY2SXg3Qm02N25Ic3k3WjcxbHZpMHNIR3hOOGRLNWFVSlRwM251R1o4SmkxS193bW9UQnQ0cGNPeGpOLTdrRHoyU0NGcjRqRTljV3pTZDhSRmktRDZOelRadzlWN1ZfRjdHb05yUQ?oc=5",
-   "quelle": "MDR.de",
-   "datum": "2026-12-11T09:36:00Z",
    "markiert": false
   }
  ]
