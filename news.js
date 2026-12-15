@@ -1,7 +1,84 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-14T08:24:07Z",
+ "aktualisiert": "2026-12-15T00:17:55Z",
  "items": [
+  {
+   "titel": "Was passiert mit dem ZDF in Sachsen-Anhalt? BSW stützt Kündigung der Rundfunkverträge",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWmlUcDZOeHoyQ1N1RTJTMHJiZEZVbnprVEpUeTdQSDFvN21tamRsVjZyYnVDdzV5bWp5MTJUQW42QkZvT01IQ0pBRGZacHFqTFJQTE9GaUVIYjBOZmc4Zjk2Smp1Rk5oemtUYnAzdWprNWlrWUJ3QklDUDJrVy1FaVlBT1BiRXAxb0VpTUhKS09lNnYwUi1OeTVpU0dfdXhOeVZPQThuN2hyeE4zX3A5amI2UWtpdUlWUVVKV2ozX3BTbGM?oc=5",
+   "quelle": "Nacionale",
+   "datum": "2026-12-14T17:01:22Z",
+   "markiert": true
+  },
+  {
+   "titel": "Wahl von Ulrich Siegmund: Französische Region setzt Partnerschaft mit Sachsen-Anhalt aus",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNelhQRlNaOU5Kam03WmM3dU16bExaWXM3V0hPRjFkX0g3SlpFTFdzNHNnUDhObm1JdFFnYTJNVzBScUpUNno4SlIxQ2l0T1I0bEx3Vy1aT1VZbzFVemt4bkZJcjNqOEhld09TekVaVm5Kb0h0NC1FT2FMaGJjdUtHbHMtTXZ3UE5uTlpNMkk1QUc0TW9rdmJwel9pT0hlMEkycmx3bmlJX3I3VVdTUnk3RkZJNXEtc2FfanRFU2VWV2ZQM0p2ZWoyZXROeERYNWFVZHZTdkVOZFhKV0pqMnd4OUZ1dHNDZzYtdHM4MnRjUQ?oc=5",
+   "quelle": "Spiegel",
+   "datum": "2026-12-14T16:38:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Eralp und Siegmund: Sind leere Kassen wirklich überraschend?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGpwbkFUZzBVVkFWU1QxVnphM2wzWkU3TVhwZGtGTHFkVFBQcnZTZkEwci1tNHlIVWkwcVFZOTcySy1KazVKVk15YXFrbEtZcGl5MGE3dDhXZ0s4eDNERUQ5YUo4amZuNjc0dWVuUWdtMmtVRXBXY0pKNUxMVjgyOHAtYkFOZ2tXaWxxR3BHX2FhNGVXbUdZN2hZWF80WmhJUjRwMHVJTW42eVU?oc=5",
+   "quelle": "ZDFheute",
+   "datum": "2026-12-14T16:13:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "AfD-Regierung in Sachsen-Anhalt: BSW will AfD-Antrag zu Medienstaatsverträgen unterstützen",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT3pTQWp4UXBhZndWckFYTzNTZ2ZyWVhNVTBDYVFDd0N0dDZuX3VkNkRTVDBxVzlCMm9VNTJ2eTNRZG1KemNyYm9lYk9XX0VDM0hQUVMtSkREZFNUWHFUMFdqcFJINGRCQ1NBazhKLTFrLUYxUUUyR0NCbnRBcHpIdXNpQkhxVU5OWVByNUhJZkpWb0RJMWVmMS1FaWNSUDhNcm1IZkk3Mlh6UWhXMmhlMk5NVmQzaG15alkyWExkY2s2NEhqanczdjY3MGpkamlENkxGVUVvMl9NdFJsYW5fX245TkNpSnJFYVYtcTBxNFNpZ3R3WlE?oc=5",
+   "quelle": "TAG24",
+   "datum": "2026-12-14T14:55:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Sachsen-Anhalt: BSW will Kündigung der Medienstaatsverträge zustimmen",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNelp6dXc4aS1MRC13SHczcnVET2dWNW5VaVRzcnZQaTdXb2x6RlRUZ0pJYkd4NmVnWE1sOVd0NFBsVHBvZGc3cFgzYktJbmQwTmxvYkxRTkN1VEwxa2tWdm9TOVJfSjNkemxTR0NCY092UzJfNTQ5YUR0NTBiMG1mYUdtUlFWRmlEd2V5NmFPMXI0Y25qZXd1a216WTNaT05Ya2xMQW9Zc3JtdU11c3dYTmljdWpfdVkwMGU2TmdGMElyekEz?oc=5",
+   "quelle": "STERN.de",
+   "datum": "2026-12-14T14:55:00Z",
+   "markiert": true
+  },
+  {
+   "titel": "AfD-Regierung in Sachsen-Anhalt: Wie Menschen mit Migrationshintergrund reagieren",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSUxCbEJKR1FiNmFKcHNYbTlPcFpBRHB1Sms5YVl2em11RjdHa0ZFLWJPTXlrTzktNjA3d01jZjFDbllneklVSmdBc0huZ3ktS3NOYkdfWUxjTmVxVjdiVENWS0VESW9KdEdnNzQyb0hjdUlYN3dVcnJHaWRjR1QxVXJJUXRjcnNTbHZ6cUo2SzJTdmd6WFRBYTJUcUlsTlg4dk5odlZzQ0lzN0pYVGNPanptQlNIbWNoOW1Ib1FvTzlrNUdXakZPVFlnaUU2WW1heVRzb0RvT0JfR053WW5sdThSOUZSakI0OGVJ?oc=5",
+   "quelle": "FAZ",
+   "datum": "2026-12-14T13:28:59Z",
+   "markiert": false
+  },
+  {
+   "titel": "Sachsen-Anhalt: Siegmund muss einen ersten Rückschlag einstecken",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdkVGSG8yMGhzaTRWTjdQYWFydmxkZnl2ZHV0My1UZ24yeVBVMWROblJlNjB1S1FOQ3M2Rlc0QzNKckhZYVduMFBET3FHeGk5WXB0U3RkUW04VTljOWd6UFNicXJNOEV0Nndja0tFNnk1cGtnN29qT29oT2hRWFRaVUdlYllTWW1PaGtST09SM3JDUDhOeEdGWDlkdUFROG5OLTR0cmdic3ZIV3ZiS3MyeVFRV0wybVJaRHBRcldRNUxYLVFIdEE?oc=5",
+   "quelle": "FAZ",
+   "datum": "2026-12-14T13:10:05Z",
+   "markiert": false
+  },
+  {
+   "titel": "Kommentar: Ulrich Siegmund in Sachsen-Anhalt – Die AfD-Regierung wird die Republik herausfordern",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkd0cV82NDFaTXd4UmNDTmlUOUN3NGpqSE9BWldhOWMwaHAzV3ZFRldENFNSU3lHVkg0Vk5CVnQ1VF9iam9Yamg0YUFrYWtITDh2SUl2ZnF5WUVXRGl0S0NsWTc2aGpMbTltNnZJb20tX0tPM2lRYi1uY1lTSHNTODVQclZHT2NhamVLY0pBMm9pUDhXd2V0YUw1ZGdIRFpKb3VR?oc=5",
+   "quelle": "SZ.de",
+   "datum": "2026-12-14T12:47:40Z",
+   "markiert": false
+  },
+  {
+   "titel": "Zukunft des Rundfunks: BSW-Fraktionschef will Rundfunk in Sachsen-Anhalt nicht zerschlagen",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3pCMFF2ZE9EMUxFa0dmRFVXd2h1VHVmNWZtdjQxcUQyMTJsWk0zeXd0b2lMYUFOVGJSdmFUajJEalpFZDFiS0VmNXFydGRkc1NjbDJ5bkhqT000d3REYVAtTnVxY2llWGJDTVZpOW1rZU9zX2FyV3VTSHZjVTBDdHhSUmdhMjJWVWs4b3FicWRwOWFiaDNySjdZc1FLNFJMeTl4dXRpZVlsb1QxbjNjSGx4ZmlKU3lvalc4TnBRVQ?oc=5",
+   "quelle": "DIE ZEIT",
+   "datum": "2026-12-14T11:39:25Z",
+   "markiert": false
+  },
+  {
+   "titel": "In der AfD-Regierung in Sachsen-Anhalt sitzen mehrere Politiker mit einer klar rechtsextremen Vergangenheit",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWnJLZlhGMkVPTm4xSEw5UVQ5ajlIOGFVV3RTMTB4WEt0eDVjODJyMUpiTDFwa2dKUjRWN2Y0R0RQQTdOcURiSkJQQmpKTUtNRWpKYlkzWTJYa2JaSkFMeEhZcER0OGRmOUoxdWJCcU5YSXZJemFFZVJ5OEttaVR6a2FTakdwTHV2UWhQbDJ6X0hMVVpPT2tjRUlfTXFlWm9rTHRXaHU3eUNXbXZpX3RQR3Z3eTRxUWtpUGYzd3hTamRUYlgzY0xBYmxZNUpsNnNCYy15TmlfaFlzVTg?oc=5",
+   "quelle": "NZZ",
+   "datum": "2026-12-14T10:55:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "AfD-Regierung in Sachsen-Anhalt: Wo ihre Schwachstellen liegen",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX25XZzVlb3VWU25qdDc1Vjg1SFB2SV91SmVTZ2c1NDRRbTRiZmRaaGQ2LWVUTDg1V2VDOHRxQnFwS2dOemRoNHFGa0NQeW1uVWpmd1BGUEw1ZTFFRWJGUy1vaUpmdlkxM3E5Xzd2RU54d0w0Z1QwVGQ1Z3VtMkg4dW44emFEQkwxQkVDV3VnUDdlSjNOV3RPVWxsVGFwR2lQMkNsc3JGY0h0YkJaRmtlOQ?oc=5",
+   "quelle": "ZDFheute",
+   "datum": "2026-12-14T08:08:00Z",
+   "markiert": false
+  },
   {
    "titel": "„Ich habe für mich als Bürger reflektiert“ – Siegmund sieht 20 Prozent seines 100-Tage-Plans erfüllt",
    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdjg1R0hLVE1lcS1YcDRmV1luRkRGWFBTVU0xbG4xX1BGLXVlNkVjUlJuN0t0ZllXa1laSmpQUjZpTXQ3dlJyTzVERklCQ3RYdGVCOWdSbWx0SmpoVzdYend2amVtUnhaaEQ4ajI1QlMxY3RkZnozTmJtWW5USGRsVFNpS0xaanNnYmRPdlBDRmh6aHg3LWI3VFF1UWlPV1lGbElQcllwNVdLMGo1WEUxRTcwd0ZFNnVLZ0htYnhqc3hKczdWMzNveHNHd08ybzRqMHdja2NvcDhmeDF3VXF6eHRIOS1QSFZ3OHhjaWZmU1RLWU4yTDllMkZrS0U1cC1NRG0tZGs5eUFMalp4TzFMblNSN21XUUxCSndn?oc=5",
@@ -24,6 +101,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Kommt Elon Musk nach Magdeburg?: Wie Ulrich Siegmund um ihn als Investor wirbt",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUDhveW1feFRoZ2dtZWRpSmhUVVhxR2VhbFRqWnotd1BBWndMWFFmeW1JazR6WFpKMUtlbFUxTjdoeGFoSmU4dWZFNXVmMkVRWDUwT2V5Z2pwMGNQWVpibUU4Zy1lRzhhUzJyaTBuZnhCOWk0dWNFVEhSOHJHMUtYMWhaOGhWZThIRTJjQlV2S3hlVnF5bWY2WlVwMkxYTmhFMFpfY2c1V3lLN2lkTThfdTM2SUt5YnJkVGRkbWtSNHBmVTRXY3VPemlUQ25oczlYb0hseFlZa0o2UQ?oc=5",
+   "quelle": "FAZ",
+   "datum": "2026-12-13T19:50:45Z",
+   "markiert": false
+  },
+  {
    "titel": "Ulrich Siegmund wirbt um Elon Musk als Investor für Sachsen-Anhalt",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTlFVVTZzVWpranE0eFFLQ1FSMWRLTlp4cGhHWDF1RWtDb051SXdRT2NFSlF6cHBnckFDTHBHdlVQeF96NjByQ3JNbXpqMUNiYnNDR28wYTZmU0Vod3FXcXRfa0tOWkhHejlVcGR6aHRlRkh2VEJuaWZDVTN4QlY2MWY2SmstNEdVUkVIbXFpOEtyVXFhS3F0d3BiY0JhYmEwTndqZWxpdW9ua1ZOdWhRdzFib191STV0TUZ3NzJOQXI4Z2xQZHl1RVNqMlZFZw?oc=5",
    "quelle": "FAZ",
@@ -42,6 +126,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZnB6YUJDT29VSmV6bFJRSUFlNTNJc1ZobkQ4bnBuc2JkV3dkMWFnQUUzal91M0ZxajI3NmE0NkFoZVExSUxVeUJkNXRqZGlhUlhMeFhEOXFWTWl2N3JVSzRlUm1CcDVTZWJweTR2OHdhb04xbnM0Rmo1TWNGeHRIdGE0QkowXzVkVWV6OXBmemZCU0xfRkZkMGtSRVZJaFJxWDNBMnFnQkFKX3cxaGd5Wk10TkVuTEx5Zzd3aFNXQzUyVXF6RjM3UEtiUG9uR3FNRVRSdk9pYXR4S1lTOS1GVTJDMkdSSjBhRGt5Tm9ESGhXSWstMnBoMWd5ekE?oc=5",
    "quelle": "FAZ",
    "datum": "2026-12-13T13:03:54Z",
+   "markiert": false
+  },
+  {
+   "titel": "AfD-Regierung in Sachsen-Anhalt: Von Notz wirft Siegmund \"Hinterzimmerabsprachen\" vor",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT3FncU95VVpPREI1eXdHenVYLVNnR1lsQlJYcVpHWVZiWXFTU0phZU1Tc1l4SEdIZHNwMF82dFItQkFiWDZkM09pZEFGOW9ydWpEWGo1blQ5dDZXX1ZCRVp6OGhDY29FalBOSTctNTdmOHkwZzkzY3B0Uzh4UmlaRl9pTXlidzBzTFRaMGRIMExGSTlfd2R0dUNOWDRtVWNvNHlkTDZtYmpNcVJwNEExdnNERjlRRGpPT21XbHVvZGltWkJtQ2E3TzNwUVFnVUI1d3dHRkphbDg2WmRLSHNpUGVNdTRTaFVBOXc?oc=5",
+   "quelle": "TAG24",
+   "datum": "2026-12-13T11:51:08Z",
    "markiert": false
   },
   {
@@ -122,6 +213,34 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "AfD-Regierung in Sachsen-Anhalt: Schnelle Kündigung der Rundfunkstaats-Verträge vom Tisch!",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGE2dV9LZjVIbTBMMDExMHFLeElqN284d2tzTE4yaW91SXJyMldrdU1RVFczTGZKN0wyc0JJUVdVb3dFbHNyYURpdURSTFVzd2pmeXRNcEZZVTRIcVh3MWdPaDU1UFNCSXd6NHhOdWlLbExKNEtIWUVyS1p4TDVBTGFMWXFheU1zazVmUEdmRXFRYm12TFRUXzZpSDM4WmNuTVlPWEtKUmxxN2x4UTVzY0RFaEI0MVNwRHFiWFUyWW9udjlHaElLX2NvRmlrRmZOUS1OTkpkWDRzUE5ZaTRDbThwTTg4X0ZNeWRBM0lHYWl2Z09r?oc=5",
+   "quelle": "TAG24",
+   "datum": "2026-12-12T11:30:47Z",
+   "markiert": true
+  },
+  {
+   "titel": "Aus \"#moderndenken\" wird \"Deutsch denken\": AfD-Landesregierung in Sachsen-Anhalt ändert Motto",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcmxySXBpOE05TlBRZlRNc3M5WkRuRWE0SWZveGVlY0tLaWtpSzlyUGlDVENMQ2JnSUFnVDlBcXJqRGhZUDdhU0RBdHMxMkhtNDNKX01TTzRURi1BYXBoUExvYTdxdmF1Wk9oNzd5NWhfTW05RDBCenowOVM1U1ZoeUhJNktxVW5NQTJJLS12a1RHc2NtaDM5ZTdyOEtZMFYzd2FpS3J0c0RNX3UycnpDWGg2ZFZiU2FsQ0hxbVotbVZNTE85UzFLd09JNVZkOG5xNmZWNHlyLUpPMldrSDNYNEtJRzIwc25s?oc=5",
+   "quelle": "MDR.de",
+   "datum": "2026-12-12T09:40:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Tesla Cybertruck als Dienstwagen? Sachsen-Anhalts AfD-Regierungschef Siegmund sucht Kontakt zu Elon Musk",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLUdlM3RBb2UyUXlETVhUeFhRRHZ3TFBlb1V2TnJhcms0bEhHanJ6TXlNM3dZejlMajVUUW1vNkRIVXd5YmNseE1Kbzd6X1UwTDIzcDlzYmhVOER5WHI5c1JEOGNULVpLMGhHS21pamtPOU9CX0tkT201a1lOSXY5TFRHNWlhQzA0Y216ZGlZU252NEp5akN1Um96eW5xRDJaQ3FMdU9ZYXJnMHd5?oc=5",
+   "quelle": "fnp.de",
+   "datum": "2026-12-12T07:58:08Z",
+   "markiert": false
+  },
+  {
+   "titel": "Wahl von Ulrich Siegmund: Julia Klöckner kritisiert Protestaktionen von Abgeordneten",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNenNQbVlQbm1WUDR0R0JZTUc2Sk4zZFhSXzhaaGtKT1ZGMTcyNFZENVQ1MGViSHVqa0draThpd1lwR2FHMHVPNXpIdU54RDZQbUhJa2w4dHhYUEhIRXk5c0ZHTXNDWnZFVWRaUWFUV2JpSGJYSWdZdGxhMkk5RFNUSlhrQnpCX0ZDYmRwTU5od1p4ZDRRUmJvbUVaSEN1UTJibGJTczZEY1VVLWR6aXRDRzRzNXNEN2Q0cVlQZ29ybXpKNlk?oc=5",
+   "quelle": "DIE ZEIT",
+   "datum": "2026-12-12T06:46:21Z",
+   "markiert": false
+  },
+  {
    "titel": "Mirko Drotschmann erklärt: Wer hat Siegmund gewählt - und mit wem regiert er?",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPemY5OXFHZGx1X2hCTmEzX2dTeDdwQng1V3FVUDRPZGwxNDE4LVFoZU96c3VoV0FNaGxiTXIyTWd2NlBMR2RHaUlVT21xWlFMYlY2d0dNd09zMTBHUnpfN0dCMENxZHpZWV9oTmg1ak1kWU12QVA4a2dtVWx0OE4tLVVDY2o5QUptbDhXamMzaDQ?oc=5",
    "quelle": "ZDFheute",
@@ -136,10 +255,10 @@ window.NEWS = {
    "markiert": false
   },
   {
-   "titel": "Aus \"#moderndenken\" wird \"Deutsch denken\": AfD-Landesregierung in Sachsen-Anhalt ändert Motto",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcmxySXBpOE05TlBRZlRNc3M5WkRuRWE0SWZveGVlY0tLaWtpSzlyUGlDVENMQ2JnSUFnVDlBcXJqRGhZUDdhU0RBdHMxMkhtNDNKX01TTzRURi1BYXBoUExvYTdxdmF1Wk9oNzd5NWhfTW05RDBCenowOVM1U1ZoeUhJNktxVW5NQTJJLS12a1RHc2NtaDM5ZTdyOEtZMFYzd2FpS3J0c0RNX3UycnpDWGg2ZFZiU2FsQ0hxbVotbVZNTE85UzFLd09JNVZkOG5xNmZWNHlyLUpPMldrSDNYNEtJRzIwc25s?oc=5",
-   "quelle": "MDR.de",
-   "datum": "2026-12-11T21:34:10Z",
+   "titel": "Siegmunds Ministerriege für Sachsen-Anhalt: Weiß, männlich, eintönig",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOakNRdkd3N3o4MkdOWl9RNEZDSHdJazhNamVseF91Z2pSMUc3QnpneU9nVUl3RGRMREJSdUp1RjkySVhSREtqWlAyLU1uQmFXS3JrNWNTZ0gwNUNvVVNpenUyMko5NW5pbzZXYXpLUVJlU1hlUEhzNHM1dWxIaWRwTGVIWnNMM3JnMV9NVDBrQ1czckpWeVk2bDY2WTRTd3VqN09iS2VzSzk?oc=5",
+   "quelle": "HNA",
+   "datum": "2026-12-11T20:42:00Z",
    "markiert": false
   },
   {
@@ -165,8 +284,8 @@ window.NEWS = {
   },
   {
    "titel": "„Geld der Schande“: Schwesig wirft AfD-Ministerpräsident Siegmund Wortbruch vor",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlBqUGdtbkZmNTZOMEtJY0t0ZWtPXzVIZDh0MFNlX3k2WG82aE5kUEFRWGM4WkpNS3dCR3oyWldwdWE5QjVLNXBlcElhOUxtdEJyTl9YaG9XdVFZQlVYWDEzTzRQaHBPTXcyUlNjQUZZc2QxV2VETHBrZWJnLWZvZDhUTFl2azY2S0hscDRNOGVVOHR2aFc0bDB0ZjZyek8zZmNsYVlLUXcxQlBBaGcwYXFhQQ?oc=5",
-   "quelle": "TZ",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2F3M0pLekhydXJUMHlBdWc2N1F2RnExZllpbW1FQjVBV21FMUZCNy1pZi1qR0xoYmY3MUhMUDdFbEwtZkhZUjdZVWJmN1VwTEZ1UGVpZ3Q3M3RvcDFiSHpFM29vVkMycWdORWdTZXBUN2RGengxSW9DYVFtZnR1OUUwb3hrQQ?oc=5",
+   "quelle": "Yahoo Nachrichten",
    "datum": "2026-12-11T20:02:12Z",
    "markiert": false
   },
@@ -189,6 +308,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS19FU3ZUTjJMVzlUd0dkZmJDT1pNSDhfenNYTlB2NjBtd2RXaHpXNGpuZ01qSFlVUzA4RUhGTmJBYWFQU1VSRzNwclZXZWZKRnhfRW1OTWJXaFRDaVVuVXJaTVJtU05vc181RjlLSS03eXl0bzgzSGpHa1pDQzYyTjM1R1FXX2xYWVdCQS1zcVdmWnV4eUZQSnduSQ?oc=5",
    "quelle": "ZDFheute",
    "datum": "2026-12-11T19:38:52Z",
+   "markiert": false
+  },
+  {
+   "titel": "AfD-Pläne stocken: Siegmund kritisiert Ex-Ministerin – \"So schwer wie möglich\"",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOREljYXpFX1ptWWcyOWl0U0lEZlh3TWVURldaa2sxQXZvX3JtUFhwLXFqREt6TjBPMXd0T1M3NWdHWlZBS1YwVkpVc1NCZ1JlQ2kxYVA3LTVMUnVtcDlLX3hVeVlRYS0ySDJzUWxhX2xkNWlJYkpsY0NvNjlXenFKS1ZYWTl6c0VpaHI0Q05TdjZGWXpTU19VY2h2UDU3dkoxSUJlTW1NQWVkNmpNc1BDRU5STWM3ZW9sMXY2elZYaktpVVh6ejJfaHA5MXpEdEFadkxGaE1VRGlaSHNkdnhlZQ?oc=5",
+   "quelle": "T-Online",
+   "datum": "2026-12-11T19:26:48Z",
    "markiert": false
   },
   {
@@ -227,6 +353,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Haushaltssperre in Sachsen-Anhalt: Was aus angehenden Lehrern und Azubis wird",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPXzQ3cnpTS2szdDNKQnZvLVRTbUtoVVZjMXN1bDNNcmdDTXFtOTVXLWt6aE1yREd1bEpFU1dXcnR2ZGpCTXB6cjdwNHRvVlFmTHVoV0dTTGxJN1RZbmFFWGxvVnFFYWt4aG5zMnpxVEpvckdhV0kyMVJYYi1sX2xNU3pTX2RMZ0JJMUp2S2VRcWk0REE2SGZSQU5RdXpNVC1UekNTbm5GZmw4UlN2ZHNQS1FSUTk0V2xFbFJlSXBzWWpiZTBTLXNsRmtsXzFYLVhjaDlzWlVaQ3RKTE0?oc=5",
+   "quelle": "MDR.de",
+   "datum": "2026-12-11T18:13:49Z",
+   "markiert": false
+  },
+  {
    "titel": "Sachsen-Anhalt: Erste Hürden: Wie Siegmunds AfD-Regierung loslegt",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNmstYVBhVXV1MlNEZGdwbGVYejhDNUhUUW9LVVBWdkU0SU16eDJ5RVVqd1pWMHBVU0k5d3FGb3ExcGZjbzhHOF9KbzczYjZyMWIyTnI1U3pGVlpvdUd6UW1aLUxPMG5WM1pFcGMxRTU2MDBzVDdhWEQ2d21sNFk0OHJMU0VQWldhQTd3VEF3TzdIbmdpTXNUdWVULUNnWHpxUV9OWHFEM0tZNWMxanEtMDlYOWVIaHkw?oc=5",
    "quelle": "Tagesspiegel",
@@ -253,13 +386,6 @@ window.NEWS = {
    "quelle": "FAZ",
    "datum": "2026-12-11T17:58:42Z",
    "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Schnelle Kündigung der Rundfunkstaats-Verträge vom Tisch!",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdTBOZHZBMDBTVjZqVnNIYTRBY1F4Y3FBSXFLWTNuZVBIeGlVN0VMYmRCamhreUVqMnQybmlnTDBGREI1aWkwVmNMQzIyeV9vemh4NjBoRXJSZktrclNYSmdJenZYeFc3UDhUZ1ZrV2RSLUlhQVZQaHdadFJqNmhnRU5KaGFyTmNsZnhNaUxiWHdoZDkzV3VWbWo0MTA3UWstUUJIa3VZMFFtTlZpRlVuRHM3NGtGZ3J1YzNaQXFJMHE0ZE5pQ3ZpRmQ2dTBjZE1qSWUwaDF0X2hhbmsxQ21FeVNKbjZyWHZybE56eA?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-11T17:36:00Z",
-   "markiert": true
   },
   {
    "titel": "AfD-Mann Siegmund: Was er in Sachsen-Anhalt allein durchsetzen könnte",
@@ -295,132 +421,6 @@ window.NEWS = {
    "quelle": "TAG24",
    "datum": "2026-12-11T17:16:00Z",
    "markiert": true
-  },
-  {
-   "titel": "\"Ist nun mal so\": Politikerin tritt Amt in Siegmund-Regierung nicht an",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNllCRy1LbnV0alFueUxsUmQ5TW9wQlFIdHg1dkRrMEo5ZlRvTW9oU2Yyd29mazl4RHF6Q04xWHpyRy1rQ0FOQWtIdWtLdlZISURoXy1TSjlVZ0lUN0h5eGVTODZWUXY2TUhsTFdPNFNiaVFJalRqRi1wc0s2cWNXZjE5UVltcWdoUjhSZU5CWktpMFhQOUpIYllHV056NzdRQlU0SzBtajhzVEhSN0Uwa0Q3S29aeXVrVHN3dTFyZmlPbVlSalFzdkFTQy1DSHptSGdINHUzMlRhTDAtQnNSNXQxekkwLXM?oc=5",
-   "quelle": "T-Online",
-   "datum": "2026-12-11T17:11:29Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Landesregierung: Schnelle Umsetzung des 100-Tage-Programms",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzRWM3FqUUVZYmtLUl83dkFRSm5zZVBjSjJkdmxoeVNNUUlYVWQxOUtMWENURGRvTTFGTzZxZm81V2lObElwbGRSVXhxT0pPblRuZjhTbXozbDl4VWQ1YUNpWkxSaUhsUS12TkcxTlREbnlNYWo5WEtBaDRzN0lKNUNETVcwRGllblNoUnNSNVlLWnRobVE5OA?oc=5",
-   "quelle": "DIE ZEIT",
-   "datum": "2026-12-11T17:06:51Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt - Landesregierung: Schnelle Umsetzung des 100-Tage-Programms - Politik - SZ.de",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNzFyeWVzYWdlUU5VWE4wVl9KM2NqUUtaSjBxX19XM2Z5aXU3R0txY3NmNFBGT0d1MjY5d1ZiT3MzWFBiRV9oYzR4cnRYTlg1RlJxN3kxcUdhYWVYOEQwVVU1VUJiYm45V3hTZDVTU2hPSG1CVnN4UUZzRHBvX2cxR0t3bGxMUURlbkdDYkNmNUlxVDk3QUJjelIxem1lalNXMWFyVkhQM2VaUUNaLWM4V3JlMWNKLVRMSmdWX2t3VjROcWQzWnpPVzZXQVIzT2ZHWVVOYTZTR1lpVnUxX00xSE12Nm9Yd3ZPQXU0VjBpbw?oc=5",
-   "quelle": "SZ.de",
-   "datum": "2026-12-11T17:06:51Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Staatssekretärin in Siegmunds Regierung fliegt raus",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOXcwUmlQOXZqY0w1TW9lT1RzZEhfbDY1N1BwWHI5d253VnNqN2VMYzFXaEo1MHBVV3dxYjFhcmFoUk9ZTlUxdzF4ZGh4RHBkdnY2QnBNckppTVJvY1Z1RmZHUC1VN3hibWNpTW9faTBBcmVpSXhqQ3hZN0FwXzhDSFZFamxobE1kbHVLelhGbjQ1alpDYzU1M0VzUHh0VVZlQUNGWVBiZDRaWjl6UWdua0tTdDZQZVdJOGJUUWlmb2hoRmRuSklmaUxzZDIxVm1tMVcyQTJsTFNWdzgzVmdqMUwzQ1p1emstOTc3WQ?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-11T17:03:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Personalie in Sachsen-Anhalt: Staatssekretärin in Siegmunds Regierung tritt Amt nicht an",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdnBoY0R4Q1dBWHVIdDl5RjlGNjVENzdYVVMwQmx3ZEVIRFRvNFFlWTVWMkhETENTdGJPdHl5N3hJTXZHUVp4Q0wzZGl0a2JFRF92NjFKTHdQc3VsZTY4OEFqS2VEaXV6RGZWdzF1RTJGbVpkTURxaGZ0bVF2ak5DQVpaNTFUdjh4UVNXOF80VnB0blVlTTBBMURJUWdTX1d4Z0FMM25XemhSc1hVMmxJbXdSNFpIakpmU3pPYXpBdl90R3BrRFY0R21FdUNDdk00UTBHdUJBWEJ4ZFB2M3JLVzR6dnRXX1A5SkY5ZjRnU01vQ00?oc=5",
-   "quelle": "STERN.de",
-   "datum": "2026-12-11T16:52:06Z",
-   "markiert": false
-  },
-  {
-   "titel": "Migration, Bildung & Rundfunk: So radikal will die AfD Sachsen-Anhalt verändern",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbnBNMEtlY1NENmItb1RwSVhXcnB2b2cxOWxQYnAzaGNBRlQtNk45TDIxMmdLbHFhYXhGTFd3ZDA1ZE85WV9NTVVHTk81X3IyeDdtNXJVZUZRQWc5THRmSGpxWGtPaEZlUmhCVGVtNnVXMHhheVR5Tk9jRm9Ibll5Yzh0X0s3SDFrNFFicVBnNnk1SXgzTEZLLURkYzVZQlJvMHdhYVQ2ajZCUQ?oc=5",
-   "quelle": "Berliner Morgenpost",
-   "datum": "2026-12-11T16:04:59Z",
-   "markiert": false
-  },
-  {
-   "titel": "Kabinett Siegmund: Haushaltssperre der AfD-Regierung darf Sachsen-Anhalt nicht schaden (Kommentar)",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMWt0MEM2SjBXTHhLZUR5N2g3Z0doSmM0a0NhWS16ODlBZnAwSVFRM0pzdFVqT1JhdVpVUE1pRjZHdENsZTlLVDFzMy1RcGhJZkZxTGxEcVdtTzZnVHZKT0hld3FrYXNPbDZSQXlQOWNpeGM2cXZ4UXBuUzZxb1ZDaVFRWHZYY3V4VWJIbHh3eWcyYkZ5UzZnX1h1TWJ2T2c0OW4wTkxObkRkX0pHcFVOSXZtRVRKbmIwdGhjc29fQ2lTZjRkVEZZTm5iTVVteUFE?oc=5",
-   "quelle": "Mitteldeutsche Zeitung",
-   "datum": "2026-12-11T15:01:00Z",
-   "markiert": true
-  },
-  {
-   "titel": "Voreilige Schlussfolgerung - Sachsen-Anhalter zahlen vorerst weiter Rundfunkbeitrag",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wNWYwbVpZQzZJNFkycjVDc1F5VUctUjBXT2U5OUpQbXVWVGNBN2ZfQ29ZUE9EZ09lUjZaSDZPQzVkZmRfUnRLTXpOd1hxd19zSmVRZmRIdTJpU0RhMGpMVzZKRFc?oc=5",
-   "quelle": "dpa-factchecking",
-   "datum": "2026-12-11T15:00:55Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Was bedeutet die AfD-Regierung für Beamte?",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNmZuX3F2cG5hbHJlLVB1RzF5QUhhdkhtZzFXM1Z5ZzBBYzdSVlc4WV8teF9iU1BoM2NIbkdmUTVWZUlGRl8yNnJXc0VqSms0YlRtWkhvU3JmbXk1cG5JMmhsbnBEeUphcTJ4YzQteHZjQmVXX2xxUUZIcDctNGFNRkoyMXZQNGJhWFN6cjJENTJ2MGNQeHVQeWd0eFo?oc=5",
-   "quelle": "Legal Tribune Online",
-   "datum": "2026-12-11T14:50:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Wie die anderen Bundesländer mit AfD-Ministerpräsident Siegmund umgehen wollen",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV18wc1c1SzFNcTR4STF2LXRTZmUtNUxlMk40Y0VCTWpZR2xVV3V1aTF3Y28tZEVKU2RKSUNMWjdOTGx1V2tVcXdnd1lhcjNMR0k1a0t3RlhZTHdpQkY2TlJ2Q0xSZUJUMC1PNnBxYnlmUVdfbklEeFhTU090cWxlajhvYS1tT29QRG10cGlPdGdoQVdvRDBJRGNWV19ES1JkX1BMeFVOcFhDdEJm?oc=5",
-   "quelle": "SZ.de",
-   "datum": "2026-12-11T14:32:31Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD in Sachsen-Anhalt: Was sich für die Menschen nun ändern wird",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeC1qNEwzaTBZV01fdXJiMEJzV2RJWDdDNXNRQ1d5OWxJblFaMHZkVDhpZkxYZGJMOGlNc0ZJdktGbVp6TnpUN0ZUc2hnaDdGRjJNN3FaSUpVRnlzSlRNZGNMWXQ2TzV5NThkZ19WNm5JZlBXZlBlRm1aY3pwUmZHdU1WOXlUakNZeG9wT2ZHVzFqWUVrR1FCZ1RESjhUUzI4dEY5Y0VxVEJFUGhEVXV1YThvejFQcHFXWXdjQ2dmSVNLLWx6X1phaHNBLWk5LUJUN0dfaHpnU2RzRFJxZF8wMTNWU2NrWWs1cEFPSw?oc=5",
-   "quelle": "Spiegel",
-   "datum": "2026-12-11T13:39:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Schwesig: AfD in Sachsen-Anhalt rückt bei Sondervermögen von Wahlkampfversprechen ab",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0S1BQTUQtMXZjZGtRRG9faUNQSjYtNTdaVHdkT0x2eXhkaGlJakFSOFpLUDVYWGFuQXJmbFk3V2Y0d1Q0bFZhZU9OYkFIemxWZjJ3OWZDdVB1Y05ieVVNNXNR?oc=5",
-   "quelle": "UNTERNEHMEN-HEUTE.de",
-   "datum": "2026-12-11T13:30:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Unter diesem Titel steht Siegmunds erste Regierungserklärung",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNFMxLXRoQTBvZzNpZXRtRFRSdE1LN0hTM1FkcDJsMWt3RFNhM1lhMDBSbnZDbjA3N3lQaF9hVzlNRWk5NXpEdHJrSVF3aG9mQTB0Wms2RVRlZ0Y1Y0xMNjR4WU5UajNtdGtzdDZueGItaDRiOG5ieHVwZ2VUak5iNXh0ZE1VSEQ2bkJOZUhnSmJETHVnaUNiVURkNmFucE9wQ2t3bUVrVlBMX2s4SVY1eE92WDBQWGhrUjZmNEQ4NFlOdWNfaERQb09zS0pZVXNJZ2pSdllaZnkxU3p6Q0NaQm9YU2NLNktFZ3hWanlqd3o1RXM4LUk1VQ?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-11T13:26:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD in Sachsen-Anhalt: Wie die AfD Sachsen-Anhalt wirtschaftlich schaden wird",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSnV6TVVxNGh0OVM0SjVJbUpYckFfOVR0R2E5YWQ0TThjM3NzODZvNG0zZ3ZhR0t0VWtHTVVySzRTUC1uc0RqRDhvTl91RFZxLUJfRjZaUUx5aDJEdEd2eHVhVk9kWnlEQzQ4ZE9ZYlNQX3B0RE1uaUU5emxTNDRkZzFvRWtwNWhucTN0WUpVejdPbmR3Wm1UeUFoYUlpU0ZhcGdsVkEtS18zbEE?oc=5",
-   "quelle": "DIE ZEIT",
-   "datum": "2026-12-11T13:22:43Z",
-   "markiert": false
-  },
-  {
-   "titel": "Neue Regierung in Sachsen-Anhalt: 3 Tage, 2 Skandale",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qc0YwcFUyM3hJWVZkZmpmczNORHZGTWlqYTJXVEZ1Y0NpcmlRYVVoUTQyQnRzMHgyelZuUEs3MWpzTHdBMmhUczlfU2JpZWdjbkY2ODhscHZmWEpSRUh4c2RxV1JtSkRN?oc=5",
-   "quelle": "taz.de",
-   "datum": "2026-12-11T12:13:37Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: CDU-Vorstand beschließt Rauswurf von Mike Mohring",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVU9QMHk2cUlibVZ3bHExamtmaVl1YUZFZkk2Y1o2STRnbWZtb3YzQUQxS2xoZEtvZ21aSkVVXzBBU2tkXzJ3THkydFdPREwxX0R0UGZVN1ZPM3k2bmVCLVJDMnBKMlhDY3BHYUVWX0RwTUlpOS1sM3o1OXI3V2l2aFF5RFA1Yk1sQ05KSzdjU3BsenhxZ2FJTlpLMkZ4R05qT2F0SG0zdVdKeU83RzQ1QTRPdGhWMGVGZjdsV2JmUXZOTk1UamY1Ui10UTdtVUNZUVhPT3NIUmFGVUl0eFR5b21hT2tUeGc5OWc?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-11T11:19:38Z",
-   "markiert": false
-  },
-  {
-   "titel": "Nach Wahl von Ulrich Siegmund: Ökonomen warnen vor Investitionsstopp in Sachsen-Anhalt",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR1dhMzhiaW1tWUUwNUllbFpHd21ZWml2azJYNDdPYjc3VkJpVUdaV21vTkhjSTYtOGRlVFhUa3hFRDFlQmlQYldpVURLYU9XekE2aksyTWM5ZUhkci1mLXVJZ2x2WGI0WjEyVHZoOFd6eVdzOHh5d2dRcHVUOWItY1c1RXdVUGtqTlpUc25pNUFoT0gtXzlZV0ZJN09WMjJYM2MyQnhORDdRc0d3ckkw?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "datum": "2026-12-11T11:02:49Z",
-   "markiert": false
-  },
-  {
-   "titel": "Haushaltssperre und Einstellungsstopp sorgen für Empörung an den Schulen in Halle und Sachsen-Anhalt – auch Gelder für Schulsanierungen gesperrt",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNS2VOUHg3S0kwQTg3MDU1SEY4a3lWNmVCRS1RUU03ZU1Wa05Gb3M5ekpIZkJwMGlqYVM4SG1EQ2ZUTHplVWNiNEVzZmgxbEw0Vkp4MlliZ2hjWlNzRXh5TVRuaEZSUUZMb3ZvbzF0VXFobVdON2JOcnlUak5wc1RuUW1zVGloWGFrdUg4WlpyeGp0T1FiaXBpTEdCWUViU29nWnZaN3RoUHRFZ3ctWFBZQURzanI3MGE4WHVYaGp1WWttWncyMVBGZExWTTRON21yYlF0cjlhcXNOVjFlVm1jNG9ZSVp5Z2MxQnYtanhRLTdwVUkweUNua0hIbHBpQQ?oc=5",
-   "quelle": "Du bist Halle",
-   "datum": "2026-12-11T10:27:08Z",
-   "markiert": false
   }
  ]
 };
