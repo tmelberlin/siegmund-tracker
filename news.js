@@ -1,12 +1,47 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-17T12:15:47Z",
+ "aktualisiert": "2026-12-17T18:48:39Z",
  "items": [
+  {
+   "titel": "AfD-Regierung in Sachsen-Anhalt: Schulze setzt MDR mit DDR-Staatsfunk gleich",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSjBLQXdzLWNvUlp0OUU4UXo2dlFIYWVJNzBZMmVWemU2Um82bHZQYzdGQlkwWlVtbVUxcnF3Y2kyTTdXMV9uQzYtRy11c0EyOEVPS1FWU1EzdzlaSWVxako4d0FTcEJPRncwa2dEa2dJZFNGaUtQWU43Z2YtOEc1RC1ONmJGLURSZXZDZ2pSWXA0bnBKSks3RFFYZG9MMUZSZHNMd2pvaUFnbnpPbmVhWklGTDcwNmRpcDZRRlUxSUlfRGNjeFVZWWlYa2FfX05uMkJrNi1NekFYT3dMZUdQNi00M1BTczZJSDRZbQ?oc=5",
+   "quelle": "TAG24",
+   "datum": "2026-12-17T18:36:33Z",
+   "markiert": false
+  },
+  {
+   "titel": "Die AfD an der Macht: Wie es in Sachsen-Anhalt weitergeht",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHZHdmNINkdGN1hSM0pYcDlRZmMtMVB1ZXBuVnNPZXZjUVZtRExyckJLbTRwazZCWGl2eXltTXdNSkFJY2p4dG9tTFJVMDNKdW9iV21pT0pSQXJZX19pSURkckNtMXpYSnNqNFFMRXlaTElHUWNwN1k5V3p3S2pfVV9wUGdsc2ZtTUo3N1g2WFNuT21aa3dwX2YzcEJkUQ?oc=5",
+   "quelle": "ZDFheute",
+   "datum": "2026-12-17T17:11:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Siegmund ist erster AfD-Ministerpräsident: Prominente fordern schnelles AfD-Verbot",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOVlHODdWb3ZhSWlCTlppbGFrVEVjVWlkZGdCZ1l3eU5FTFBUOWFqLVRmNmdVRlN1bW1SUGZRQ2JFVGlhbEkyMDJDT2VDTWZhb29QMlk4bEwyQlZtcWNLeXBMTjZLeXQ2ellKWDJHR094NmR6bHRHYmNLOUdCRk83Mm9jWmtrXzUyc3AtdHlia1FOSVRzR1Vhanl3bjJtZnZGZWw0dnEtNFk4Y1ZOVDgwb1RDb0tsMjRSZTVKSVhvc05zNk81Y29GWVIyMVhsc3ZpU0plSVo0cS15U0c0aVpwSVlwWmFjWjdQVUE?oc=5",
+   "quelle": "Ruhr Nachrichten",
+   "datum": "2026-12-17T12:22:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Rettet die Frauenhäuser in Sachsen-Anhalt!",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTh3MHplZ01vOXpXeTJYQU9CeGZvWklvRHBVUTdyOVpxa3huRkxFOTVVMGR1aktOSWRGN19Yc3gxV18tVlBkT0xfeDJZR3Vydnh3cGx6dTRxRlhSM0l5cjlSbzUxOVA5alFMY3EwYWJ0UUItSkVCUERGRlNhZEpNbDdIUUVOdlpQU29DOFVNRQ?oc=5",
+   "quelle": "openPetition",
+   "datum": "2026-12-17T11:59:53Z",
+   "markiert": false
+  },
   {
    "titel": "Frauenhäuser in Sachsen-Anhalt in Sorge: Erste Mitarbeiter bereits gekündigt",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVGppTVV3d29Ea3p1QldqZk1fT2NZTXpxMjZzRHh0dDNMcXZjaFJMdFExVDNYbzBzbTBleWNhNWlYRmVFTWpzSWxCRG82XzVRZ2J4YVpEVWhpUkFhcVptYTJiOTUwS09xNi1WMGsxYlJoQXJ2dnBkMTh0R254cjMydklDRlQtNDM2SFF4WEp1UEwwMkJhQ2JWZTlfRWNYWVNTc0J4OGtWNDFTZmstcGRQcDZPazhGVjNNNk01SGoxYWFEdF9taE8yaUtOZDhVMi1EQV9CeHN4R1o1c3lualZvQ3RTckVLZw?oc=5",
    "quelle": "MDR.de",
    "datum": "2026-12-17T11:10:24Z",
+   "markiert": true
+  },
+  {
+   "titel": "AfD-Regierung in Sachsen-Anhalt kündigt Medienstaatsverträge: Lies fürchtet um Fundament demokratischer Ordnung",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZHRSVTh5THBtbVR3eVZvRl92RHJJSG9RMnFaeU4tOU13bkhXNGpubHVFeDRKd1JzUF9TaW9UeUhzam1vZGZUaGdXcjlQQ3RpUHhOdDJfVzVKRTZneDNGWlVkLVRsU3hmODR1QnY2Z3UycVBJS3F6YlVkcUpHWEl6dDJtNGZrTHRvUVhlcEFnZFpJdFBDTnNnZk55UnVjWFVFbFFyMWlxNGtUZF9VZk9lMmlWdHZ3UDlkY2RMRExyLWZpTkh6bHRUblNfSXZBSmhBRGxUVXNlXzhOWVdKTlBjQWFQNjBfSWY1Rmw2UGdmRFc?oc=5",
+   "quelle": "NDR.de",
+   "datum": "2026-12-17T10:44:00Z",
    "markiert": true
   },
   {
@@ -21,13 +56,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLThKS25kVnFRYVZCX1F0YjZQNzR0SU1IdmZKcUdlM1JnVnlzTThVMUVVQjYtR1NMOGVHekdzSVlnQ0JsYmROV0d1alJIX1RjMjNQVWR6N3JlZ0hyNTVxLTFHUGtITHBjTkc3cDZ5T3ROWlJmZ0JEcTA5T1doNmw2S0NUX3ByT2pDNnVhbm5wM3lmY0NBNjUyRjF3?oc=5",
    "quelle": "Berliner Zeitung",
    "datum": "2026-12-17T09:42:06Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Schulze setzt MDR mit DDR-Staatsfunk gleich",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSjBLQXdzLWNvUlp0OUU4UXo2dlFIYWVJNzBZMmVWemU2Um82bHZQYzdGQlkwWlVtbVUxcnF3Y2kyTTdXMV9uQzYtRy11c0EyOEVPS1FWU1EzdzlaSWVxako4d0FTcEJPRncwa2dEa2dJZFNGaUtQWU43Z2YtOEc1RC1ONmJGLURSZXZDZ2pSWXA0bnBKSks3RFFYZG9MMUZSZHNMd2pvaUFnbnpPbmVhWklGTDcwNmRpcDZRRlUxSUlfRGNjeFVZWWlYa2FfX05uMkJrNi1NekFYT3dMZUdQNi00M1BTczZJSDRZbQ?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-17T08:13:00Z",
    "markiert": false
   },
   {
@@ -49,6 +77,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeW5QQzJqNU42cFJ2c01jZXFDMU5xZENJc2U3SkhjZnM5NDFQYlNDOWk0UXNhZlREbDYzWUtNZGpKQnQ2RUp3U0gyVEFLZ0lpM3ljcTNFTWhTYTdKbVMxV2VxRXJuTFBnR2ZuVFhRRGhLSXRfVV9NS0ZwNXZHNjM0T0xhVUFlVG9TU0pWN0ZBWVlNU3lDRWFFTFJZTUYwT1lvczFXQU5Bc1JWMnRsWmxhUmVrQUFsZzdMamtjd01HWGJtems0emtUcXFxZkhGd05EQ2JFekU0TV8yV2lkd0dnUldibEp5SFNxNGVNaWp3?oc=5",
    "quelle": "Die Freie Welt",
    "datum": "2026-12-17T06:00:00Z",
+   "markiert": true
+  },
+  {
+   "titel": "Medienstaatsvertrag: Sachsen-Anhalt peilt Ausstieg Ende 2029 an",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcm85MzdLMktUbHoxTFlsQ0w1NHhDRVNqbVVMV3NrUjExTlQ0SE9lSTJoT2tEbHZTTXhpbzdtNGg5dE41Z0FERG1lS2hTaHpSZUdIMFNwWm5PNThJNGNwUXdtZWFMbkVvR2NoMjMyendZc0pVOVNybXdvM20yNGE2UFN6SC02eHc5aW8wN2tDRU4?oc=5",
+   "quelle": "Netz Trends",
+   "datum": "2026-12-17T05:38:00Z",
    "markiert": true
   },
   {
@@ -94,11 +129,11 @@ window.NEWS = {
    "markiert": false
   },
   {
-   "titel": "AfD-Regierung in Sachsen-Anhalt kündigt Medienstaatsverträge: Lies fürchtet um Fundament demokratischer Ordnung",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORXhidGxwOF9HS1lNWDFGQ0EtQnRnWnlZdGtJSEpyQ2Z6NXI5cTJ5WFZzZG1CMkRhM3VkR3hoWG5SeFp5VHEyZWRqMlhfbmY4ZXlyU1VxUk9abUYtenpuZktNeWhZdjgtS3pEX3RfOFRIVFhDRFVGLWFNUC1WSzZ0MlRQZzItWXliTkhEcDVVZE4wck9PSk1SOUk3LS1jWnZtd0NDRGVKTkJwXzBiLTBmTjlFci1rNTFnMW9KN0NDWnFGeVlGZDRkUEwzdkhtRUNNYllTUURKUS1nWFRRRnc?oc=5",
-   "quelle": "NDR.de",
-   "datum": "2026-12-16T19:36:16Z",
-   "markiert": true
+   "titel": "Erste Woche mit Siegmund Die AfD in Sachsen-Anhalt prallt frühzeitig auf den Boden der Regierungsrealität",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ3lrZDhXUThRSUN1a0RrbUVUa3B4aXlPeU5RNHVpWkxIMU9rZE5FV2hNc3R0Rlc1eXkxbG5yc0tjZlI1VUtrZTVzRHFVdXNDeTdSWTM1OERubjR4T252NjVEUlh4czl2RkJGT18tMVowZzhyakluamJ4RHpLU1Vkekd5TWNTRGtFcUdLdE5BMHNUOGZSYlJnazBWUk5rb1VzMEIzTF8zRl9yUTBnU1EyMExqUzVqZ28xWWFEUUlXUFIyb2xmczJ6bm5Ccy1WQzhHU3QwdFpZbG5RemxNTTRfQlZfbV8xbURZVE84?oc=5",
+   "quelle": "Tagesspiegel",
+   "datum": "2026-12-16T19:26:00Z",
+   "markiert": false
   },
   {
    "titel": "ÖRR - Landtag von Sachsen-Anhalt stimmt für AfD-Antrag auf Kündigung der Rundfunkstaatsverträge",
@@ -230,7 +265,7 @@ window.NEWS = {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Rundfunkverträge werden gekündigt!",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaXFZU3l3TmR1VUNsRmV3MG9qNWI0QldPQm0xMDB6YzhyY2JhRHBLWDdKbERNWUNyVWd4VzZSRmFwVXhDYjgwT0FkRXV0alNLZnA5SVJKVGgtVzBTU0FOVENLU0NvREJRb0RickFxRTZWQkVkdjNPQ3VhbkI3d3dudmtBYklsRzEwNDh1NkxETEN0SzBucVVfeUIxTmlnNWpLY3h6QmR3YmE5eTlzUzE5Ukt5dWdSTWY4QTJpajZRakJmRUZSVnI5V3p2dDdmVlIxaEpmREtR?oc=5",
    "quelle": "TAG24",
-   "datum": "2026-12-16T15:01:00Z",
+   "datum": "2026-12-16T15:01:53Z",
    "markiert": true
   },
   {
@@ -385,41 +420,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaGxUSzJaVlBFaDhURVZCV2preWlQZ1RNNThBRUJMX2hQUU53TkdwY0lVZFRub0xOekt6QzZ0TWFYaFY5ZzFsX1RPMXhfUU50SnVnVF9oVUtnZHV0VlY4WjFSTHJETWZnaml6bGNsazhYa3dlTndqSl9SYThfc0pRT3lmSDJTWnlRM2VJeGZuR3k3X1FhZWZtQ0pCcFBhTnFZcklCbV9B?oc=5",
    "quelle": "Frankfurter Rundschau",
    "datum": "2026-12-16T04:57:26Z",
-   "markiert": false
-  },
-  {
-   "titel": "Neue AfD-Regierung in Sachsen-Anhalt: Zwei Brüder aus der Neonazi-Szene steuern jetzt die Staatskanzlei",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTU3Ym9hWFlzV25OMEhYdXM4cFZPeHFSRmozeThUVlhJRFRxZ1RmdE9NS0N4R01MQUZ1MzFjcld6a2NvTFI3YVd2c0I0Q2pPbHZmNEEzNk9oeUJUcFN1cWQxQlJ2SDhwZ1dFOENQV3VISkFOZ0pNZ0NzYk9zdzFQM1lHNld2LS1PaFd5UXVCRGVZUW9OYUhEaXZ0WVNUbWRmSjBISzQzYnQ?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "datum": "2026-12-16T04:23:03Z",
-   "markiert": false
-  },
-  {
-   "titel": "Ulrich Siegmunds Regierungserklärung: Was die AfD in Sachsen-Anhalt plant",
-   "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/ulrich-siegmund-landtag-afd-plaene,regierungserklaerung-124.html",
-   "quelle": "Google News",
-   "datum": "2026-12-16T03:02:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "„Ich habe für mich als Bürger reflektiert“ – Siegmund sieht 20 Prozent seines 100-Tage-Plans erfüllt",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdjg1R0hLVE1lcS1YcDRmV1luRkRGWFBTVU0xbG4xX1BGLXVlNkVjUlJuN0t0ZllXa1laSmpQUjZpTXQ3dlJyTzVERklCQ3RYdGVCOWdSbWx0SmpoVzdYend2amVtUnhaaEQ4ajI1QlMxY3RkZnozTmJtWW5USGRsVFNpS0xaanNnYmRPdlBDRmh6aHg3LWI3VFF1UWlPV1lGbElQcllwNVdLMGo1WEUxRTcwd0ZFNnVLZ0htYnhqc3hKczdWMzNveHNHd08ybzRqMHdja2NvcDhmeDF3VXF6eHRIOS1QSFZ3OHhjaWZmU1RLWU4yTDllMkZrS0U1cC1NRG0tZGs5eUFMalp4TzFMblNSN21XUUxCSndn?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-16T01:37:19Z",
-   "markiert": false
-  },
-  {
-   "titel": "Frauenhäuser in Sachsen-Anhalt: Prien fordert AfD zum Erhalt von Sachsen-Anhalts Frauenhäusern auf",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVJmdlBMbUVFR0NVZFpZVkVMNWNKS2dVTlRiZE1PT211OGdoWUIwdTd2YS1NR0FLU28xaXFyUm5wZXhRaHlLV3I2Tmk3U3hDNUpyblZTZmdZbmZjckdPallxNmJ1SFBuN2lRWjNBWTh2ZFg1eVZGZzNTZHZXc2c1dXNJeC02N1pSRm80LThqbV9na2NPTzk1V3VESG1odzJ0SkQ1RHloNXhMRGtpQ2Z2cU1XM2pKT1ZGREc5eTVUejkzUQ?oc=5",
-   "quelle": "DIE ZEIT",
-   "datum": "2026-12-16T00:18:32Z",
-   "markiert": false
-  },
-  {
-   "titel": "Demokratie gegen Rechtsextremismus: Streit im Landtag von Sachsen-Anhalt - Liveticker",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb1BNQkdTUlR0NTRpV19KY2M2Q2lXQk9pN19hUXZHdlpUT3BINDZ6cVprOFAyNE40WncyalNlT2hRRklqQ29Yd21FUWt6enZqU1JFZVVyczRrVHZiQlpJOW5ka3Y1UHBaTzE4VkxMVnNScGFGQXA2azZYSGNoTjlYMnE4Z1hnMGtYWG5VS3VuUThFaEFCdURlWGpMTDBNYmhMWHVnZHRXbXdJWTNyVGhNNWZRa0dpODlZTWRNSnowekZIb09EQWxiZzczTEF2OWlza21nY0tyeHN0ZW8?oc=5",
-   "quelle": "MDR.de",
-   "datum": "2026-12-15T23:25:16Z",
    "markiert": false
   }
  ]
