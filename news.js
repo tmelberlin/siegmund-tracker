@@ -1,6 +1,6 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-17T18:48:39Z",
+ "aktualisiert": "2026-12-18T11:54:22Z",
  "items": [
   {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Schulze setzt MDR mit DDR-Staatsfunk gleich",
@@ -15,6 +15,13 @@ window.NEWS = {
    "quelle": "ZDFheute",
    "datum": "2026-12-17T17:11:00Z",
    "markiert": false
+  },
+  {
+   "titel": "AfD in Sachsen-Anhalt will Medienstaatsvertrag kündigen: Darum warnt Özdemir davor",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUlUb3Fhc1VKanlMR2NLUVRCQXoyZXlsdVg2aUxPUmZkMjNKMkFkdDBacDZuQi1URWxHcGotTFVwckdjb1RpZ2Z0eDhHX2VfQjIxUHZBTm42Rll6TDluM0NORlpWMmg5SS1INWpDSDZOVFVYQVdhR3hEb1lQRlRLY291M25CY2ZzS0xrRW1LOElNLVlwQVFneVhmUjY3Tk43Nnc2NEJINi14NkdWeDE0?oc=5",
+   "quelle": "SWR",
+   "datum": "2026-12-17T15:00:00Z",
+   "markiert": true
   },
   {
    "titel": "Siegmund ist erster AfD-Ministerpräsident: Prominente fordern schnelles AfD-Verbot",
@@ -154,6 +161,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWVZZYlh2enUzeXBtMGU1RUphWGExM0ZqeVhkWko2VHBJVXpxRkR6ZG1TcV8zci1OUW9CZkRWUUEtWHJaNWc4Q3BSN3ZhNUw1Nk1ERUlSUEhmdFVYTVE4ak1SOTJ0dzR6d0tSOTd6cHg2eEhhbjJaZmVRbElpeDJEYXZ1UmVxX0hzYkhUSEwybVpLLUVzT3kwNkg1ZkRDcnBSUGIzQVpvUDZGVDBodnRUazlvWm5pWGhORzJEZDNwTmhtQm1rTFE?oc=5",
    "quelle": "DIE ZEIT",
    "datum": "2026-12-16T17:49:03Z",
+   "markiert": true
+  },
+  {
+   "titel": "Sachsen-Anhalt: Landtag für Kündigung der Medienstaatsverträge",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnRYNVc4VnJYNmRVdmZpa2NpVy03bmlRZW5CYS1jVWZFYy1DbUE2akxyandRVWwzYUJJLXpBUTYyQlN0ZGhtV3lId2pIcmxJVTBNcDI5bHNWQlV6LTVQYURtQXJpOUV1d0k5aWJVUi16T29DS01XNkhqdWNoOEhJa3U3MUhabkVBbktEUERSMkNFT1VCb2hjY05fZlo3ZUVUUUpKMUhXWEd4Zw?oc=5",
+   "quelle": "ZDFheute",
+   "datum": "2026-12-16T17:42:00Z",
    "markiert": true
   },
   {
@@ -406,20 +420,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3lvZEV2cnItY1hLMkFIVmFoYkZFQ3hmZl9OZ20wcU1WdVFLaWFLZkhlQXE4bG9rVnBGcThHTEE5T1pmNTRETjZaYldUdnl5RUtPUHlWdXBmcE83dUVlTUxrT3luNnEtRlI2ZEZMd3AtWUpSYU13ZGxscXN4LWFTa1c4YXhiOEhLbXBKRFlvUExKNGdCS3N4bVlIdEJkNjEwaG44VDNDckM?oc=5",
    "quelle": "Volksstimme",
    "datum": "2026-12-16T06:15:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Wann kündigt die AfD den Medienstaatsvertrag?",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUElkampNZHhFc2VXT3Y0UUFpenpBbnhFeG1udHV6WlNsLUpjclZ6cjBWR2hYempNc1U5d0VULXpHdHVQdmlHRU4zLWpTS3otLVJYOGpPR3MxVmRtS1JHWm1jZVM2Tm85YVhDOXJ3LW5QNlN1WHplVHBYRmY4WDdGamEtNEM1RzRQdlcyVDNwV1NMNTFGdlY5ZWg4Nm9ObHlTbmlBTkN4X3VEQ3hlSTNnanNBZUJLdWp1Wmx0aEZrS1g?oc=5",
-   "quelle": "Schwarzwälder Bote",
-   "datum": "2026-12-16T05:50:32Z",
-   "markiert": true
-  },
-  {
-   "titel": "Ministerpräsident Siegmund startet Charme-Offensive im Landtag",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaGxUSzJaVlBFaDhURVZCV2preWlQZ1RNNThBRUJMX2hQUU53TkdwY0lVZFRub0xOekt6QzZ0TWFYaFY5ZzFsX1RPMXhfUU50SnVnVF9oVUtnZHV0VlY4WjFSTHJETWZnaml6bGNsazhYa3dlTndqSl9SYThfc0pRT3lmSDJTWnlRM2VJeGZuR3k3X1FhZWZtQ0pCcFBhTnFZcklCbV9B?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "datum": "2026-12-16T04:57:26Z",
    "markiert": false
   }
  ]
