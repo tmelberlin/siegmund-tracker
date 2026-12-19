@@ -1,6 +1,6 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-19T11:24:27Z",
+ "aktualisiert": "2026-12-19T18:01:38Z",
  "items": [
   {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Widerstand geht anders",
@@ -50,6 +50,13 @@ window.NEWS = {
    "quelle": "dpa-factchecking",
    "datum": "2026-12-18T11:56:27Z",
    "markiert": true
+  },
+  {
+   "titel": "Ulrich Siegmund: Frauenhäuser in Sachsen-Anhalt erhalten Geld – trotz Haushaltssperre",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN2xYQWthaGFoQzVPRFRNVFRzbnRxUldLQnBlU1NFdW9Qa1hJS1d1bVJpUGZHY3dwSFNZQ2dyMGRDUzVxQ01ramltMXUtWThTLWhCWlFnaHBOaE5CektwUnBMaU9XN1N1RVM1Y25HR2lNRjFuMVloVWZqQ1JhNXk2YlFsczhRLXY1LTItTkdMWl84SGFxOEwzX3lPZGQ0WE9lcWI4NEZBRUJkejhIaEdnbTVGR09saHlhOXZTTHNjWFB5d044RklFeDFVNUhhUQ?oc=5",
+   "quelle": "RTL.de",
+   "datum": "2026-12-18T11:35:18Z",
+   "markiert": false
   },
   {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Schulze setzt MDR mit DDR-Staatsfunk gleich",
@@ -169,13 +176,6 @@ window.NEWS = {
    "quelle": "Netz Trends",
    "datum": "2026-12-17T05:38:00Z",
    "markiert": true
-  },
-  {
-   "titel": "Ulrich Siegmund: Frauenhäuser in Sachsen-Anhalt erhalten Geld – trotz Haushaltssperre",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQXBIX29RUVJwM3F6QnZuLUpzMWJLMVJRNmJmQ3ZUbzN2RVRnTzUzTlQ4eS1fbW8tRUR3NlluTEVlUVc5NjRWNmQ1azQyRDBmNzBYQ0lRc3RRVGZ6bkt2RzJNLVEwWXdCbENueHRZV1g0ZUpqMkNvN291RnZYTjNyZFpZWEF5blJ5MTVuN19tZVJKdGNHT1ZwTmZBb3JFR0gyVWViZGc0VnZ2Y01zYU0xRVhEZTlJenNpeHlwcEd2NVU?oc=5",
-   "quelle": "RTL.de",
-   "datum": "2026-12-17T05:06:34Z",
-   "markiert": false
   },
   {
    "titel": "Wahl Sachsen-Anhalt im Liveticker: Landtag stimmt für Kündigung der Medienstaatsverträge",
