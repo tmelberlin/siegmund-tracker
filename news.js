@@ -1,6 +1,6 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-20T11:31:39Z",
+ "aktualisiert": "2026-12-20T18:07:05Z",
  "items": [
   {
    "titel": "Kann die AfD Sachsen-Anhalt ihre Einstufung als gesichert rechtsextrem aufheben?",
