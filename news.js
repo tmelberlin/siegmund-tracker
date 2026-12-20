@@ -1,7 +1,21 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-19T18:01:38Z",
+ "aktualisiert": "2026-12-20T11:31:39Z",
  "items": [
+  {
+   "titel": "Kann die AfD Sachsen-Anhalt ihre Einstufung als gesichert rechtsextrem aufheben?",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWUF4TUo3ckNFOEtBcG9IQlpqSEJadFNNRmctV0NYLWtEUXBEQmNiNmlNTGplUDgyeXcwYzFEaGowSUloQjI4RXA3cm5BXzJTaXR0cXpVN3pTOFBUdnE3eVVfNTRyWGRYZnlsSHJpWmhIUFc1Ul9xekl0aGtnWU5JbDE0Rl91UHVZbjk5cnJSLXJ2QTVUZF9kWlRIQ2VSajdyTGpZQWJNMkVmcDQ?oc=5",
+   "quelle": "ZDFheute",
+   "datum": "2026-12-20T05:58:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Nach Bundesratsbeschluss - Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHBncXl3ZjFDZ2lSazFtdEhsY3RUc1JlMWlLbGdQN3g1MXd1STd3ZXc1UHM1UVVtOV83c09VN1cxaXQ5NHpRdEt1UDRiR3ZENV9odVdSVW5qVzB5Z0lTR0JMemR3emcwc1lXV0ppM3NGSEFuZWhRZi0zVElNMlhHWXFNMzlTSkxKbjJXVE9fSkRkZHRVZHZCTVROMkdoclV0Ukx3cm9LeXR2M01ZSEV2NndqQ0ExemNvX3c?oc=5",
+   "quelle": "Deutschlandfunk",
+   "datum": "2026-12-19T22:06:13Z",
+   "markiert": false
+  },
   {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Widerstand geht anders",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNzdVbmNNU1NLbjRMTVZrdVpmbVpTSk5vbXhmdjVUTDRMTVZKVHNsWndpRGxwTzk0eHBXcTNiNi1uaU9YNF9TX3ZuYk1VYll5V2RxQm80MUpueEVCVGptYXdhbkl6OF94TmFOTWNUcktIN01oYm50Y2stdzJ0aENXMGRVUXFEQQ?oc=5",
@@ -196,6 +210,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXdnY5WGdoS3lSUFpMdURmM0FEY3lTQWhQWHNTemtNM01pSk15d2t2TmhEQnZwZGszeXYtRHZpN3VJSzhpY19ldmltZkFLdEV2MWV0QVpJa3lvNlpQdmZoV0VUZHJ6OU0?oc=5",
    "quelle": "tagesschau.de",
    "datum": "2026-12-16T22:02:18Z",
+   "markiert": true
+  },
+  {
+   "titel": "Landtag in Sachsen-Anhalt votiert für Kündigungsantrag zu Medienstaatsverträgen",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41aHJocjljdF9QUmh2cEZNX2tjei0ySTVTRE4wV1lrUDVTcW1PYkhfdHNhLVZsWVlVb2wxeWlMR0VDWE9RSE9BMUVHRnVUemtBN3JXRjlFcHM2enRWeFFGY1d1cllEa3VSaldjX3lsQQ?oc=5",
+   "quelle": "tagesschau.de",
+   "datum": "2026-12-16T19:38:38Z",
    "markiert": true
   },
   {
@@ -399,27 +420,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYU9YRjdwZU9TNUxja2FUd3dNdUNzVzRQQjlpbHlMMm0tdGdtSFdLRnpwTmJNLW9STzhodzBDdkpyUmlhZmpZOTJqbjF0TlVnTWFfYVUwTkFXWkxyVkFuVERNYWEtSVlWQ2Z0SnR4R1dOR0t5Z1NsWGVGRWNlNkdWNHJGbGRlVjZFY3d6djIxM3RLejVJaHdnUHJGOEFkN0JUaEZnRk5PWjZlM2JMM01WeGV6SVc4cTV4NWMwcFZzQzJLZ1VCaGxyUWdDaEtvN0dqTWFhS3ZtUkNwMUFPUXc?oc=5",
    "quelle": "T-Online",
    "datum": "2026-12-16T14:02:26Z",
-   "markiert": false
-  },
-  {
-   "titel": "Wie Siegmund und die AfD ohne Mehrheit Fakten in Sachsen-Anhalt schaffen können",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVlItU1B5NC1xZndHT3VYRVZNTklLeWZiWF9SbTJDUkM1bzFLa0w2OEVaeXE4SnlsRTV5a212akx3QXVOMy13Tk5fc1hNbVJkM1ZVR2Y2WU9nT2hsNllxa0RkT2VNcFhkS0hhSHl3dnN6MmNfZTZOb1dXUzZsbFB2NVR5UktPX1VoeTdEY2U0Mk1URmtKSm0wdFBYYlZOTElUa28zWmVpN0ZkNFhCWUNRSENtdjlBblJnVEZxWjdfRTRYYklITWNQcDhKRC1ZV2RraHc?oc=5",
-   "quelle": "Berliner Morgenpost",
-   "datum": "2026-12-16T13:16:07Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Haushaltssperre trifft sämtliche 19 Frauenhäuser – Prien nennt Siegmund „Gefahr“ für Gewaltopfer",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQemc1dGJiTVljaGlBa0J4eXIzbWljaGR5RUR0SU8xSVpvMldZQndUenJhOGU4ZDYyNG1Jd0dEbE1wUC05dTM0UHNQOXEtTHNXZUpweVZLUXRQSC13dkE4WlZLVHZxVEFrMHd6SHlrQ3VvVl9IRUdVU3VkR2pJeEZJU1ZiaTlPSTNRbS1RaWlwU01uRXpHTXMzeFdqNnZiLU5NdmhSR1ppTndSZDNkNE5jcGItYll4UHRuLTJpeUZmV2pFRWlwR1R5T1IyZ3M1UVRHclladW42MkNFZktlS1REUG1fSnRkUzVVRmM2aklKUHpkSENybUhRRlhuOW0xTXFWajd6dGs0RHJ6MjZqUWlUS3RTSmg4QQ?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-16T12:13:05Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt - Sven Schulze: CDU-Politiker übernimmt Verantwortung für AfD-Ministerpräsident",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPYUVxUVRqRDRJVkhucEEtejg5eWZOamsydlBfdlNQdzQ4WmtJRlhVamxWd002bmJlX2hYTzcwQjVTMjlLeXlCQ29SQUd4QWpKOV94TFBCaHdraWY1YkoybHJzSng1N1I3RElBajA4U1FRZi1aUl9qNEtfX2xmaHQ5U3FwSThyRFVlMWhFQ3Zja2J1SjRaZm5SUWxNeDQ3YklrTGNzQmN1SEdRbFVxNmt0X21nNnNyTHBxR0RLSkZ4Q0hJMlFua19Dc0FMWWI0M0NoLVVjN0ZVSFVYeDBkY2s0R3p4RW15ck91WmVrTm5jOWxibjZwd2QzMmd0cklab0VaWGlXaUY0WQ?oc=5",
-   "quelle": "Spiegel",
-   "datum": "2026-12-16T11:08:00Z",
    "markiert": false
   }
  ]
