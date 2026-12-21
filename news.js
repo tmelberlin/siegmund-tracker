@@ -1,7 +1,21 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-20T18:07:05Z",
+ "aktualisiert": "2026-12-21T14:03:04Z",
  "items": [
+  {
+   "titel": "AfD‑Landesregierung schickt Siegmund-Vertrauten Laurens Nothdurft in den MDR-Rundfunkrat",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVzA0ZGtqWlRxajBsVUJwQk4yQ0Vvd0t6Wlp6YVhpdVRyNmdJeGI2ZGpZMWJXNXJIVDcxVFFESjlWT3hQVmRROVRxZHdKUEEweXdFRmJydnA0MWRDUDBEYlZQVW4tS0xwSWNFdkM0MUw0Y3hnVjI1MTFOQ29iX05UYUg3QjFod2FhMWdVb3ZyVWhxNkVLNkxhaUtUd1k5MzVEWWk4Um1rWXR1SmNUMnRVY3Z5aUpwb0pkZmZ4ek95SjBTUnF1MUpuSUNFLVQ2Z3lRYVJZNUx0RHJVb0FqN2ZYeWVpWXNRNmdzX0lOZUViZDgzWnNUcjY0?oc=5",
+   "quelle": "WELT",
+   "datum": "2026-12-21T06:01:18Z",
+   "markiert": false
+  },
+  {
+   "titel": "Medienstaatsvertrag: Sachsen-Anhalt will raus aus dem MDR – was dann aus dem öffentlich-rechtlichen Rundfunk wird",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNG9FdnAzYmtmX2tGRG52UkRwalFlSzlzLThqejZJMzRfQnhBOVNCZktxbmtkWnA5Nlp2ZGFIVHlESU5hbzNLT3dFMEdXR0hsa2cxVmUtamhqX196RW0yTzFvQkNoYkVwcVdZYlF5dnFVNnFyNnBQblRFcVhXczZhYnptcXhldEFJWnBPXzROVTEwZ3pVZWdrZHVRQlNUMUQxTjlGc28tVHAxSko3a0dwOWxwT0FlM2pwRlBNeENXTWRIVDNJQlJVbkxtZkpOOWo3eTl2eEk1QXFWRjd3OHBtd2ZHNl9sM0xKOWJtR0M0VkkyTVNEWWRhX1ExVTRIRnhDV1d6bTRJUjltSkJLUDJzNnV5WQ?oc=5",
+   "quelle": "WELT",
+   "datum": "2026-12-20T08:00:00Z",
+   "markiert": true
+  },
   {
    "titel": "Kann die AfD Sachsen-Anhalt ihre Einstufung als gesichert rechtsextrem aufheben?",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWUF4TUo3ckNFOEtBcG9IQlpqSEJadFNNRmctV0NYLWtEUXBEQmNiNmlNTGplUDgyeXcwYzFEaGowSUloQjI4RXA3cm5BXzJTaXR0cXpVN3pTOFBUdnE3eVVfNTRyWGRYZnlsSHJpWmhIUFc1Ul9xekl0aGtnWU5JbDE0Rl91UHVZbjk5cnJSLXJ2QTVUZF9kWlRIQ2VSajdyTGpZQWJNMkVmcDQ?oc=5",
@@ -332,13 +346,6 @@ window.NEWS = {
    "markiert": true
   },
   {
-   "titel": "Medienstaatsvertrag: Sachsen-Anhalt will raus aus dem MDR – was dann aus dem öffentlich-rechtlichen Rundfunk wird",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNG9FdnAzYmtmX2tGRG52UkRwalFlSzlzLThqejZJMzRfQnhBOVNCZktxbmtkWnA5Nlp2ZGFIVHlESU5hbzNLT3dFMEdXR0hsa2cxVmUtamhqX196RW0yTzFvQkNoYkVwcVdZYlF5dnFVNnFyNnBQblRFcVhXczZhYnptcXhldEFJWnBPXzROVTEwZ3pVZWdrZHVRQlNUMUQxTjlGc28tVHAxSko3a0dwOWxwT0FlM2pwRlBNeENXTWRIVDNJQlJVbkxtZkpOOWo3eTl2eEk1QXFWRjd3OHBtd2ZHNl9sM0xKOWJtR0M0VkkyTVNEWWRhX1ExVTRIRnhDV1d6bTRJUjltSkJLUDJzNnV5WQ?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-16T15:33:16Z",
-   "markiert": true
-  },
-  {
    "titel": "Landtag in Sachsen-Anhalt votiert für Kündigungsantrag zu Medienstaatsverträgen - Sven Knobloch, MDR",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fYk16WThtYVFZd3BLUFFJTWxkUkxxLThBbG1WdHV6TWxZSm5uNEF3aVdiVDJDLWlZZm16N0JTOGw3c3QzWFEyMHl6ZG4tZ0dGdXhKX3JYM241X2g2Q0RV?oc=5",
    "quelle": "tagesschau.de",
@@ -365,6 +372,13 @@ window.NEWS = {
    "quelle": "AD HOC NEWS",
    "datum": "2026-12-16T15:18:11Z",
    "markiert": true
+  },
+  {
+   "titel": "Kunstfreiheit: So will Sachsen-Anhalt die Kultur in Zukunft schützen",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSHpYNFZneXdPLXFHYWxHVFlMN3JEWW9kQk9BekkyZUxPX3BiSkxiNWNFdDRHRDU1QjRaU2RNMklsQkYzOERGX3dMd2xxNGtjUFF4Q2xqSnVuUDRYdm85dTNIai1pb2ZOVUdWRE5COVJuOEZNT2lHUDBSZzdUaGYtVXVpbWprLVFXUm5xcDhXZ1YxYy1UdzNuR01HS3RJemg2Q3I5Nzl4S1NudzY1UE5SanFyVTF0QUNRX0pKWkk4T1JoeThpU1k0WnRScHpLdkNRRkFQT2VTVVg?oc=5",
+   "quelle": "MDR.de",
+   "datum": "2026-12-16T15:05:57Z",
+   "markiert": false
   },
   {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Rundfunkverträge werden gekündigt!",
@@ -407,20 +421,6 @@ window.NEWS = {
    "quelle": "tagesschau.de",
    "datum": "2026-12-16T14:09:38Z",
    "markiert": true
-  },
-  {
-   "titel": "Landtag in Sachsen-Anhalt stimmt über Kündigung von Medienstaatsverträgen ab - Sven Knobloch, MDR",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FQ0hWV0xxUnlMeDlPbnBndFlrdTBzNFRwbkVJY3RMUGF3QU8tajFIendZc2EtTXgxOVRNMF9OaTZvNklDTklJbmxPTjBPOUFpbXg2S204dEJNZlFqaW5z?oc=5",
-   "quelle": "tagesschau.de",
-   "datum": "2026-12-16T14:09:38Z",
-   "markiert": true
-  },
-  {
-   "titel": "Sachsen-Anhalt | Schulze: \"Dann ist der MDR hier heute Nachmittag tot\"",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYU9YRjdwZU9TNUxja2FUd3dNdUNzVzRQQjlpbHlMMm0tdGdtSFdLRnpwTmJNLW9STzhodzBDdkpyUmlhZmpZOTJqbjF0TlVnTWFfYVUwTkFXWkxyVkFuVERNYWEtSVlWQ2Z0SnR4R1dOR0t5Z1NsWGVGRWNlNkdWNHJGbGRlVjZFY3d6djIxM3RLejVJaHdnUHJGOEFkN0JUaEZnRk5PWjZlM2JMM01WeGV6SVc4cTV4NWMwcFZzQzJLZ1VCaGxyUWdDaEtvN0dqTWFhS3ZtUkNwMUFPUXc?oc=5",
-   "quelle": "T-Online",
-   "datum": "2026-12-16T14:02:26Z",
-   "markiert": false
   }
  ]
 };
