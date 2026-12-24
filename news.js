@@ -1,7 +1,28 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-24T13:08:10Z",
+ "aktualisiert": "2026-12-24T19:45:09Z",
  "items": [
+  {
+   "titel": "AfD - Medienberichte: Sachsen-Anhalts Justizminister stellt verurteilten Gewalttäter als Büroleiter ein",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeXhxYWtaZE9uQUJhUTJubkhLcXdJcmI4R05pWDNWLUxzdHAySzcwdUlMWFZkVFA2Tm81TVpCeXVYM1E0SzZ3a1JBajB1bUpuUUZKR1g0aVB1UU93Qm1mMkwtOU5ob0g0Wl9KbzR2ZXNCMlBwWkVHMUxZZzY2dGdmejh4Z25HdjJTdXVBblZ2d1B1cFByR3B2S1NkLU9mcWN2cGFNVmppalNyMnA5bW8xVFNzamdMdjVvZVhUQmZZQmdHNG1qWTZZX0JlUWF1eFg1NlZpeg?oc=5",
+   "quelle": "Deutschlandfunk",
+   "datum": "2026-12-24T17:33:56Z",
+   "markiert": false
+  },
+  {
+   "titel": "AfD-Regierung in Sachsen-Anhalt will Einstufung prüfen lassen: Staatsrechtler sehen Hürden",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWE1kYy04cVM1SmU0cGdJaGpGaU4xR2puN2VOcGh3OS0wSUE1aVRCN3lfNnNBMHlRNGlMSVplMXBfTUN2NlFsV3ZsNHZTWFlFbnFFcHd5dFRlQkUzdkNZV1dmUjZNUmFfZTlQdUVLNlVjS3VLUXdZR2UxOEEwOVZCQkl3eVBHQ25TN2pCSGw4V2gxLU14bTRqdHBMdjM0WlFmSldFY2YybXZpdmhXdF9YR24wVEpNV20zZWRvVlNJODZ5Q3VmcEtSdnVmWXg1VHJ4MWVLTG1Sd2ZzNTBFOUY5dlJ3Q0R6bW9OZlZLaXlRWXNmZ0JpQmc?oc=5",
+   "quelle": "TAG24",
+   "datum": "2026-12-24T12:49:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Heiligabend: Wie seine Vorgänger: Siegmund besucht Feuerwehr und Klinik",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZzhnM1BpTm8yYzhRb0ZlX2E0WnpLNDhSSU5rZXpGSGwzMDlfNHdZWFQtV01mNlFReEJEYy16b1VVYURmTGJnMjg1d1A3U3NJZUNfOTBaVlJUWFBhbWlmV0l0MWlPYndJZGl4OV9nTWh4WVZOV01WLVBSS293WkZVZ2pOdzl1WU9KNm0yVGtiRVhJcmgyaEEtZHEyZ2tSV0NKbUxpSlF0ZmotdXlNd2RHbFhYQmRvQ2tHZ09oS0hlb21VcG9oOEhzdmgtVzUtU3JSQ1gyLTdhZDQwTXFC?oc=5",
+   "quelle": "STERN.de",
+   "datum": "2026-12-24T12:40:15Z",
+   "markiert": false
+  },
   {
    "titel": "Daten zur NGO-Förderung gelöscht? Die AfD-Regierung zeigt Mitarbeiter des Sozialministeriums in Sachsen-Anhalt an",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZEVEV2hHVmFXaTlCUkl0VXZoSTRMYUtQT1R4aHkwNGJsOWwtZVFmWFhXRDBVaVVBU1VLT1J0ekF1UUU3X0NhbFZrT0VRTVZSWmk5aUxxWW5rc1NxTDBhX1p2ajFBeHNqeUlnbGE1N1lHUEtISXFjdWVjcHRVZmhzdmpiVzBHNm1yOXBvaDFEUDhFSXkwdVNiWDZ6a1E5RjNoNElxT1h2aVotNUY1djBocFNOT3RuMF92ZWdmUkUtNlR3bHdpZDljMVhQc292bE1KUGtvZ3JBS1BpclYxbGVVN1l1Z1NQbTJka1loVnFfQkFkVWJKYzAyeQ?oc=5",
@@ -10,10 +31,10 @@ window.NEWS = {
    "markiert": false
   },
   {
-   "titel": "AfD - Medienberichte: Sachsen-Anhalts Justizminister stellt verurteilten Gewalttäter als Büroleiter ein",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeXhxYWtaZE9uQUJhUTJubkhLcXdJcmI4R05pWDNWLUxzdHAySzcwdUlMWFZkVFA2Tm81TVpCeXVYM1E0SzZ3a1JBajB1bUpuUUZKR1g0aVB1UU93Qm1mMkwtOU5ob0g0Wl9KbzR2ZXNCMlBwWkVHMUxZZzY2dGdmejh4Z25HdjJTdXVBblZ2d1B1cFByR3B2S1NkLU9mcWN2cGFNVmppalNyMnA5bW8xVFNzamdMdjVvZVhUQmZZQmdHNG1qWTZZX0JlUWF1eFg1NlZpeg?oc=5",
-   "quelle": "Deutschlandfunk",
-   "datum": "2026-12-24T10:08:23Z",
+   "titel": "AfD-Regierung in Sachsen-Anhalt: Richterbund fordert Erklärung von Justizminister",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN0Myb05fSHpodGJTLWdoTFJjZlVfZG4xQ1FiREhLeUJoeFoweTRHZGF1UUc2c1VzWEEzSVl1NTQ5b1RET1BZdGtMSkNlanVtREh4QllUUlhubVVQN1djN1Myd1NUREF6Umk2RHM0NkFKdzFpOFh1YTFEQm9kRVF2NktRa2RLRV9xckJJX2pZX0w3ZElZYVJZM2t0NnJyOURjcHcxSWZUekIzN0U4a0lXU0VDeXhnYUNIYnRkd1hBYmhmX3RWdDFzZnFvWVpZNEtMbWw3SXZMWU9zVVhRZnZZTkg1ekxIamZk?oc=5",
+   "quelle": "TAG24",
+   "datum": "2026-12-24T07:15:10Z",
    "markiert": false
   },
   {
@@ -194,8 +215,15 @@ window.NEWS = {
   {
    "titel": "Landtag soll im Januar zustimmen AfD-Regierung in Sachsen-Anhalt bringt Kündigung von Medienstaatsverträgen auf Weg",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU2lMdU9RQW01aHg1ZzM1RFhGTWMwYUZjcklwSzBHNFRNMFZ5QXRDeURvUTZWZ0JQS2NyLWpxS2FBaVVmNTFDUWtyLWtMYzZhWnhKVUlzQThWYW9yWlU5cmZyUnIzMkdJWmdwQWdGQTE4VEZhYWlsa1VZdlBGbWtpeGVjaS1OSWtJTTJjOVBnSktFSFh5c21fMGxRaExGcW80T1V6YXdCZEtuQVFWVkVtckxHYVRkQmQ3SjhWRkNaX0xqb2RBS21YcDl4UHo1T3NjYXhreHFXQkdzYlhIRV9QTGR3Vl9oUFVQZEhHSXBMSGRTcnk0V0JPRg?oc=5",
-   "quelle": "Der Tagesspiegel",
+   "quelle": "Tagesspiegel",
    "datum": "2026-12-22T13:26:56Z",
+   "markiert": true
+  },
+  {
+   "titel": "Sachsen-Anhalt: AfD-Regierung leitet Kündigung der Medienstaatsverträge ein - Video",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX0lHaTdpU1lqTEZ5akZwbFllTDBhTnJuUS02bXFqNmtoR3BWNjJPdXQ4YjR5dktRd192LWVfUUdvVElTbmd4OS1EcXhNaHpJMzVVOVB2Mm5QbkdYeXZWSmgzQW5LbkthU2V0dHRSUU9xMHBkOFViY2QydmhxOGh1QXAwTkhpTUlqc0FPNGdhZzRabHFIeF80Qm5pRzVneFB3XzcyZS1tdnFpTjBjWUdHZy1HR2dIVlJzWkFzUEsyb3l3QVF1dU1RUVRGYmFaZzVCSVZtTnl0eVBkbUlFV2ZJamFsdWl3UQ?oc=5",
+   "quelle": "WELT",
+   "datum": "2026-12-22T13:21:37Z",
    "markiert": true
   },
   {
@@ -311,6 +339,20 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Ulrich Siegmund will weniger französische Klassiker in der Schule – dabei erklären sie, wie Politiker uns verführen",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbHBwT00wRGQ2cVl2R0VxTDVhYTB5OVVSUlREdkRQNnpjM0kyd1JITE9NTlhVTUVHRE5NX0pIdFpRUkppM01hTlNUVGNrMFkxWTVjeVpkR2oxWEcyLXJRNXBrZlpCdjZmcG1kTjBkbUpLb0pvVHRub2VYN2w4WEFCS2hEUkl2QmtfbUhKWWJoYXJSb2RrZVJLUHRCTDNTSnFpdGFlYTE5QmJXQ3lMV2hUcVVBLXJZa3RLWjhaUndWZDZRNnBpN1BLaW5uU09wdGpJMEh0cjFfeEpSVkI5Yk1OaTRB?oc=5",
+   "quelle": "Frankfurter Rundschau",
+   "datum": "2026-12-21T10:39:02Z",
+   "markiert": false
+  },
+  {
+   "titel": "Siegmund schickt umstrittenen Kanzleichef Nothdurft in MDR-Rundfunkrat",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZExzR2drYUdibktmNXJ0WC1fcnNsaE93UnVTSURjZS1OVEFZNHpFczI3MzJNYVVoSmNvM1JpendiX0lxRUR1d3dCbzU3SkM3aVN1X0J0ZEtGd0FUdnlCMU96SUdqLTU3ek5lUVZ5SGhMQ1RnTmhXZWJZLVVQZUtIdTlGclp3YjQzbllxWWM0aUhwa1RKak9uSmNGWi0taTlEajVBanRMbWR4UHNVQVAzMnNfeFVRa09TNEQyc3psdHROdHBfbWYzOVJPTGVOWmg2YU82ZEFOYkdFNDRj?oc=5",
+   "quelle": "T-Online",
+   "datum": "2026-12-21T09:36:31Z",
+   "markiert": false
+  },
+  {
    "titel": "AfD in Sachsen-Anhalt: Siegmund-Vertrauter im MDR-Gremium - Video",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdUlXY09YVzVsT1hTbEJXTVlnOGlUSEMzNXp5YkhJQWdJNS1wYkYxSFpUUnB5bUxJNE1jR0l6dm9oVkV6SU5fYXpiU0xKbW0wMEhyRUppSkxSWFR6YkFZblVzZDEyaWp0MEpKZ3ItaEpQQ2NFUDJWcktHenJuTUtrMlNDOGpvcE5vRVFLay1FWm42NV9SLW0wMGYzdkNtNkd2RGdWUjlkcmpBN2Y3Z2lQbVY2a3pZdEN5X19ZcnZ0YUxXbEZhU0tFUkJJZw?oc=5",
    "quelle": "WELT",
@@ -378,48 +420,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNU9sTVh0ZTJJa3Fob1VCa01WdERZVjdiV2hNa1VwampjblFFNEZtaHJSTzlmNWlLVlFiNmhyblRyOGJWTWVJZ2pnMnlRZVFyV3BZNThzWENMTC1ma2N5TzEzeFhXdjVzYzAxcmFRNWdrTDdYLUlaZEpZTDA4eVAzVTZJa0twWUJTNHRPdWN0a1NOeTh6TWdFZkItUnZ3LUhETHZkcDJyVEpJMWVGVWFWRVJ0UmlEV054dDRtNzhBRmFHdG8?oc=5",
    "quelle": "Nacionale",
    "datum": "2026-12-19T18:28:33Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Neue Regel für Beamtenanwärter wird gekippt",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNREhFWjBlcHVOcFNrYzdGZTlyQzhQRTZ1VW9iV3JaOUlFU2tkaFVGR0VPb2hDa2IzOFdLSDNzVGhOY1BmNlZSQlV4b3lYQXJOeHZBUEJOTXhGbHJMRGZ5cG1HSndwdy1yZ3JLRDFlQ0pvZ2RCYmlCTmo0eXZBQTdtN0ptT3cyb1lKVDh2TEFSQi04Sk1DOHVtcXM2TWdnMTBrRWFQN3dubkttMm43S0RuTFprbGdkOXM2b05OTFIxNkctSlBOUXk4bEdPVk02YnFYRmlvTHJ6U1labnB4a3p3M1lnVQ?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-19T14:28:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt kippt Beamten-Regel – Sicherheitskreise mit brisantem Verdacht",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRVd4RHZfNXRpcFQxdUNBMU83NW1oS2hUSlFFc0lRVHVYdWxrRXJYR2NXOGtGODEyQ1B3YkxLT3RSUXlLSnFlLUE2T0pzXzBWRkdCSGJuR1JNdUY1UXhsRDBJNUZHNC1TcUk1UXRMR2dtZV8xdVVHcEY2YXpWaHVCNl9VOFVEOG9PVktuRERoc3NRX1FUVlptNGVBa3BMbDlrWjU3Z0hkeU9BNWJ5dXMtYzNMM19XcFRaMWJr?oc=5",
-   "quelle": "WEB.DE",
-   "datum": "2026-12-19T14:23:06Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Widerstand geht anders",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNzdVbmNNU1NLbjRMTVZrdVpmbVpTSk5vbXhmdjVUTDRMTVZKVHNsWndpRGxwTzk0eHBXcTNiNi1uaU9YNF9TX3ZuYk1VYll5V2RxQm80MUpueEVCVGptYXdhbkl6OF94TmFOTWNUcktIN01oYm50Y2stdzJ0aENXMGRVUXFEQQ?oc=5",
-   "quelle": "DIE ZEIT",
-   "datum": "2026-12-19T11:06:14Z",
-   "markiert": false
-  },
-  {
-   "titel": "Siegmund lädt zum Kaffee: Kotzt dem Fascho auf den Tisch!",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rcnVybVpFalhxc3RLX1Yxc3JIcHlBTkZUV29XSDNJNVpZaUJ5UGdFUi0tUl9PNHVYMEVKdE1xRjhnUjdyWWFJME9McWp2SldMSXlXSlE2UzNuSWVtZkROeG9vTDFIdzJY?oc=5",
-   "quelle": "taz.de",
-   "datum": "2026-12-19T09:20:33Z",
-   "markiert": false
-  },
-  {
-   "titel": "Heikle Doppelrolle: Rechtsextremistische AfD in Sachsen-Anhalt könnte eigene Einstufung kippen",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1RaaHExV29DTFN6X0RpNFZzWTFHSFFnYTI3aFcxMGR4ZnBwV0hEU1pEYlNHZVZITzcxUC14NjNDQUwwcnh4ZkZTbXJycktJSzJkRGllbWFZbWszR084UWJWSzdfY05sUk1uWjIxRmhHT2Z1UU1NWGY3S1oxOG5PZDF6a1dFeENZc1RMQ0FHNk5ZTkxxWEVHUkdkQU5peE5QWW5QOVpRcnRQS3RYaEVOMEFIaGs1R2RWMTJj?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "datum": "2026-12-19T08:38:22Z",
-   "markiert": false
-  },
-  {
-   "titel": "Siegmund - Sachsen-Anhalts AfD-Regierung will AfD-Einstufung als rechtsextremistisch prüfen lassen",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaUdxRl93cVhPQkZkcERmcllBUEJHMldoMThyUVd4NHVER01iWUMzMjQ0WktlRk5kUlViWW5maGJMVUNFVWVxSUtDT2cyVlhsdklQQ0toTU9fbVNCd2xBSkRLeDZxcW1qZjVyMzJ3SVRBYzBYUFUyUmNVSTRKLWx5Q2RvX2dUTm5xQmVPckU2SDhOY25HX2p2WG5wc3hYUmQzcUNNd2ZoZWgxSGRINm9oOWpzbkswWWxzWjJXcWxWdk1qRktxZTQw?oc=5",
-   "quelle": "Deutschlandfunk",
-   "datum": "2026-12-19T06:22:40Z",
    "markiert": false
   }
  ]
