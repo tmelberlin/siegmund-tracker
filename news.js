@@ -1,7 +1,14 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-25T12:58:16Z",
+ "aktualisiert": "2026-12-25T19:32:02Z",
  "items": [
+  {
+   "titel": "Leere Büros und Daten-Panne: Siegmund hadert mit Übergabe in Sachsen-Anhalt",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXFab2ZCajZWVFFBcG9WdGl4dkhsNDdJTVh4V3hUYS1KMkZBWHAxTGNhRTFhU1FxR2NjYWhCY3VUOEpQWkdEVFNfZ2s3Mms0dHdHM0xVZ3F2VHJjVlBubTlQelhhenZ2b2ZJclJVdTljcEk1ZmFJWXFoX0cyOFRUaVhRQ1Vrb056RGtjYWhpQjctUWRLRjdaMXFmNGc?oc=5",
+   "quelle": "DerWesten",
+   "datum": "2026-12-25T09:45:57Z",
+   "markiert": false
+  },
   {
    "titel": "Sachsen-Anhalt: Politische Einflussnahme? AfD-geführtes Justizministerium reagiert auf Warnungen des Richterbundes",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSTRMQUxlaWJiclotc2dJQVJJaDFZdFAydXp6c291b3dydzhLVG9ZRG1nenZaelJBTHZJdW11SXNNZGdOZlFFRWZJbF80dUt5RTEyOGVhejBvdGduWjh2Y2JrUExTbFpXTi04Y05aNHBRUjV6ejFoU0h1SmtRTmZvX2JCN0VKalViaEhZV0dKaFB1ZnlCcTBTb3B4NzJYRFBualh5LWFldXE1N3hjUnRJTVVCVVhxQTJScjQ2VHN6a3lSYVQzUFkxNFc2UFc1Z0xSYnJtTjB5cUF3RENTSFpGdGVPb0p5R3hEaWtleVlRNV85VlFkY245cVd5bWFwN2Qza05WYmNlZzJQNXFid2FqNVI3MlR1MjN1Rmc?oc=5",
@@ -38,6 +45,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Sternsinger: Kein Besuch bei AfD-Ministerpräsident Ulrich Siegmund",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTC1nSHM2YkNEODdGb2hJVUdTdXVMM0h5WVpaZmNQZHh4aWJyOU5CUG1pdktJVlZvRmxpcXY1YjdrSy1VNk51UmxCQnFmVTFrZkdfdTVFaUhaaVNFLUEwM19CNW10Zi0zSUQta1dWZE1BNm1kMG1RWFNRVjdkZGdJS1l4cmZOOWxnVDVzMW1CZml6TUFwdXdfSFhIUXBYSmNyVHBENUNYZjFLS3BjNEhhM1pCX1piNFc0T1pjbm9uWVNJSVF5ZkpRTkJ0WjRwdVR4a3loWVhWNjBRQlEwc3c?oc=5",
+   "quelle": "Kirche-und-Leben.de",
+   "datum": "2026-12-24T08:20:59Z",
+   "markiert": false
+  },
+  {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Richterbund fordert Erklärung von Justizminister",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQN0Myb05fSHpodGJTLWdoTFJjZlVfZG4xQ1FiREhLeUJoeFoweTRHZGF1UUc2c1VzWEEzSVl1NTQ5b1RET1BZdGtMSkNlanVtREh4QllUUlhubVVQN1djN1Myd1NUREF6Umk2RHM0NkFKdzFpOFh1YTFEQm9kRVF2NktRa2RLRV9xckJJX2pZX0w3ZElZYVJZM2t0NnJyOURjcHcxSWZUekIzN0U4a0lXU0VDeXhnYUNIYnRkd1hBYmhmX3RWdDFzZnFvWVpZNEtMbWw3SXZMWU9zVVhRZnZZTkg1ekxIamZk?oc=5",
    "quelle": "TAG24",
@@ -50,6 +64,13 @@ window.NEWS = {
    "quelle": "TAG24",
    "datum": "2026-12-23T15:17:00Z",
    "markiert": true
+  },
+  {
+   "titel": "Sachsen-Anhalt: Pressearchiv gelöscht? - Ministerium stellt Strafanzeige",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnJyNWtnckhVMGk0cTBFQ2hDVVlzRjlpWHU3MnAwM2tBNlZUd0dVb3VYOXhVYzBvUE0wVUNuSlZIN29rTXB3cDYzNGg0SzJNdmE0TzBiTF8zeEVFSnIyZWktbXZ1M0VmWi0xXzUyYVFTWEowaHk2cG01ajRHcUJiRC15X2ZRaTY2bVJzdGItQnFGOXFmS3ZxUlBkYnAyUzRUZExQdkl4aUw4V0lZZjdPZHNvM0YzUU9CcmU3ejNXaGF1RW1wU0I5dG0zd3NEWWJ5czh2dmtyT3h3N21qZ1E?oc=5",
+   "quelle": "STERN.de",
+   "datum": "2026-12-23T15:06:20Z",
+   "markiert": false
   },
   {
    "titel": "Sachsen-Anhalt: Auch ein Gewalttäter kann unter Siegmund Karriere machen",
@@ -110,7 +131,7 @@ window.NEWS = {
   {
    "titel": "Staatskanzlei-Chef in Sachsen-Anhalt AfD-Minister Laurens Nothdurft war bis vor Kurzem Beauftragter für rechtsextremen Verlag",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUlVGaGNDRGEybGNIdHQwdEFQcGFTUnZNcmp2eDUtU2FUUXJQRlhkWThBcFR3RkM2a0UyS1hoVjZvT2xpNkgtNUQ5cDNoaXBKUWh0N0trSVpUWjF2b0dEY1BzLXMxcWdicWU2bXVUTEtKazBZVHd5ZzVUcnhxeTlfd1VDTkpURUw0cFJuTXlKcmgxV0tkSEtmcmlXb3BFMm1yNi1rRVVtdTktMy1kT2xyNHZNLXlNbWRXNG1uYjBoRDBfT2xxcnpDdXd3Y2dldXZfaHN4aGJwODY2TDhIZF8zQW1KWGprRGVycF82M0ZZYlJKTnRTT1BmcXlqeWxfYUk4RnVGSg?oc=5",
-   "quelle": "Tagesspiegel",
+   "quelle": "Der Tagesspiegel",
    "datum": "2026-12-22T17:42:53Z",
    "markiert": false
   },
@@ -206,6 +227,13 @@ window.NEWS = {
    "markiert": true
   },
   {
+   "titel": "Siegmund stößt Kündigung der Rundfunkverträge in Sachsen-Anhalt an",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnEtck0tUWRfTE1tNmNYV0pRRG5fVVNFaC1VamZPN0E5Nld1TmpJVlFHWFcyXzZld3ZRX1ZfZDBOalk5NDJsSG9rQ01wTFoydG9RSnR4MFEtd0FmV0dWU2EyVmt0aWVaakVtR1ktWDNzWWczZjhJa0w5eXZmdDcyR0l6UGlKUXRZcG1NT3NTRkc5dVpINGh2MXpBQQ?oc=5",
+   "quelle": "Audimax.de",
+   "datum": "2026-12-22T13:43:48Z",
+   "markiert": true
+  },
+  {
    "titel": "Siegmund will Landtag per Gesetz in Kündigung der Rundfunkverträge einbinden",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQmNuYmV6X1I1Tl9Jd2JkcENUZ3QwclU5NEFzQl9zVTA5X2lmbHhiMVJYbm1yVnZZZklHT2N4dktiQVdZNUltMTBGMTR0Q0hMMHBNZjVxTG14c2E1OENxdUtvM2NNMDE2QVJiekk1OFJYUGIxbHhBUng5XzNDZWc5SDV6Q29SN21sMkh4eGJTTUZPOEFOVE9UZDZsZWFabjVPM2Y2dnlXbXZId0d3RE4yaUJWdFk?oc=5",
    "quelle": "upday News",
@@ -283,17 +311,17 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "AfD-Regierung in Sachsen-Anhalt: Vorschlag von CSU-Politiker - \"Bund nicht die Problemhalde der Länder\"",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1E1Wm9lenJzNWk4WXZNMkZBUzdaNE9Hb05FNUFBalBTTjV4V0luTm5ia3lJbE1BYmw5eUF4b1ROeU1kU1RMcjB4U0NrSHNaay1QdHRpWXRMdjRkNGFiVGJCMHhiQ2xwbGNJdnZEMXRPd1ctcUduY1AxS1Vqbi0xcjlPWXk2cHB2cUx0bGZqVnY3d0xwVi1YYUd1djl6RjBNa3JibWt1NUtNdVltLXd6d0lHVEV1a194OFhxc1JWeWxrdFcyUDdxdERqN1VfQnBtTl9BdjJ3?oc=5",
+   "quelle": "TAG24",
+   "datum": "2026-12-22T07:12:57Z",
+   "markiert": false
+  },
+  {
    "titel": "Große Pläne, wenig Spielraum? Wie Ulrich Siegmund Sachsen-Anhalt verändern will",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZW5oOUlVd3Z4ejhJcXdUdFp5b0hWWFg3NXBFOTgzUzMyU1VKQi1pbWpzaHROcEhDa3ZRWTFWbDlYTHpZdW94MDZXNkJfLW5CN1pVZUI5VXF2R2NVYVpzSWltaFc5QTRfbFk1S2tzTklYYmVzMm04bEdkOWVqdmxBWkNvT0VKczBRSzBmejUwZkVWWFFDZ3Q4LV9acFRvZnhxcnNYcWpZTjlUbzFHUURIWlQ1Q1JZOHlR?oc=5",
    "quelle": "MDR.de",
    "datum": "2026-12-22T04:01:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Vorschlag von CSU-Politiker - \"Bund nicht die Problemhalde der Länder\"",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcGE2dV9LZjVIbTBMMDExMHFLeElqN284d2tzTE4yaW91SXJyMldrdU1RVFczTGZKN0wyc0JJUVdVb3dFbHNyYURpdURSTFVzd2pmeXRNcEZZVTRIcVh3MWdPaDU1UFNCSXd6NHhOdWlLbExKNEtIWUVyS1p4TDVBTGFMWXFheU1zazVmUEdmRXFRYm12TFRUXzZpSDM4WmNuTVlPWEtKUmxxN2x4UTVzY0RFaEI0MVNwRHFiWFUyWW9udjlHaElLX2NvRmlrRmZOUS1OTkpkWDRzUE5ZaTRDbThwTTg4X0ZNeWRBM0lHYWl2Z09r?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-21T21:28:41Z",
    "markiert": false
   },
   {
@@ -322,6 +350,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbTJ6WktYQ0tVTUhWVDJSSXB3bWFxanl4WngyY3BuM2FvQlN6OE0wRmVlb0VpX3gtSlBySWY1QjZicDBJYnMzNEM5SGU1MG92ZTQ0dXAySS1KeGR1YlVSU1UtT21NNmNyNVM4NnYwMDNqLTZLLVZBY2JGRWJ0b1dZN1VPcXZKVHVuNm4zUElHaGl6cGYwaF9LX214SlEyS0lqcWVzMjF1MDJGSTBTZ0JuWVVGMUdudEVXcThpSnlpMGhodmlYQjRNel9VR0xrdw?oc=5",
    "quelle": "WELT",
    "datum": "2026-12-21T18:25:01Z",
+   "markiert": false
+  },
+  {
+   "titel": "Die Doppelmoral der AfD: Unter Siegmund in Sachsen-Anhalt zeigt sich das Dilemma",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPalNWWS03bWRnbHNuNHJCdVA5WmZIOW02WVNfbV9OeUtqZjJ5MnZPclpOaUw2QkZpajRRdldCQlB6NEc3ZHBfNUY4YUF4RWIxRkE5TVRxb3lqUmtPQVBDME04b0FzQWFMdF96ejlqcGdERE9zNkRyZVdZNllKWTZQbzc4bDJlVW0zZndSZElrX25UNEtqWnlFXzYzQzVFSzl6YnZyTVFuQ1VoTHZEMG5xQUFNdlJBY092UG50dkttblFxLUZYU204?oc=5",
+   "quelle": "T-Online",
+   "datum": "2026-12-21T15:45:50Z",
    "markiert": false
   },
   {
@@ -361,7 +396,7 @@ window.NEWS = {
   },
   {
    "titel": "Siegmund schickt umstrittenen Kanzleichef Nothdurft in MDR-Rundfunkrat",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZExzR2drYUdibktmNXJ0WC1fcnNsaE93UnVTSURjZS1OVEFZNHpFczI3MzJNYVVoSmNvM1JpendiX0lxRUR1d3dCbzU3SkM3aVN1X0J0ZEtGd0FUdnlCMU96SUdqLTU3ek5lUVZ5SGhMQ1RnTmhXZWJZLVVQZUtIdTlGclp3YjQzbllxWWM0aUhwa1RKak9uSmNGWi0taTlEajVBanRMbWR4UHNVQVAzMnNfeFVRa09TNEQyc3psdHROdHBfbWYzOVJPTGVOWmg2YU82ZEFOYkdFNDRj?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWZVTDlWRFBOQmRoSU9oOVZWcWVSVG5fcGJjbEdCby1vVm5xeDFzdUpHNEFHYTVBMGhOS1Rvd1FGWFg3UncwX3JsZUxnX2lZSUJpX2NKOThvdlQ2UW1zbWZSWkQ3RUVLY0NOcmtXbmsyN1Mtc1ZzazBBM1RZSHp2V3NlSVQ5aV9lUVNPUXI0d3JkRkprcnRqcThGaUdqdUlIMXVmN1RqM2hoM0FISGsyeHlWN3pjUTNTa3BJUjRSNllaWWtJV3c?oc=5",
    "quelle": "T-Online",
    "datum": "2026-12-21T09:36:31Z",
    "markiert": false
@@ -386,41 +421,6 @@ window.NEWS = {
    "quelle": "WELT",
    "datum": "2026-12-21T06:01:18Z",
    "markiert": false
-  },
-  {
-   "titel": "AfD in Sachsen-Anhalt: Alles nicht so einfach mit dem rechten Umsturz",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWxuYUo2WlZSMC1yeF9iNEt1dEl4MXdNVHRXNGJSblVoUFV0SWRQY2FUN0RnVm9wRU0tNWV3VEs1RUFHUWVrSWEycnlIQWh6NTdlTWtDTGRiSkQ4SkVzM3FHdHdoZFpnXzZTT3hsbUp0VDZmVDJLSllFMlo5RG53VnJPZmpxYldGaHYtZjFRQVFULUlRencxOVNDdG1QRm1faVNqS0R0OFNXbDduREdZN1RfUHdCWm4zWDg2WTNoTFMtUEU?oc=5",
-   "quelle": "Capital.de",
-   "datum": "2026-12-21T05:00:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "„Ein Wolf im Schafspelz“: Warum Siegmund auf Social Media so erfolgreich ist",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM3g2Ykg0Nmc4UVZ2SG4weGxGTU9lWUdtODk1cHRQemNtYV9ZSWpmcWNrN1VpUzlSSHRjVXFaT0hDTy1JbmxhQXpOOXpkb2otcDR0ZnBHUTR0TUVmMVhWam9zUjRLY19HSGJFNGVhNkl3bW5jTTZPT1g4VmlYT0dRZVJPeHZhNGtBT2xNZ0twd2JYTlQwNXZMVEZ0VHIzdHFqeU1WaTJMTEpLbUR5M3J2TGpTVzN5SnEza3FlV0w4OWtkdjctWlpBbw?oc=5",
-   "quelle": "Hamburger Abendblatt",
-   "datum": "2026-12-20T16:12:55Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sorge um Frauenhäuser in Sachsen-Anhalt: Finanzminister Kurth spricht über Einsparungen",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcjhxWWZkZmZCY0lfMnFJQ1VzMXFDT3FfbUxiNnlKZ09TbEtORU5rLVNqTEpJTENiNmxFOWx2dUthNDJrXzFZcWJlTmdRSU95TUl4MDFOc1hFUmlyaUd6Y0oxVi1iZlk2UjNQdWdBd2pORXcyZmh0QmZrSVp3V3RBRnVuWVBPUGptNnRzNXBrNXROMWpiSXNMdURsRXY0Qkc5c05wYWhvR0s?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "datum": "2026-12-20T13:41:36Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Minister in Sachsen-Anhalt: Laurens Nothdurfts Neonazi-Vergangenheit im Fokus",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbksyWGROYm53bGYwREFHSzZxS2FxcVNEQlZpc3RMYjFfR3dBaGUxZ1NpNVhEbzZkdy1OODFkcm9yblZhQUdPVGY0NDlaQ0VPN1hnS25vTzZRdlhpcE9NT1ZXdmZCTGxTTE1jMXZ5VjNGczZzWUpQRVh4OEdNRktROW1zSDBidElEVTlkWHhtRUJuMnNNZDhXeUhWbS04WmE1bl9RSjhqLVlUU3NjV25vLXJn?oc=5",
-   "quelle": "Schweiz heute",
-   "datum": "2026-12-20T12:50:27Z",
-   "markiert": false
-  },
-  {
-   "titel": "Medienstaatsvertrag: Sachsen-Anhalt will raus aus dem MDR – was dann aus dem öffentlich-rechtlichen Rundfunk wird",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQNG9FdnAzYmtmX2tGRG52UkRwalFlSzlzLThqejZJMzRfQnhBOVNCZktxbmtkWnA5Nlp2ZGFIVHlESU5hbzNLT3dFMEdXR0hsa2cxVmUtamhqX196RW0yTzFvQkNoYkVwcVdZYlF5dnFVNnFyNnBQblRFcVhXczZhYnptcXhldEFJWnBPXzROVTEwZ3pVZWdrZHVRQlNUMUQxTjlGc28tVHAxSko3a0dwOWxwT0FlM2pwRlBNeENXTWRIVDNJQlJVbkxtZkpOOWo3eTl2eEk1QXFWRjd3OHBtd2ZHNl9sM0xKOWJtR0M0VkkyTVNEWWRhX1ExVTRIRnhDV1d6bTRJUjltSkJLUDJzNnV5WQ?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-20T08:00:00Z",
-   "markiert": true
   }
  ]
 };
