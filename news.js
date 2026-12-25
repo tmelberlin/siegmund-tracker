@@ -1,7 +1,14 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-24T19:45:09Z",
+ "aktualisiert": "2026-12-25T12:58:16Z",
  "items": [
+  {
+   "titel": "Sachsen-Anhalt: Politische Einflussnahme? AfD-geführtes Justizministerium reagiert auf Warnungen des Richterbundes",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSTRMQUxlaWJiclotc2dJQVJJaDFZdFAydXp6c291b3dydzhLVG9ZRG1nenZaelJBTHZJdW11SXNNZGdOZlFFRWZJbF80dUt5RTEyOGVhejBvdGduWjh2Y2JrUExTbFpXTi04Y05aNHBRUjV6ejFoU0h1SmtRTmZvX2JCN0VKalViaEhZV0dKaFB1ZnlCcTBTb3B4NzJYRFBualh5LWFldXE1N3hjUnRJTVVCVVhxQTJScjQ2VHN6a3lSYVQzUFkxNFc2UFc1Z0xSYnJtTjB5cUF3RENTSFpGdGVPb0p5R3hEaWtleVlRNV85VlFkY245cVd5bWFwN2Qza05WYmNlZzJQNXFid2FqNVI3MlR1MjN1Rmc?oc=5",
+   "quelle": "WELT",
+   "datum": "2026-12-24T20:13:40Z",
+   "markiert": false
+  },
   {
    "titel": "AfD - Medienberichte: Sachsen-Anhalts Justizminister stellt verurteilten Gewalttäter als Büroleiter ein",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeXhxYWtaZE9uQUJhUTJubkhLcXdJcmI4R05pWDNWLUxzdHAySzcwdUlMWFZkVFA2Tm81TVpCeXVYM1E0SzZ3a1JBajB1bUpuUUZKR1g0aVB1UU93Qm1mMkwtOU5ob0g0Wl9KbzR2ZXNCMlBwWkVHMUxZZzY2dGdmejh4Z25HdjJTdXVBblZ2d1B1cFByR3B2S1NkLU9mcWN2cGFNVmppalNyMnA5bW8xVFNzamdMdjVvZVhUQmZZQmdHNG1qWTZZX0JlUWF1eFg1NlZpeg?oc=5",
@@ -215,7 +222,7 @@ window.NEWS = {
   {
    "titel": "Landtag soll im Januar zustimmen AfD-Regierung in Sachsen-Anhalt bringt Kündigung von Medienstaatsverträgen auf Weg",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU2lMdU9RQW01aHg1ZzM1RFhGTWMwYUZjcklwSzBHNFRNMFZ5QXRDeURvUTZWZ0JQS2NyLWpxS2FBaVVmNTFDUWtyLWtMYzZhWnhKVUlzQThWYW9yWlU5cmZyUnIzMkdJWmdwQWdGQTE4VEZhYWlsa1VZdlBGbWtpeGVjaS1OSWtJTTJjOVBnSktFSFh5c21fMGxRaExGcW80T1V6YXdCZEtuQVFWVkVtckxHYVRkQmQ3SjhWRkNaX0xqb2RBS21YcDl4UHo1T3NjYXhreHFXQkdzYlhIRV9QTGR3Vl9oUFVQZEhHSXBMSGRTcnk0V0JPRg?oc=5",
-   "quelle": "Tagesspiegel",
+   "quelle": "Der Tagesspiegel",
    "datum": "2026-12-22T13:26:56Z",
    "markiert": true
   },
@@ -325,6 +332,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "AfD: Thüringer Innenminister hält Personalentscheidung von Siegmund für rechtswidrig",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQY1RIWFFqVFBQLW9JaGxDZE9MVTZLUU81aEpFYklNVTNhamxfeENISmxPcWtWMnNMSjRtNWpOSEV3aUxPa1I4eVQzckpsb3VqTmJaRWFScW5SWDNfV1RUZnp1cnRpUVZhRG5MVk9XdmtKallVYWhOaThHSWJJYy02SlRzYzZqSWRQeG1sc2lweUtyMmRSRDFjTUdKRGh6bV9tNXg5bTdtMEc5VFhIVkQ1S3NnSElYSnVDSEo0Zm5ibnRwSzNZN1Vwb2Fmb0dSUm1PUmF3M2dpZWxOa1dRSkVPWjJweUlIdzFyR1Z5dkV2a0pYcFBVcWc?oc=5",
+   "quelle": "WELT",
+   "datum": "2026-12-21T14:30:17Z",
+   "markiert": false
+  },
+  {
    "titel": "Grafik mit Fehlern - Behauptungen über Siegmunds Kabinett nur teilweise richtig",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0b2duYXFhOXNkaVNHMDl0ZlY1ZWRYczdaVjFLWDFGV3FwRkhwS2FybGhGdXNCX29NMS0wcElkU0g3d1kxSmxDWTYtREc4R1ROeDdKb0lEczZvX0FiWlhFVUw5TndGWkpC?oc=5",
    "quelle": "dpa-factchecking",
@@ -388,6 +402,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Sorge um Frauenhäuser in Sachsen-Anhalt: Finanzminister Kurth spricht über Einsparungen",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcjhxWWZkZmZCY0lfMnFJQ1VzMXFDT3FfbUxiNnlKZ09TbEtORU5rLVNqTEpJTENiNmxFOWx2dUthNDJrXzFZcWJlTmdRSU95TUl4MDFOc1hFUmlyaUd6Y0oxVi1iZlk2UjNQdWdBd2pORXcyZmh0QmZrSVp3V3RBRnVuWVBPUGptNnRzNXBrNXROMWpiSXNMdURsRXY0Qkc5c05wYWhvR0s?oc=5",
+   "quelle": "Frankfurter Rundschau",
+   "datum": "2026-12-20T13:41:36Z",
+   "markiert": false
+  },
+  {
    "titel": "AfD-Minister in Sachsen-Anhalt: Laurens Nothdurfts Neonazi-Vergangenheit im Fokus",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbksyWGROYm53bGYwREFHSzZxS2FxcVNEQlZpc3RMYjFfR3dBaGUxZ1NpNVhEbzZkdy1OODFkcm9yblZhQUdPVGY0NDlaQ0VPN1hnS25vTzZRdlhpcE9NT1ZXdmZCTGxTTE1jMXZ5VjNGczZzWUpQRVh4OEdNRktROW1zSDBidElEVTlkWHhtRUJuMnNNZDhXeUhWbS04WmE1bl9RSjhqLVlUU3NjV25vLXJn?oc=5",
    "quelle": "Schweiz heute",
@@ -400,27 +421,6 @@ window.NEWS = {
    "quelle": "WELT",
    "datum": "2026-12-20T08:00:00Z",
    "markiert": true
-  },
-  {
-   "titel": "Kann die AfD Sachsen-Anhalt ihre Einstufung als gesichert rechtsextrem aufheben?",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWUF4TUo3ckNFOEtBcG9IQlpqSEJadFNNRmctV0NYLWtEUXBEQmNiNmlNTGplUDgyeXcwYzFEaGowSUloQjI4RXA3cm5BXzJTaXR0cXpVN3pTOFBUdnE3eVVfNTRyWGRYZnlsSHJpWmhIUFc1Ul9xekl0aGtnWU5JbDE0Rl91UHVZbjk5cnJSLXJ2QTVUZF9kWlRIQ2VSajdyTGpZQWJNMkVmcDQ?oc=5",
-   "quelle": "ZDFheute",
-   "datum": "2026-12-20T05:58:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Nach Bundesratsbeschluss - Siegmund will an Arbeitsgruppe zur Prüfung eines AfD-Parteiverbots teilnehmen",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHBncXl3ZjFDZ2lSazFtdEhsY3RUc1JlMWlLbGdQN3g1MXd1STd3ZXc1UHM1UVVtOV83c09VN1cxaXQ5NHpRdEt1UDRiR3ZENV9odVdSVW5qVzB5Z0lTR0JMemR3emcwc1lXV0ppM3NGSEFuZWhRZi0zVElNMlhHWXFNMzlTSkxKbjJXVE9fSkRkZHRVZHZCTVROMkdoclV0Ukx3cm9LeXR2M01ZSEV2NndqQ0ExemNvX3c?oc=5",
-   "quelle": "Deutschlandfunk",
-   "datum": "2026-12-19T22:06:13Z",
-   "markiert": false
-  },
-  {
-   "titel": "Was ändert Sachsen-Anhalt bei der Verfassungstreue für Beamte? Die Abfrage zu Extremisten-Gruppen fällt weg",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNU9sTVh0ZTJJa3Fob1VCa01WdERZVjdiV2hNa1VwampjblFFNEZtaHJSTzlmNWlLVlFiNmhyblRyOGJWTWVJZ2pnMnlRZVFyV3BZNThzWENMTC1ma2N5TzEzeFhXdjVzYzAxcmFRNWdrTDdYLUlaZEpZTDA4eVAzVTZJa0twWUJTNHRPdWN0a1NOeTh6TWdFZkItUnZ3LUhETHZkcDJyVEpJMWVGVWFWRVJ0UmlEV054dDRtNzhBRmFHdG8?oc=5",
-   "quelle": "Nacionale",
-   "datum": "2026-12-19T18:28:33Z",
-   "markiert": false
   }
  ]
 };
