@@ -1,6 +1,6 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-25T19:32:02Z",
+ "aktualisiert": "2026-12-26T12:19:29Z",
  "items": [
   {
    "titel": "Leere Büros und Daten-Panne: Siegmund hadert mit Übergabe in Sachsen-Anhalt",
@@ -8,6 +8,13 @@ window.NEWS = {
    "quelle": "DerWesten",
    "datum": "2026-12-25T09:45:57Z",
    "markiert": false
+  },
+  {
+   "titel": "AfD in Sachsen-Anhalt will Medienstaatsvertrag kündigen: Darum warnt Özdemir davor",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUlUb3Fhc1VKanlMR2NLUVRCQXoyZXlsdVg2aUxPUmZkMjNKMkFkdDBacDZuQi1URWxHcGotTFVwckdjb1RpZ2Z0eDhHX2VfQjIxUHZBTm42Rll6TDluM0NORlpWMmg5SS1INWpDSDZOVFVYQVdhR3hEb1lQRlRLY291M25CY2ZzS0xrRW1LOElNLVlwQVFneVhmUjY3Tk43Nnc2NEJINi14NkdWeDE0?oc=5",
+   "quelle": "SWR",
+   "datum": "2026-12-24T23:00:00Z",
+   "markiert": true
   },
   {
    "titel": "Sachsen-Anhalt: Politische Einflussnahme? AfD-geführtes Justizministerium reagiert auf Warnungen des Richterbundes",
@@ -80,6 +87,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Ulrich Siegmund: So inszeniert sich der AfD-Politiker wie Trump",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUIzNHpFcVlsdERUQXZtRzFyT2lDY2lFYnhfUUlrSGozakpiTGtJX0gweFoya19HY0hlTGVoSVl1eEZoQVFjRDlZaE9VcTlHRDc4MGo4UXdzWUtyX083YXNsTGM4aDhGblVTaWFTbTdsT1FaTzNMRXRTODlVYTNERXQ4NzN6TkdJTmtkemV2SkhjTWR3S2Z5d3h4OTl1NU1WdHB0azhmVTNDc0QydTd2SjUzOGZ4TEU1aGlLTzJFcw?oc=5",
+   "quelle": "BILD",
+   "datum": "2026-12-23T14:09:06Z",
+   "markiert": false
+  },
+  {
    "titel": "Siegmund: Gesetz zur Kündigung der Rundfunkverträge geplant - Panorama - SZ.de",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUy1HbWVIWTFTd09yS3dQbnJJc3A4b3B4YXhXbFJwNGZOYURTRkRJN2FDM29Hd1IxaklNLTlod1VjODlGMTJoV2RrVUc3RnY1bWJ6SmU2UE5XQW5MX3JlN0lneFAyY0hkeElTYVJacEFYaUx3bHAxQUFLM3RVbWNweGFGcGNfTGRKTXQtQUFMa0JOMUptVmJxc3RLVFNLRUFOQWlzLUNYaWYwbXVF?oc=5",
    "quelle": "SZ.de",
@@ -131,7 +145,7 @@ window.NEWS = {
   {
    "titel": "Staatskanzlei-Chef in Sachsen-Anhalt AfD-Minister Laurens Nothdurft war bis vor Kurzem Beauftragter für rechtsextremen Verlag",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUlVGaGNDRGEybGNIdHQwdEFQcGFTUnZNcmp2eDUtU2FUUXJQRlhkWThBcFR3RkM2a0UyS1hoVjZvT2xpNkgtNUQ5cDNoaXBKUWh0N0trSVpUWjF2b0dEY1BzLXMxcWdicWU2bXVUTEtKazBZVHd5ZzVUcnhxeTlfd1VDTkpURUw0cFJuTXlKcmgxV0tkSEtmcmlXb3BFMm1yNi1rRVVtdTktMy1kT2xyNHZNLXlNbWRXNG1uYjBoRDBfT2xxcnpDdXd3Y2dldXZfaHN4aGJwODY2TDhIZF8zQW1KWGprRGVycF82M0ZZYlJKTnRTT1BmcXlqeWxfYUk4RnVGSg?oc=5",
-   "quelle": "Der Tagesspiegel",
+   "quelle": "Tagesspiegel",
    "datum": "2026-12-22T17:42:53Z",
    "markiert": false
   },
@@ -185,17 +199,17 @@ window.NEWS = {
    "markiert": true
   },
   {
+   "titel": "Sachsen-Anhalt: Pressearchiv gelöscht: AfD sieht \"strafrechtlichen Eingriff\"",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxON2lOQVNBcU13aWlKTVBaWEZpeml1X2NzRzlLVlFLTlpHNld4TlB3R2ZhMl9pajRpZmxWdEtUeVBkeVMyTkdkZVQxWmw0b0dwVnMtZzJ3UHVlSXFHRWFkR0h2c2UwT1J6R291Rnprb1hUWFBHVEpqUHVjaUJ6R2FJazRzdHBBcTR0SFpQLXBZT19FSUQwdlIwNVVFOUx2cExFbm13bFowRHk3WVJFenByTThXZTI3UGtLcUtKaDA0ajUzclJxWkp2NF9TblFxRVlvY3lQTDdpdExnOGxHY0p0QThrQ1IwVk5rdGpEZkNuXzZyUjJkcWNHc3BvT25ZTkk?oc=5",
+   "quelle": "News.de",
+   "datum": "2026-12-22T14:09:02Z",
+   "markiert": false
+  },
+  {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Evangelische Kirche erwägt rechtliche Schritte",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVmJlV0xSUGQxbXU4ZkRnZUJnWFZxQmFDdU53enFGRFpuSHkxejVhVHB2aVdNdmNlUHZYdndVTlZXOVJhUmp6aGl0YWQ0ODkxeFFlMmNpd0ZFNHpwY3pxaVlIN1QzVWFsZlVqVjZ3cTM2TVozM2trMVlhNk00c0pESWRKX3VnQmNTdy1CQnFscnhYblI2U01GOXJtQTJFUUhib3FnNXpfVV9CT3lGME1PNTN0WGlEZDdKbTJCME9rRVV4T0RTYmh0ZzU4N21BbzJoOHVXNlpvMXBqYU1DaHQzMHNfV1hZUQ?oc=5",
    "quelle": "TAG24",
    "datum": "2026-12-22T14:05:31Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Pressearchiv gelöscht: AfD sieht «strafrechtlichen Eingriff»",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjh4RzJDbFFKRDNDRjV4MzhzRzFsOFNkSm5EZ0M5VXF0OGhjb09WSFR5UDJrYU9DLVJRamZnM21lX2FpeHQzNXYtWVB3QThWdWRVYW5LMVp0bFZ2M082THE3YXpYZEdCNzZvQ3U3T0hEMTdYV19sUmlWVm9UR2h5TW51aUNReUVSb09ZWlhBYTdjbFdkaGZNZG13?oc=5",
-   "quelle": "DIE ZEIT",
-   "datum": "2026-12-22T14:03:14Z",
    "markiert": false
   },
   {
@@ -318,6 +332,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Sachsen-Anhalt: Wegen Ulrich Siegmund! Katholische Kirche bricht mit Tradition",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWmdhejRKN3l1cG5qQUZuZDZBUjBURnFDT0pLdnJzRE1UWlk5YjFpNFEtcEUyTGRyVkdjQzVjeE1BbUEtcG95ck9DQWdBUUVwRUkyWkFabGNVUTBnb0FNV3NVYW00OGRzTE5RN3VFX2drSFpOYUFONXhUQzNYbEJoZVQ5aUxpbVdrVFpZRTlQME1YZVpXSjR3WGNWWllabzE3am1hVnN2REtKT1dPUWluekgxTmVBMmIyQ3BNQzd1T3loNXJySS1ZbEN2aEZibzVIbnc?oc=5",
+   "quelle": "BILD",
+   "datum": "2026-12-22T06:48:52Z",
+   "markiert": false
+  },
+  {
    "titel": "Große Pläne, wenig Spielraum? Wie Ulrich Siegmund Sachsen-Anhalt verändern will",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZW5oOUlVd3Z4ejhJcXdUdFp5b0hWWFg3NXBFOTgzUzMyU1VKQi1pbWpzaHROcEhDa3ZRWTFWbDlYTHpZdW94MDZXNkJfLW5CN1pVZUI5VXF2R2NVYVpzSWltaFc5QTRfbFk1S2tzTklYYmVzMm04bEdkOWVqdmxBWkNvT0VKczBRSzBmejUwZkVWWFFDZ3Q4LV9acFRvZnhxcnNYcWpZTjlUbzFHUURIWlQ1Q1JZOHlR?oc=5",
    "quelle": "MDR.de",
@@ -399,27 +420,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWZVTDlWRFBOQmRoSU9oOVZWcWVSVG5fcGJjbEdCby1vVm5xeDFzdUpHNEFHYTVBMGhOS1Rvd1FGWFg3UncwX3JsZUxnX2lZSUJpX2NKOThvdlQ2UW1zbWZSWkQ3RUVLY0NOcmtXbmsyN1Mtc1ZzazBBM1RZSHp2V3NlSVQ5aV9lUVNPUXI0d3JkRkprcnRqcThGaUdqdUlIMXVmN1RqM2hoM0FISGsyeHlWN3pjUTNTa3BJUjRSNllaWWtJV3c?oc=5",
    "quelle": "T-Online",
    "datum": "2026-12-21T09:36:31Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD in Sachsen-Anhalt: Siegmund-Vertrauter im MDR-Gremium - Video",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdUlXY09YVzVsT1hTbEJXTVlnOGlUSEMzNXp5YkhJQWdJNS1wYkYxSFpUUnB5bUxJNE1jR0l6dm9oVkV6SU5fYXpiU0xKbW0wMEhyRUppSkxSWFR6YkFZblVzZDEyaWp0MEpKZ3ItaEpQQ2NFUDJWcktHenJuTUtrMlNDOGpvcE5vRVFLay1FWm42NV9SLW0wMGYzdkNtNkd2RGdWUjlkcmpBN2Y3Z2lQbVY2a3pZdEN5X19ZcnZ0YUxXbEZhU0tFUkJJZw?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-21T07:55:34Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Neue Regel für Beamtenanwärter gekippt",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX3R1OExNeGlWNElJT0hWenowV0NuRWdKQ0VYNm1PekhLQVdja3VwVXVoREdmTEVYY210eWZXd0FfVHhIVmxhWXc2a3hYWDVwakVhbVBZaW1TQVN0UVo4aUZ1a3Y5T1ltaGJjVzlvV05nUGFFY0JlTVBLcklJRm1zZUtLWlFHdnJ3SmlKUkRzTV80dHdIbzlDZ2hBMnpxTE14WWE0bi1QdkZMemwwdHJUSnRQY20xTjlvNU85RjlpSGItQ0VHeF9XSl9mdGlZRUM2bWZIZkxnLS1LTzlV?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-21T06:37:44Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD‑Landesregierung schickt Siegmund-Vertrauten Laurens Nothdurft in den MDR-Rundfunkrat",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVzA0ZGtqWlRxajBsVUJwQk4yQ0Vvd0t6Wlp6YVhpdVRyNmdJeGI2ZGpZMWJXNXJIVDcxVFFESjlWT3hQVmRROVRxZHdKUEEweXdFRmJydnA0MWRDUDBEYlZQVW4tS0xwSWNFdkM0MUw0Y3hnVjI1MTFOQ29iX05UYUg3QjFod2FhMWdVb3ZyVWhxNkVLNkxhaUtUd1k5MzVEWWk4Um1rWXR1SmNUMnRVY3Z5aUpwb0pkZmZ4ek95SjBTUnF1MUpuSUNFLVQ2Z3lRYVJZNUx0RHJVb0FqN2ZYeWVpWXNRNmdzX0lOZUViZDgzWnNUcjY0?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-21T06:01:18Z",
    "markiert": false
   }
  ]
