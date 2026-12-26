@@ -1,7 +1,14 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-26T12:19:29Z",
+ "aktualisiert": "2026-12-26T18:36:45Z",
  "items": [
+  {
+   "titel": "Schlappe für Siegmund im Landtag – BSW macht bei Deutschtümelei-Antrag nicht mit",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHJSNVh4U2VjWFhVSlhxa1N0bm9VbndnX3FOdnZPelRweEQ4M3VBaVlQZjNCX0pPMGREa3lMSmtBRkV4VVVUbm1MTnlpUXd1TWNua1JZekthX1p4TDNua0tyaXptVERrOUdjSlFwc0I2TFRmYWJPUzVqVUc2NVluQzcwek9fV09YT212MC1kWWVsSkFsLW0tSGxfWQ?oc=5",
+   "quelle": "DerWesten",
+   "datum": "2026-12-26T07:43:17Z",
+   "markiert": false
+  },
   {
    "titel": "Leere Büros und Daten-Panne: Siegmund hadert mit Übergabe in Sachsen-Anhalt",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXFab2ZCajZWVFFBcG9WdGl4dkhsNDdJTVh4V3hUYS1KMkZBWHAxTGNhRTFhU1FxR2NjYWhCY3VUOEpQWkdEVFNfZ2s3Mms0dHdHM0xVZ3F2VHJjVlBubTlQelhhenZ2b2ZJclJVdTljcEk1ZmFJWXFoX0cyOFRUaVhRQ1Vrb056RGtjYWhpQjctUWRLRjdaMXFmNGc?oc=5",
@@ -413,13 +420,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbHBwT00wRGQ2cVl2R0VxTDVhYTB5OVVSUlREdkRQNnpjM0kyd1JITE9NTlhVTUVHRE5NX0pIdFpRUkppM01hTlNUVGNrMFkxWTVjeVpkR2oxWEcyLXJRNXBrZlpCdjZmcG1kTjBkbUpLb0pvVHRub2VYN2w4WEFCS2hEUkl2QmtfbUhKWWJoYXJSb2RrZVJLUHRCTDNTSnFpdGFlYTE5QmJXQ3lMV2hUcVVBLXJZa3RLWjhaUndWZDZRNnBpN1BLaW5uU09wdGpJMEh0cjFfeEpSVkI5Yk1OaTRB?oc=5",
    "quelle": "Frankfurter Rundschau",
    "datum": "2026-12-21T10:39:02Z",
-   "markiert": false
-  },
-  {
-   "titel": "Siegmund schickt umstrittenen Kanzleichef Nothdurft in MDR-Rundfunkrat",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLWZVTDlWRFBOQmRoSU9oOVZWcWVSVG5fcGJjbEdCby1vVm5xeDFzdUpHNEFHYTVBMGhOS1Rvd1FGWFg3UncwX3JsZUxnX2lZSUJpX2NKOThvdlQ2UW1zbWZSWkQ3RUVLY0NOcmtXbmsyN1Mtc1ZzazBBM1RZSHp2V3NlSVQ5aV9lUVNPUXI0d3JkRkprcnRqcThGaUdqdUlIMXVmN1RqM2hoM0FISGsyeHlWN3pjUTNTa3BJUjRSNllaWWtJV3c?oc=5",
-   "quelle": "T-Online",
-   "datum": "2026-12-21T09:36:31Z",
    "markiert": false
   }
  ]
