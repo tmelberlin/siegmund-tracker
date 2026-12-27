@@ -1,7 +1,28 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-27T12:33:54Z",
+ "aktualisiert": "2026-12-27T18:40:57Z",
  "items": [
+  {
+   "titel": "AfD-Regierung in Sachsen-Anhalt: Kirche benennt erste konkrete Folgen",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNnVXb0dLTWVEdjVkbUxEZlJDbWplaHdzeHdMMXFyU1dDSGdqb0Y4MW51RVlFTUZYMVJJV1p2Vm5vdGF3VlBkOUpidFNJeGljV0pMWUFwTGhYRERHMUNLZk5KUkIzaG81UjRhSVdwWldpTEpxTzN0d0FTUnlDUS1FTUwtZlpnMWdWdGNlWmpXa3F1MkNxMjFtcXZlSG0yaWNWcENVbFpIdm54dTRxLUVvaHZHOVRMMDBsaFAxemJIbFpRTDhybkdqN2hFWU53V1JJeHh2azA4OUtWQWFHc0lnb19sM0hUU2tsTVVJVWxqOHJ1QQ?oc=5",
+   "quelle": "Kirche-und-Leben.de",
+   "datum": "2026-12-27T15:34:33Z",
+   "markiert": false
+  },
+  {
+   "titel": "AfD-Verbot, zumindest in Sachsen-Anhalt – Siegmunds Neonazi-Kabinett zeigt, warum es nötig ist",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV3ZsdWZRVWZzRmlDV3V2VnhZaTg3THdSR2dqUmgyZVFqcjl3dmJqdy1PMnVYNThTMEhLV3lCdm5VelVmSW4xel9iN0plcTNIRnQwdFZGdjNDWDI1bG1nLVJzdXY3S0VLcXlWbDdOd1ctaVZXc0NXNFV1RlBUTG1vVFlzcE5VTlRhLW1XNXQ2RTlQMm1Eb1ZmbEUtMUtwblJvd0R6X1M5MWV0YXc?oc=5",
+   "quelle": "SZ.de",
+   "datum": "2026-12-27T12:49:15Z",
+   "markiert": true
+  },
+  {
+   "titel": "353.000 Pflegekräfte ohne deutschen Pass: Die Zahlen zeigen das Problem hinter Siegmunds Vorstoß",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2RpQ2FDWXJGSzFlRzktOEx5MVBZMFE3NFBLWmw0S1BPeUlaU0dJUnNCT1pmamxJNWVGNUNoYnAxUEp5TnpUUGhLQnIxRE9rY1RqdE14UHpsYW4wcjFNRWRxUEJTc0U4WlI2cXpFdU05Z082ZUw0bTN6eXJRVWQ2RWJEaUE4VzgxcmZyeFRvQkh0MVlFaWJ1WkpwWkxjS1NrWUZEUmZrU0lic0N6X01ENVpDUQ?oc=5",
+   "quelle": "Frankfurter Rundschau",
+   "datum": "2026-12-27T12:03:43Z",
+   "markiert": false
+  },
   {
    "titel": "Schlappe für Siegmund im Landtag – BSW macht bei Deutschtümelei-Antrag nicht mit",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHJSNVh4U2VjWFhVSlhxa1N0bm9VbndnX3FOdnZPelRweEQ4M3VBaVlQZjNCX0pPMGREa3lMSmtBRkV4VVVUbm1MTnlpUXd1TWNua1JZekthX1p4TDNua0tyaXptVERrOUdjSlFwc0I2TFRmYWJPUzVqVUc2NVluQzcwek9fV09YT212MC1kWWVsSkFsLW0tSGxfWQ?oc=5",
@@ -143,6 +164,13 @@ window.NEWS = {
    "markiert": true
   },
   {
+   "titel": "Sachsen-Anhalt: Wie weit reichen die Remigrationspläne der AfD?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWVdqQUpkNURjek5MbVRIWkRvVm1BaHl4VVIwWEplVkN4czRHV01JMjN2VXJiQ0dvdTNQR1MwQ1BjdE82NHUwbWVnV2puOTh2MHhYbC1ONUk2ME1NU0FTeGFzTjNNSEplMng1UmdXSE5XanBsTmp1NUM2ZjBVdHB5SFh4d2w3RGQ4VmthLVpvTXlWWHZpSWJ2M1VuQXMxSzVhb0NJeldqU2Q?oc=5",
+   "quelle": "Dosya Haber",
+   "datum": "2026-12-22T19:36:00Z",
+   "markiert": false
+  },
+  {
    "titel": "Sachsen-Anhalt: AfD-Justizminister heuert verurteilten Gewalttäter an",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0hOeWloVTlaQkh1V2tYZ3FrTkRBVnhuSzg1dzByTzJoTXpveDJoaUF0dW8yMnlJU0dPZTdWU05sVDhsZ0hMODVLc1RfZEMxWUJQMkdKVFJmU29KYTlhV3FZUXFSZ193N0JPcXZscU1vZktuQW9zampLbUZlWlQyeGZKVlU0ank4ZU43TXNBQTVXQURCdFdNb1E4a2REb3FKcFQ2Yzg4Unk4WVVYNzNUd09RZndLMHlveEpQYk5McXEwR1BCc2RxQnkyS284blNUcVdlcEQ3UEVMNDJOUXpxTjNFNW0?oc=5",
    "quelle": "T-Online",
@@ -237,6 +265,13 @@ window.NEWS = {
    "titel": "AfD in Sachsen-Anhalt: LKA-Beamter rückt ins Machtzentrum der Landesregierung",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2pSQWdIX2lYRzQtUURRNTQ5U2tUbk5zY25PNTNBZ2c1bWJiSEY2RUp4MlFHemRha0I4Nm5ySllmRk9IZjNoTzJSMldlVktiTjhTcFJJc1RfSGtzanVoT0xKRHRkQXNma24zaUlncXNBSVN2Nk9uX1FEdFMzSzE1WGVJWUt3NGplcHNtRlBLWlNCUmVMVVBfYjJQQWVNYkFwMWc5SmRhbGMtY2dVaHNpQ3B0b19PTW1OZ0ZjNUpQTWRnNUJ3My16T0EzSmFyQ0tXNUNZVmEwT25SRENrLWRheTdMWQ?oc=5",
    "quelle": "Spiegel",
+   "datum": "2026-12-22T13:56:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Kirche zeigt Rückgrat - Kein Segen für Siegmund: Sternsinger bleiben fern",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9sb0g4T0FjSmdER1VmbnJpa3A2RDNHbWVYdTNaMzNCdG15NVFDZWNyaGF4eXV6WHNrWkRnTHI3WnR5dw?oc=5",
+   "quelle": "Kronen Zeitung",
    "datum": "2026-12-22T13:56:00Z",
    "markiert": false
   },
@@ -386,41 +421,6 @@ window.NEWS = {
    "quelle": "STERN.de",
    "datum": "2026-12-21T18:41:09Z",
    "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Jetzt entgleitet Merz die „Brandmauer“-Debatte",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbTJ6WktYQ0tVTUhWVDJSSXB3bWFxanl4WngyY3BuM2FvQlN6OE0wRmVlb0VpX3gtSlBySWY1QjZicDBJYnMzNEM5SGU1MG92ZTQ0dXAySS1KeGR1YlVSU1UtT21NNmNyNVM4NnYwMDNqLTZLLVZBY2JGRWJ0b1dZN1VPcXZKVHVuNm4zUElHaGl6cGYwaF9LX214SlEyS0lqcWVzMjF1MDJGSTBTZ0JuWVVGMUdudEVXcThpSnlpMGhodmlYQjRNel9VR0xrdw?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-21T18:25:01Z",
-   "markiert": false
-  },
-  {
-   "titel": "Die Doppelmoral der AfD: Unter Siegmund in Sachsen-Anhalt zeigt sich das Dilemma",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPalNWWS03bWRnbHNuNHJCdVA5WmZIOW02WVNfbV9OeUtqZjJ5MnZPclpOaUw2QkZpajRRdldCQlB6NEc3ZHBfNUY4YUF4RWIxRkE5TVRxb3lqUmtPQVBDME04b0FzQWFMdF96ejlqcGdERE9zNkRyZVdZNllKWTZQbzc4bDJlVW0zZndSZElrX25UNEtqWnlFXzYzQzVFSzl6YnZyTVFuQ1VoTHZEMG5xQUFNdlJBY092UG50dkttblFxLUZYU204?oc=5",
-   "quelle": "T-Online",
-   "datum": "2026-12-21T15:45:50Z",
-   "markiert": false
-  },
-  {
-   "titel": "Jahresrückblick Das waren 2026 die prägendsten Themen in Sachsen-Anhalt",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeG1vRG5BMWZIRFVDWmlPeE1PWkJ1anIwbU1KeVNucjVRbjE5QzVSZUlUZmt4cG54eUhCSEVKRk9zYndEbG5RNFJmeGwzMDhzTDNXRng5c2tzWWFlV3I0bFVzX2lSak5YSmIyM0NuTzNDa2hsQW9rb2xOSWQ3Zmo1OHZYZkpRMDJKWDB5djRXeGFjWVZDNGhhZ3FYQ002am1tdExPb01XQ3p0a0VMMUI4ck5VVWhEdUFndERpZ2NrOTF3MmhXUXVVSHlNcDVwbFZscTYySVZqSXo?oc=5",
-   "quelle": "Volksstimme",
-   "datum": "2026-12-21T14:45:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD: Thüringer Innenminister hält Personalentscheidung von Siegmund für rechtswidrig",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQY1RIWFFqVFBQLW9JaGxDZE9MVTZLUU81aEpFYklNVTNhamxfeENISmxPcWtWMnNMSjRtNWpOSEV3aUxPa1I4eVQzckpsb3VqTmJaRWFScW5SWDNfV1RUZnp1cnRpUVZhRG5MVk9XdmtKallVYWhOaThHSWJJYy02SlRzYzZqSWRQeG1sc2lweUtyMmRSRDFjTUdKRGh6bV9tNXg5bTdtMEc5VFhIVkQ1S3NnSElYSnVDSEo0Zm5ibnRwSzNZN1Vwb2Fmb0dSUm1PUmF3M2dpZWxOa1dRSkVPWjJweUlIdzFyR1Z5dkV2a0pYcFBVcWc?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-21T14:30:17Z",
-   "markiert": false
-  },
-  {
-   "titel": "Grafik mit Fehlern - Behauptungen über Siegmunds Kabinett nur teilweise richtig",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0b2duYXFhOXNkaVNHMDl0ZlY1ZWRYczdaVjFLWDFGV3FwRkhwS2FybGhGdXNCX29NMS0wcElkU0g3d1kxSmxDWTYtREc4R1ROeDdKb0lEczZvX0FiWlhFVUw5TndGWkpC?oc=5",
-   "quelle": "dpa-factchecking",
-   "datum": "2026-12-21T11:58:02Z",
-   "markiert": true
   }
  ]
 };
