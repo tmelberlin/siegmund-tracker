@@ -1,12 +1,19 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-26T18:36:45Z",
+ "aktualisiert": "2026-12-27T12:33:54Z",
  "items": [
   {
    "titel": "Schlappe für Siegmund im Landtag – BSW macht bei Deutschtümelei-Antrag nicht mit",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHJSNVh4U2VjWFhVSlhxa1N0bm9VbndnX3FOdnZPelRweEQ4M3VBaVlQZjNCX0pPMGREa3lMSmtBRkV4VVVUbm1MTnlpUXd1TWNua1JZekthX1p4TDNua0tyaXptVERrOUdjSlFwc0I2TFRmYWJPUzVqVUc2NVluQzcwek9fV09YT212MC1kWWVsSkFsLW0tSGxfWQ?oc=5",
    "quelle": "DerWesten",
    "datum": "2026-12-26T07:43:17Z",
+   "markiert": false
+  },
+  {
+   "titel": "Was plant die AfD in Sachsen-Anhalt?",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1FuUG8xSHlSem1Xa1pDbGl4V3pKc1I0QlZGTVc1S1JlZ0dmbllkVE92VEsxT3RKdUt5dWl5Qms5NnlvYmNHMEJtbnR0Zl81WHhsZVRFLURJbGtlb2k3MFZaMEl3RUlESThRMVJQSEdoczhIaG5hMUJqUzQ3MncxOA?oc=5",
+   "quelle": "Perspektive Online",
+   "datum": "2026-12-25T12:30:38Z",
    "markiert": false
   },
   {
@@ -56,6 +63,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZEVEV2hHVmFXaTlCUkl0VXZoSTRMYUtQT1R4aHkwNGJsOWwtZVFmWFhXRDBVaVVBU1VLT1J0ekF1UUU3X0NhbFZrT0VRTVZSWmk5aUxxWW5rc1NxTDBhX1p2ajFBeHNqeUlnbGE1N1lHUEtISXFjdWVjcHRVZmhzdmpiVzBHNm1yOXBvaDFEUDhFSXkwdVNiWDZ6a1E5RjNoNElxT1h2aVotNUY1djBocFNOT3RuMF92ZWdmUkUtNlR3bHdpZDljMVhQc292bE1KUGtvZ3JBS1BpclYxbGVVN1l1Z1NQbTJka1loVnFfQkFkVWJKYzAyeQ?oc=5",
    "quelle": "NZZ",
    "datum": "2026-12-24T12:07:05Z",
+   "markiert": false
+  },
+  {
+   "titel": "AfD-Regierungschef Siegmund macht einen auf Trump",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBIX0E1ZkdYb2UtSVJMLWQ3MXZSZ3c5VmttNXNBMDR2dFUtSHdpV1FKb1p4bm50Zk9pbE5pamRRd3FsLWw4c0hVUmgxVDh0QXJiWHZUMllMR00xbm1tb0g1bE54Z2JoMF8tVHF0Yi1MNktYLW9hSHlOblFWYUJ6WUNjWGtfNlJ0V1E2bHMwb3VmTEU?oc=5",
+   "quelle": "Nau.ch",
+   "datum": "2026-12-24T09:22:51Z",
    "markiert": false
   },
   {
@@ -152,7 +166,7 @@ window.NEWS = {
   {
    "titel": "Staatskanzlei-Chef in Sachsen-Anhalt AfD-Minister Laurens Nothdurft war bis vor Kurzem Beauftragter für rechtsextremen Verlag",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUlVGaGNDRGEybGNIdHQwdEFQcGFTUnZNcmp2eDUtU2FUUXJQRlhkWThBcFR3RkM2a0UyS1hoVjZvT2xpNkgtNUQ5cDNoaXBKUWh0N0trSVpUWjF2b0dEY1BzLXMxcWdicWU2bXVUTEtKazBZVHd5ZzVUcnhxeTlfd1VDTkpURUw0cFJuTXlKcmgxV0tkSEtmcmlXb3BFMm1yNi1rRVVtdTktMy1kT2xyNHZNLXlNbWRXNG1uYjBoRDBfT2xxcnpDdXd3Y2dldXZfaHN4aGJwODY2TDhIZF8zQW1KWGprRGVycF82M0ZZYlJKTnRTT1BmcXlqeWxfYUk4RnVGSg?oc=5",
-   "quelle": "Tagesspiegel",
+   "quelle": "Der Tagesspiegel",
    "datum": "2026-12-22T17:42:53Z",
    "markiert": false
   },
@@ -227,15 +241,15 @@ window.NEWS = {
    "markiert": false
   },
   {
-   "titel": "Sachsen-Anhalt: Ulrich Siegmund (AfD) leitet Rundfunk-Kündigung ein – und vermutet Sabotage bei Amtsübergabe",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdHhja2V2bnFJVUI5ckFBNjE2UHR6SWZnamUwX0dRSzVPWmhzdHc3eVdWQjBpa0llSkl6M1lhejE2T0N5RFZqVm5FT1V0YTlnZGVkWkpjc1pKeld3UEJuZFNVNjFHby1oYWNnYVEwZTgtWnpEMVVpdzhNaXhsbVUwdWJoNzhlblloMjk3blZGblkzZzdTZG9GRHpVN2FiMGJSb3U5RkJMVEFKTlBKSVRWUjhkX3ZaVDdneXJkaDdKMGNuZUZXZUNfSXRHdEd0WWROV1l4MllFSm90bXNLUks2Smxrc2FhdWhzQ1Rlc3hYR0N0M0FpTDlkNTd4Y0szcXFpSzhyZ0V6YjJMR2FaM1dz?oc=5",
+   "titel": "AfD: Ulrich Siegmund leitet Rundfunk-Kündigung ein – und vermutet Sabotage bei Amtsübergabe",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQlo1T0E5eWpTbmxhNUR5SktndUpxMmdGelAtV0xOc25FVTlvOGY2c1E4Y0pqREFpdXcydEJQRHVmM0VDTDRqNGJhMHZGN0NqMlFVNk0yQTNueks4ZzV6SWNiYTl5TEVtTERWb2xFT01idVhHbHJ4Rzdqa1NQQWZ4UHV2S3ZIVVN4SXRBMHdpYUpEVnNLQUdxRmFOMnlLMUtPUnpKRHp4S0ZtX0VGd2lsbTVqdGVNbUo1LVk3T0Q3Z2lONDBfcW5MVEswX1dsT0hyMkluR1d6cWU4bzBSUXBOWFhnVG9KRDVNV2gwc0ZZMWFfdWl2QlRSbG1sWQ?oc=5",
    "quelle": "WELT",
    "datum": "2026-12-22T13:52:38Z",
    "markiert": true
   },
   {
-   "titel": "AfD: Ulrich Siegmund leitet Rundfunk-Kündigung ein – und vermutet Sabotage bei Amtsübergabe",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQlo1T0E5eWpTbmxhNUR5SktndUpxMmdGelAtV0xOc25FVTlvOGY2c1E4Y0pqREFpdXcydEJQRHVmM0VDTDRqNGJhMHZGN0NqMlFVNk0yQTNueks4ZzV6SWNiYTl5TEVtTERWb2xFT01idVhHbHJ4Rzdqa1NQQWZ4UHV2S3ZIVVN4SXRBMHdpYUpEVnNLQUdxRmFOMnlLMUtPUnpKRHp4S0ZtX0VGd2lsbTVqdGVNbUo1LVk3T0Q3Z2lONDBfcW5MVEswX1dsT0hyMkluR1d6cWU4bzBSUXBOWFhnVG9KRDVNV2gwc0ZZMWFfdWl2QlRSbG1sWQ?oc=5",
+   "titel": "Sachsen-Anhalt: Ulrich Siegmund (AfD) leitet Rundfunk-Kündigung ein – und vermutet Sabotage bei Amtsübergabe",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdHhja2V2bnFJVUI5ckFBNjE2UHR6SWZnamUwX0dRSzVPWmhzdHc3eVdWQjBpa0llSkl6M1lhejE2T0N5RFZqVm5FT1V0YTlnZGVkWkpjc1pKeld3UEJuZFNVNjFHby1oYWNnYVEwZTgtWnpEMVVpdzhNaXhsbVUwdWJoNzhlblloMjk3blZGblkzZzdTZG9GRHpVN2FiMGJSb3U5RkJMVEFKTlBKSVRWUjhkX3ZaVDdneXJkaDdKMGNuZUZXZUNfSXRHdEd0WWROV1l4MllFSm90bXNLUks2Smxrc2FhdWhzQ1Rlc3hYR0N0M0FpTDlkNTd4Y0szcXFpSzhyZ0V6YjJMR2FaM1dz?oc=5",
    "quelle": "WELT",
    "datum": "2026-12-22T13:52:38Z",
    "markiert": true
@@ -407,20 +421,6 @@ window.NEWS = {
    "quelle": "dpa-factchecking",
    "datum": "2026-12-21T11:58:02Z",
    "markiert": true
-  },
-  {
-   "titel": "Die AfD in Sachsen-Anhalt macht erhöhte Anforderungen an Staatsdiener wieder rückgängig",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnpjWEs4M3NPZkp0ZWx2V1VQdGtwVGlITjEyTG5EOThIWVVDVDViUHJBRGFBX3JieWJXU2tQVW02cFYyaW96LV95Y2ktTlBRZjNsLVhZakhOTmluUk05aTFzOWpLcVB1RGg4emlfdEdQb0h3S2dxNEZKeUlyb0V0dXlzZ0c1T2ZXUkZEWEx6UDRCakxvdjhVNFNNRXJ0QThaM05pSVBmR3pWanhmNzNIaDIyeW42dEJ2Y3pYa1JGNnBXRFhKNldN?oc=5",
-   "quelle": "NZZ",
-   "datum": "2026-12-21T10:58:41Z",
-   "markiert": false
-  },
-  {
-   "titel": "Ulrich Siegmund will weniger französische Klassiker in der Schule – dabei erklären sie, wie Politiker uns verführen",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbHBwT00wRGQ2cVl2R0VxTDVhYTB5OVVSUlREdkRQNnpjM0kyd1JITE9NTlhVTUVHRE5NX0pIdFpRUkppM01hTlNUVGNrMFkxWTVjeVpkR2oxWEcyLXJRNXBrZlpCdjZmcG1kTjBkbUpLb0pvVHRub2VYN2w4WEFCS2hEUkl2QmtfbUhKWWJoYXJSb2RrZVJLUHRCTDNTSnFpdGFlYTE5QmJXQ3lMV2hUcVVBLXJZa3RLWjhaUndWZDZRNnBpN1BLaW5uU09wdGpJMEh0cjFfeEpSVkI5Yk1OaTRB?oc=5",
-   "quelle": "Frankfurter Rundschau",
-   "datum": "2026-12-21T10:39:02Z",
-   "markiert": false
   }
  ]
 };
