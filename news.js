@@ -1,6 +1,6 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-27T18:40:57Z",
+ "aktualisiert": "2026-12-28T15:26:13Z",
  "items": [
   {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Kirche benennt erste konkrete Folgen",
@@ -42,6 +42,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbXFab2ZCajZWVFFBcG9WdGl4dkhsNDdJTVh4V3hUYS1KMkZBWHAxTGNhRTFhU1FxR2NjYWhCY3VUOEpQWkdEVFNfZ2s3Mms0dHdHM0xVZ3F2VHJjVlBubTlQelhhenZ2b2ZJclJVdTljcEk1ZmFJWXFoX0cyOFRUaVhRQ1Vrb056RGtjYWhpQjctUWRLRjdaMXFmNGc?oc=5",
    "quelle": "DerWesten",
    "datum": "2026-12-25T09:45:57Z",
+   "markiert": false
+  },
+  {
+   "titel": "Sternsinger: Kein Besuch bei AfD-Ministerpräsident Ulrich Siegmund",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTC1nSHM2YkNEODdGb2hJVUdTdXVMM0h5WVpaZmNQZHh4aWJyOU5CUG1pdktJVlZvRmxpcXY1YjdrSy1VNk51UmxCQnFmVTFrZkdfdTVFaUhaaVNFLUEwM19CNW10Zi0zSUQta1dWZE1BNm1kMG1RWFNRVjdkZGdJS1l4cmZOOWxnVDVzMW1CZml6TUFwdXdfSFhIUXBYSmNyVHBENUNYZjFLS3BjNEhhM1pCX1piNFc0T1pjbm9uWVNJSVF5ZkpRTkJ0WjRwdVR4a3loWVhWNjBRQlEwc3c?oc=5",
+   "quelle": "Kirche-und-Leben.de",
+   "datum": "2026-12-25T07:55:18Z",
    "markiert": false
   },
   {
@@ -91,13 +98,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVBIX0E1ZkdYb2UtSVJMLWQ3MXZSZ3c5VmttNXNBMDR2dFUtSHdpV1FKb1p4bm50Zk9pbE5pamRRd3FsLWw4c0hVUmgxVDh0QXJiWHZUMllMR00xbm1tb0g1bE54Z2JoMF8tVHF0Yi1MNktYLW9hSHlOblFWYUJ6WUNjWGtfNlJ0V1E2bHMwb3VmTEU?oc=5",
    "quelle": "Nau.ch",
    "datum": "2026-12-24T09:22:51Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sternsinger: Kein Besuch bei AfD-Ministerpräsident Ulrich Siegmund",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTC1nSHM2YkNEODdGb2hJVUdTdXVMM0h5WVpaZmNQZHh4aWJyOU5CUG1pdktJVlZvRmxpcXY1YjdrSy1VNk51UmxCQnFmVTFrZkdfdTVFaUhaaVNFLUEwM19CNW10Zi0zSUQta1dWZE1BNm1kMG1RWFNRVjdkZGdJS1l4cmZOOWxnVDVzMW1CZml6TUFwdXdfSFhIUXBYSmNyVHBENUNYZjFLS3BjNEhhM1pCX1piNFc0T1pjbm9uWVNJSVF5ZkpRTkJ0WjRwdVR4a3loWVhWNjBRQlEwc3c?oc=5",
-   "quelle": "Kirche-und-Leben.de",
-   "datum": "2026-12-24T08:20:59Z",
    "markiert": false
   },
   {
@@ -157,11 +157,25 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Sachsen-Anhalt: AfD-Regierung unter Siegmund nach zwei Wochen im Check",
+   "url": "https://www.new-facts.eu/deutschland-welt/politik/2026/12/23/sachsen-anhalt-afd-regierung-siegmund-bilanz/748995/",
+   "quelle": "Google News",
+   "datum": "2026-12-23T05:47:00Z",
+   "markiert": false
+  },
+  {
    "titel": "\"War abzusehen, dass es kommt\": Biobauer will Altmark nach Siegmund-Wahl verlassen",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVlsVVBfOG5weVd5TWdVTGxKMXE2NU5lNG9ZV3ExbFNNRkRKUzB4T1p2cU5LdFdSTEQ3aGtvWGRpRXBIRktxS2RzQ0Z2R2VuWW5DSmlkVFUtQ3VTRk1Ec1pFbzNYcjBKYW5SOUswUDIxa1JkMVRybUxYNnVUVlYteTN6OEpGc2dZZkVFb3VQRlRoNkx2YlRCMF9QV0FxOER0VGtBTi1ieGg4d2VhUVNidGcxX1FJMGJDVWdfcFFHdmMyZnJlS0JR?oc=5",
    "quelle": "MDR.de",
    "datum": "2026-12-23T04:00:34Z",
    "markiert": true
+  },
+  {
+   "titel": "Mysteriöser Vorgang in Sachsen-Anhalt: Ganzes Pressearchiv des Landes am Wahlabend gelöscht",
+   "url": "https://de.nachrichten.yahoo.com/mysteri%C3%B6ser-vorgang-sachsen-anhalt-ganzes-122251885.html",
+   "quelle": "Google News",
+   "datum": "2026-12-22T20:22:00Z",
+   "markiert": false
   },
   {
    "titel": "Sachsen-Anhalt: Wie weit reichen die Remigrationspläne der AfD?",
@@ -406,20 +420,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkV4ZDgxMWZ2OWlvUFJubFQ3RTljTjBQLWdwUEJ4WnJpTHZuN2QybGZ0Q0Vrb3BHNVFOS0dHRUptWU9DU3pjX1RsR3VRcFVidEQ1ZWVpbXhtM2FESTg4T0JZYWc2TTFHWklMSEtyeGVUVDB1VnZHeHdwUmxuV3ZKWlBtUFVCTVUyajE3b1k4ZEpHTG1ibERlZmhR?oc=5",
    "quelle": "ZDFheute",
    "datum": "2026-12-21T21:01:36Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt entsendet Staatskanzleichef in MDR-Rundfunkrat",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdUV5MnU3Xy1OaHpMZkFUTGwza2NIRFRRUGFUaU9LTlU0Q2JrTk1ndVllZzQxdWM2ajlvU3RxQjRwRlNvZmQ3Q3dWMWwtYlpMWmlnaXN3Ni1qTzR6elRqdVdQMjRNcHBJMU1wUmZzc2NLZ1hPTlRwM2lUcGxqRF9mMUR4X1dNUGYxcTRPLS1EWUNTVGNtZmZKdlpVNUtfN29LRm1xaEVnZ0xCc2o5QUJTSGxRUXhqNHNDSlVtQ2FFQm1UZC1yNng2MjhyNWFmaXZlNXp6SW1kQVR5aWtkSFNsb01KTVE?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-21T19:34:22Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sternsinger-Aktion: Kein Besuch der Sternsinger bei Ulrich Siegmund",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU3NQTG51YzRHbW1RcGpERDE2TTR6Qk5vUUdSSkVRUFhNYkFhZlhlRVNlaDRyQk14U0NsMlZrWDJROE5TOTR1ZjdBcTRhaERJRWhCSDBOZHRRc2NSMjB1eTREM29EcGF3OEd5VjZSNTFPWGx6SDZVN2ZxRWxraW1OU0JneGFaVllnWHdTWU1wNVYwXzVjVzFzaEZnUzVNQTU2d1VBSXc3VkRCRzZreWtiXzl6RUJDN0RtZmtzZ18tNmlYdWhzOUdHTUU2ODhsV29VczNlNUZB?oc=5",
-   "quelle": "STERN.de",
-   "datum": "2026-12-21T18:41:09Z",
    "markiert": false
   }
  ]
