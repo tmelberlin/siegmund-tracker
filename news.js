@@ -1,11 +1,39 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-28T15:26:13Z",
+ "aktualisiert": "2026-12-29T14:27:27Z",
  "items": [
+  {
+   "titel": "Würden Sie Ulrich Siegmund empfangen, Herr Landeshauptmann?",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObXlRdmdHWUVkX1NVcDJJNGdWZVdQbktzX3ZWaVVTdzZPR3JaWVpoR25NWG44VGJtVGZyVm81SUJ3MzVtOF9ESjM1eVlIMlVoRF9sYkRXcGc2LV9QV1pFTzJ0MjlkckVCVUVha21GbV9UcG5oMFlVLVBOT1Q3bFY2SWo0WHZRQ0FzZ1Y5dUZVZWdySjNrSkxXUHBFOXR5MFhx?oc=5",
+   "quelle": "Unsertirol24",
+   "datum": "2026-12-29T08:55:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Fachkräftemangel in Sachsen-Anhalt: Rückkehrer als Lösung?",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTVVERW5sMGcyVktvV1ItX2NaMzctaE9qcEdFdlZwNXp1aW1nTnFZNHZZUmFqVU1wMFBVR1JxWkYtb3FzUnhoZGY4UkhqWjl4d0RQSGItQm9lUlhoVFZvTkNjZ3p5V2JvdlJJOUliVk1zWnl6U0JkM2J4Nll6RW9rTTVuSUk0RXNqQmFnbWJCZldVdnh4R3MyR3JDQkZYQQ?oc=5",
+   "quelle": "ZDFheute",
+   "datum": "2026-12-28T15:05:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Schlappe für Siegmund im Landtag – BSW macht bei Deutschtümelei-Antrag nicht mit",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZXM2c2ZZVmxZWEs3ZDJRZ0xYSl8zd0ZVU3FDTk9yNGFUQzRiUWJIWjI0YndDQkV4V2dpOFVOSWR0clFNWXRRNXRCSGFNdjhXV2NGaXY1cGpIWlFYMEg1bTZDYnlOTXpnSnRCNmUyWjczS0tUczNPaUFoZkZqLUFkekMtX2EyOU9yMEQ2RWFn?oc=5",
+   "quelle": "DerWesten",
+   "datum": "2026-12-28T13:14:09Z",
+   "markiert": false
+  },
+  {
+   "titel": "AfD in Sachsen-Anhalt will Medienstaatsvertrag kündigen: Darum warnt Özdemir davor",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUlUb3Fhc1VKanlMR2NLUVRCQXoyZXlsdVg2aUxPUmZkMjNKMkFkdDBacDZuQi1URWxHcGotTFVwckdjb1RpZ2Z0eDhHX2VfQjIxUHZBTm42Rll6TDluM0NORlpWMmg5SS1INWpDSDZOVFVYQVdhR3hEb1lQRlRLY291M25CY2ZzS0xrRW1LOElNLVlwQVFneVhmUjY3Tk43Nnc2NEJINi14NkdWeDE0?oc=5",
+   "quelle": "SWR",
+   "datum": "2026-12-27T23:00:00Z",
+   "markiert": true
+  },
   {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Kirche benennt erste konkrete Folgen",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNnVXb0dLTWVEdjVkbUxEZlJDbWplaHdzeHdMMXFyU1dDSGdqb0Y4MW51RVlFTUZYMVJJV1p2Vm5vdGF3VlBkOUpidFNJeGljV0pMWUFwTGhYRERHMUNLZk5KUkIzaG81UjRhSVdwWldpTEpxTzN0d0FTUnlDUS1FTUwtZlpnMWdWdGNlWmpXa3F1MkNxMjFtcXZlSG0yaWNWcENVbFpIdm54dTRxLUVvaHZHOVRMMDBsaFAxemJIbFpRTDhybkdqN2hFWU53V1JJeHh2azA4OUtWQWFHc0lnb19sM0hUU2tsTVVJVWxqOHJ1QQ?oc=5",
-   "quelle": "Kirche-und-Leben.de",
+   "quelle": "Kirche+Leben",
    "datum": "2026-12-27T15:34:33Z",
    "markiert": false
   },
@@ -21,13 +49,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2RpQ2FDWXJGSzFlRzktOEx5MVBZMFE3NFBLWmw0S1BPeUlaU0dJUnNCT1pmamxJNWVGNUNoYnAxUEp5TnpUUGhLQnIxRE9rY1RqdE14UHpsYW4wcjFNRWRxUEJTc0U4WlI2cXpFdU05Z082ZUw0bTN6eXJRVWQ2RWJEaUE4VzgxcmZyeFRvQkh0MVlFaWJ1WkpwWkxjS1NrWUZEUmZrU0lic0N6X01ENVpDUQ?oc=5",
    "quelle": "Frankfurter Rundschau",
    "datum": "2026-12-27T12:03:43Z",
-   "markiert": false
-  },
-  {
-   "titel": "Schlappe für Siegmund im Landtag – BSW macht bei Deutschtümelei-Antrag nicht mit",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHJSNVh4U2VjWFhVSlhxa1N0bm9VbndnX3FOdnZPelRweEQ4M3VBaVlQZjNCX0pPMGREa3lMSmtBRkV4VVVUbm1MTnlpUXd1TWNua1JZekthX1p4TDNua0tyaXptVERrOUdjSlFwc0I2TFRmYWJPUzVqVUc2NVluQzcwek9fV09YT212MC1kWWVsSkFsLW0tSGxfWQ?oc=5",
-   "quelle": "DerWesten",
-   "datum": "2026-12-26T07:43:17Z",
    "markiert": false
   },
   {
@@ -50,13 +71,6 @@ window.NEWS = {
    "quelle": "Kirche-und-Leben.de",
    "datum": "2026-12-25T07:55:18Z",
    "markiert": false
-  },
-  {
-   "titel": "AfD in Sachsen-Anhalt will Medienstaatsvertrag kündigen: Darum warnt Özdemir davor",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUlUb3Fhc1VKanlMR2NLUVRCQXoyZXlsdVg2aUxPUmZkMjNKMkFkdDBacDZuQi1URWxHcGotTFVwckdjb1RpZ2Z0eDhHX2VfQjIxUHZBTm42Rll6TDluM0NORlpWMmg5SS1INWpDSDZOVFVYQVdhR3hEb1lQRlRLY291M25CY2ZzS0xrRW1LOElNLVlwQVFneVhmUjY3Tk43Nnc2NEJINi14NkdWeDE0?oc=5",
-   "quelle": "SWR",
-   "datum": "2026-12-24T23:00:00Z",
-   "markiert": true
   },
   {
    "titel": "Sachsen-Anhalt: Politische Einflussnahme? AfD-geführtes Justizministerium reagiert auf Warnungen des Richterbundes",
@@ -115,6 +129,13 @@ window.NEWS = {
    "markiert": true
   },
   {
+   "titel": "Gelöschtes Archiv: Strafrechtliche Konsequenzen gegen Ministeriumsmitarbeiter - Ulrich Siegmund kündigt Prüfung an",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMjdKUHVZWE1GcmM2cHBtaEQyNDl1WW9qd1hGWDRRbXBWSXMxbUlRNkZJSUc4eWNSREprRVF1NGJwOHRwdjhPeHI3aTh0ZmZ1amk5Q1RsQ05zNnMtNTcwTVVxQmEtaUtfN21tdUc2LTBPWkZDb0MwTzlFNFZEUkNESHRCWWZ5bHIxdUdiZlMxRlZXZExmMW82NUFidXJ2V0pqb3U3VUlBTkRETE5ZYk9GdU9FTF9XdnJFV1ExZXdsRWtvc1psRE1ERmdDMkw5MkJxTDA1WHBrVE5SUUNmdjZ2Nzctc0lZdw?oc=5",
+   "quelle": "Mitteldeutsche Zeitung",
+   "datum": "2026-12-23T15:07:00Z",
+   "markiert": true
+  },
+  {
    "titel": "Sachsen-Anhalt: Pressearchiv gelöscht? - Ministerium stellt Strafanzeige",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnJyNWtnckhVMGk0cTBFQ2hDVVlzRjlpWHU3MnAwM2tBNlZUd0dVb3VYOXhVYzBvUE0wVUNuSlZIN29rTXB3cDYzNGg0SzJNdmE0TzBiTF8zeEVFSnIyZWktbXZ1M0VmWi0xXzUyYVFTWEowaHk2cG01ajRHcUJiRC15X2ZRaTY2bVJzdGItQnFGOXFmS3ZxUlBkYnAyUzRUZExQdkl4aUw4V0lZZjdPZHNvM0YzUU9CcmU3ejNXaGF1RW1wU0I5dG0zd3NEWWJ5czh2dmtyT3h3N21qZ1E?oc=5",
    "quelle": "STERN.de",
@@ -143,10 +164,24 @@ window.NEWS = {
    "markiert": true
   },
   {
+   "titel": "From Protest to Power – die AfD-Regierung in Sachsen-Anhalt",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54N2RuMk5YWjY4eVJWOXlQQk96ZFZOelF0VkQzczNXUXFzUmVmUjhTcWdIdjhLY2FLRUFVTFR1eW5yUmp1RVl1bzRFQy1pMzJwSENNTll5cVdVSHRDUWVqaHlDcUNOcDA?oc=5",
+   "quelle": "Ipsos",
+   "datum": "2026-12-23T11:06:10Z",
+   "markiert": false
+  },
+  {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Neonazis und Gewalttäter machen Karriere",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhubUV3aWNMWURHaVhoekJIVlpFM3NKNDJWay1ydkNCeExzMUpzbkxNNEJfMHVYd0w2WTVtWWs0UFVadjYzb2hPcGVBQTBqQWl1MVREMzlJWkhkci1JdjBQajR3Q21URFVyT0J2QmZoRElsdnItbmtQUWp6Ty1BSmR6UVdSQ0pTeWFLVGxQenUxemZWODMybnpJNEtmc19YQndVUTd1TVl4R3V6TzJNM2xJOTRpbkRIZTNFZ3VOWmFsa1dJc2duTTktOA?oc=5",
    "quelle": "FAZ",
    "datum": "2026-12-23T10:45:18Z",
+   "markiert": false
+  },
+  {
+   "titel": "Sachsen-Anhalt: Vor Regierungsübernahme Daten gelöscht",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY0tpdlg5Rl9WQkpCcnljRlVvQ1ZBQ2JvU1VmalZVMzRTR0kzTDF0RmJDSThVWkxZcWg4a0prWlkxOVRSamdrdG5fSk9YdkIzdWJSd1d3M0M2SV9BeURRQVV2b2R4S0lEcElmVHRlVkpJeHRvbGlGcHJiRGJQcEVoV3VIWXJYQQ?oc=5",
+   "quelle": "Tichys Einblick",
+   "datum": "2026-12-23T06:35:00Z",
    "markiert": false
   },
   {
@@ -374,52 +409,17 @@ window.NEWS = {
    "markiert": true
   },
   {
+   "titel": "„Patriotische Kulturpolitik“: Augsburger wird Staatssekretär in AfD-Regierung in Sachsen-Anhalt",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV1h4a245T1VXMWYxdU1lV0RMUW5Wa055eWc2bVhVSDdYWmlWUXJWQUhyTUlGUDduTzhvUEVYX291S3VYTWFKeDZXYlRUU092SEpLeDY4czRDYTR0UFdTZG5tbFVSSTFtSS1kdWtRbDdzcldfcHNJR1JTLURwMXByVHJmdmc0SHVXMTNSejZocTZyQTNIVGpLTjlZLVBPT2c0Zy1PU1Y3MlVLQUl2dFFBYUprQ21NNFRYUFlzR3oxNG50bDE3TEl6Wmlid0RzNUpjTHVN?oc=5",
+   "quelle": "Augsburger Allgemeine",
+   "datum": "2026-12-22T13:06:00Z",
+   "markiert": false
+  },
+  {
    "titel": "Warum die Sternsinger in Sachsen-Anhalt nicht zu Ministerpräsident Siegmund kommen",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTVZ6N2ltMmk4N2hscGRGcWFEZFkyWEw5VXdSWUxjV05LMnVTNzRvV0hBWEdsY1dpT3VOakZjNlhIdi1vQWd1ZmZUcndyWnY4SVQ5QnhEVHRPU2dNaDIzREtWSnpPSTlfWll6cnE1cC13dmNERnU2SEhTVWNZTEZUdlJCYTU0bnREOXFEWjRiN19icW1zWk12eWtONnl0NjVxclNDSHM4WEVRQmVZMS1QTnJB?oc=5",
    "quelle": "MDR.de",
    "datum": "2026-12-22T11:37:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Was die AfD in Sachsen-Anhalt bei der Flüchtlingspolitik tatsächlich ändern kann und was nicht",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWU1nX0pnNHhoSjRWazQ0MnJ1V3hsdzVVMGxFVnpzcjB3N1pDdWFIdFpwdlphOS1NT1BDTHp0UTFsYjFFT05MVzBCQWhzbkgyUkhjVTNaQ0FYM2xQX0JJMjhYdl9qeURJN1o0TDNGTzZvY3RQbVhzdVdGcHZxLWlQM20ybVE1ZmJWNzNvUzNKSUYtWWhEbjlyQnBCdWJQWHRS0gGgAUFVX3lxTFBMMHZHQWk5YVpkZE5IenlvZ0N6NTFRMUVlZkJXSDdCTDdCUGpIVWkwenV4Ukx4N05pX29yenhoVzQ0N3BMekVuYWJHcFp0SjNPRVNCalFqOUxvQWJTS0FOallwbDV0RHVIcGEweTI4OTB5Nk96M3J6SEVWaXBaYjN4bUpFZDgtNi00MXB3dzBIakNxdm53MXZTTzNvZl9hN3Q?oc=5",
-   "quelle": "DW.com",
-   "datum": "2026-12-22T10:46:45Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Katholische Kirche verzichtet auf Sternsinger-Aktion in Staatskanzlei von AfD-Landesregierung",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMVJ2RzJ5bDBmNjZERlJhNTQ3VmtaV09PTmZVSEtuQUE4UWlkQ0pyaFJhRHRqdjVWc3g0MnZoekNwRVZaaS00b0ZIZGg2cWx0Qmt2TVBwaTdpUXRRSjRhTFlLYVh6WFFDeVl3RWdyc0Q0dUlyWmstVDQxcW8yMUctZnlVeXg1NWo5N2hWcmo2cWJFVnhjUGNUcUd1Vkw3RkxDR2tNdEQ3b2N2bWczYjZmbHZXMWk2RThYeDIyc3luWnQ1WUNqdl9oVTFsV0h5MjRWeEtYM0haT01FR2tqVWdjYUxvT1BUOUlJSV9KbjA5Yjc4VGI0WXBXR2N3cmdRWnJ3aGJB?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-22T07:47:01Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Vorschlag von CSU-Politiker - \"Bund nicht die Problemhalde der Länder\"",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1E1Wm9lenJzNWk4WXZNMkZBUzdaNE9Hb05FNUFBalBTTjV4V0luTm5ia3lJbE1BYmw5eUF4b1ROeU1kU1RMcjB4U0NrSHNaay1QdHRpWXRMdjRkNGFiVGJCMHhiQ2xwbGNJdnZEMXRPd1ctcUduY1AxS1Vqbi0xcjlPWXk2cHB2cUx0bGZqVnY3d0xwVi1YYUd1djl6RjBNa3JibWt1NUtNdVltLXd6d0lHVEV1a194OFhxc1JWeWxrdFcyUDdxdERqN1VfQnBtTl9BdjJ3?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-22T07:12:57Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Wegen Ulrich Siegmund! Katholische Kirche bricht mit Tradition",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWmdhejRKN3l1cG5qQUZuZDZBUjBURnFDT0pLdnJzRE1UWlk5YjFpNFEtcEUyTGRyVkdjQzVjeE1BbUEtcG95ck9DQWdBUUVwRUkyWkFabGNVUTBnb0FNV3NVYW00OGRzTE5RN3VFX2drSFpOYUFONXhUQzNYbEJoZVQ5aUxpbVdrVFpZRTlQME1YZVpXSjR3WGNWWllabzE3am1hVnN2REtKT1dPUWluekgxTmVBMmIyQ3BNQzd1T3loNXJySS1ZbEN2aEZibzVIbnc?oc=5",
-   "quelle": "BILD",
-   "datum": "2026-12-22T06:48:52Z",
-   "markiert": false
-  },
-  {
-   "titel": "Große Pläne, wenig Spielraum? Wie Ulrich Siegmund Sachsen-Anhalt verändern will",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZW5oOUlVd3Z4ejhJcXdUdFp5b0hWWFg3NXBFOTgzUzMyU1VKQi1pbWpzaHROcEhDa3ZRWTFWbDlYTHpZdW94MDZXNkJfLW5CN1pVZUI5VXF2R2NVYVpzSWltaFc5QTRfbFk1S2tzTklYYmVzMm04bEdkOWVqdmxBWkNvT0VKczBRSzBmejUwZkVWWFFDZ3Q4LV9acFRvZnhxcnNYcWpZTjlUbzFHUURIWlQ1Q1JZOHlR?oc=5",
-   "quelle": "MDR.de",
-   "datum": "2026-12-22T04:01:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Katholische Kirche: Sternsinger klingeln nicht bei Siegmund",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkV4ZDgxMWZ2OWlvUFJubFQ3RTljTjBQLWdwUEJ4WnJpTHZuN2QybGZ0Q0Vrb3BHNVFOS0dHRUptWU9DU3pjX1RsR3VRcFVidEQ1ZWVpbXhtM2FESTg4T0JZYWc2TTFHWklMSEtyeGVUVDB1VnZHeHdwUmxuV3ZKWlBtUFVCTVUyajE3b1k4ZEpHTG1ibERlZmhR?oc=5",
-   "quelle": "ZDFheute",
-   "datum": "2026-12-21T21:01:36Z",
    "markiert": false
   }
  ]
