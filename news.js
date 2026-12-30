@@ -1,7 +1,21 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-30T13:35:00Z",
+ "aktualisiert": "2026-12-30T20:31:17Z",
  "items": [
+  {
+   "titel": "Schulen: Sachsen-Anhalt stellt trotz Haushaltssperre Referendare ein",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU0lDb3RmaktTUkFRcUgydE50SFpTeFlqZmpoVldqcFUwUDd2NlRMUzlHRXRrX2ZPMGZ0SV9VcFdBTlQweXpDNk5ZMF92U3U0eE13bWxRMks5UHVlQkFfcHNTSTdWOVktb3FnVkRHQkRWaGktYzdTbjd5eHRSQThPVm5ycnZJZ2pDeVFxaVVIWGZ6WE8yWXp5QnQ0RS1qSmNiTWV3Y2tXYnU3dWtGbFp2SDIxTkh2SkNqa3pCVkZMYlkybUt5aTgxSy1hM0ViSnNpRmxsMV93TQ?oc=5",
+   "quelle": "STERN.de",
+   "datum": "2026-12-30T14:30:12Z",
+   "markiert": false
+  },
+  {
+   "titel": "Warum hat Pistorius den Operationsplan Deutschland aus Sachsen-Anhalt holen lassen? Was bekannt ist",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNjlfOHVad05qNEQxZXIyeEc3YWlQOFdxSjF2VFZaN0kwRkVlSHRIV1JGRU1oSTQtdkZZeEtuTE1XOFU5bEhHNFlqQURVMGlEZW9SejN4UWR3TFlzT2MzM2hrVzJoVjVqTmtZSHhVaDBLVTJwVTFZVUc3aTVETnp0WGl4dG1DbGs1WXh6RGZQU0VuVS1Id2wtYXpSdXFPcXNKVFlfOHdUaXA1V0tMalVuU05iOEpKNnNNQkhNWWhUcGNaNFZ4emc?oc=5",
+   "quelle": "Nacionale",
+   "datum": "2026-12-30T13:47:18Z",
+   "markiert": false
+  },
   {
    "titel": "Sachsen-Anhalt: Pistorius ließ Bundeswehr-Geheimplan vor AfD sichern",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYTgtWlFfTmhtaUozRmRSMnJUZ0JBaXNWcFZjMXFyY3Y0V2lWR3NsQlctQ2JROFFYM2t4NXA3ZmJMZzNVRmRITUVnWC1uRkV5X0g4Nm5VYUltQ2N3azFUTXRERXphR0VXT3BNNmM4YjBnVzFaSkpwbDhTME9FYmxPLTJQYUhXY3ZNUGNTZk1vNjFmOEkyMm9TWVduUDQ?oc=5",
@@ -28,6 +42,20 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZGNqLUFOLWhNSmJiaXV6X21XZmNCQm5QVktudEg3S3N5MV8yMXJyQXlTdFlpZEpUQ2pENWg1TGc3QlRxSlFFRHpvMzZUWGlLT25Gd19adnVXOENpNGNuZDdrTHd0eU15SXV6NzVOb1lVeGhPZnRRWk5saDJoNUpURlBDaS1sTXY5OUZ0SHRVM1h6UHVBVURDc2M4SzVwZDE0T2hQSFpSQmZIclVLc1FaajVTcVhmOHU3TEFEWUM5RjJ1S2J5LS0tQzhTYVV5U0g5Y3NHR1Q3WUdJN2taOVV0MWNCaw?oc=5",
    "quelle": "Die Weltwoche",
    "datum": "2026-12-30T06:32:21Z",
+   "markiert": false
+  },
+  {
+   "titel": "Vor AfD-Regierungsübernahme: Pistorius entzog Sachsen-Anhalt geheime Militärpläne",
+   "url": "https://www.welt.de/politik/deutschland/article6b3509d205caf6f0d9125fab/vor-afd-regierungsuebernahme-pistorius-entzog-sachsen-anhalt-geheime-militaerplaene.html",
+   "quelle": "Google News",
+   "datum": "2026-12-30T06:27:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Kurz bevor Siegmund an die Macht kam: Pistorius ließ geheimen Militärplan aus Magdeburg wegschaffen",
+   "url": "https://www.derwesten.de/politik/pistorius-siegmund-operationsplan-sachsen-anhalt-id302226795.html",
+   "quelle": "Google News",
+   "datum": "2026-12-29T23:11:00Z",
    "markiert": false
   },
   {
@@ -393,34 +421,6 @@ window.NEWS = {
    "quelle": "Kronen Zeitung",
    "datum": "2026-12-22T13:56:00Z",
    "markiert": false
-  },
-  {
-   "titel": "AfD: Ulrich Siegmund leitet Rundfunk-Kündigung ein – und vermutet Sabotage bei Amtsübergabe",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQlo1T0E5eWpTbmxhNUR5SktndUpxMmdGelAtV0xOc25FVTlvOGY2c1E4Y0pqREFpdXcydEJQRHVmM0VDTDRqNGJhMHZGN0NqMlFVNk0yQTNueks4ZzV6SWNiYTl5TEVtTERWb2xFT01idVhHbHJ4Rzdqa1NQQWZ4UHV2S3ZIVVN4SXRBMHdpYUpEVnNLQUdxRmFOMnlLMUtPUnpKRHp4S0ZtX0VGd2lsbTVqdGVNbUo1LVk3T0Q3Z2lONDBfcW5MVEswX1dsT0hyMkluR1d6cWU4bzBSUXBOWFhnVG9KRDVNV2gwc0ZZMWFfdWl2QlRSbG1sWQ?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-22T13:52:38Z",
-   "markiert": true
-  },
-  {
-   "titel": "Sachsen-Anhalt: Ulrich Siegmund (AfD) leitet Rundfunk-Kündigung ein – und vermutet Sabotage bei Amtsübergabe",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdHhja2V2bnFJVUI5ckFBNjE2UHR6SWZnamUwX0dRSzVPWmhzdHc3eVdWQjBpa0llSkl6M1lhejE2T0N5RFZqVm5FT1V0YTlnZGVkWkpjc1pKeld3UEJuZFNVNjFHby1oYWNnYVEwZTgtWnpEMVVpdzhNaXhsbVUwdWJoNzhlblloMjk3blZGblkzZzdTZG9GRHpVN2FiMGJSb3U5RkJMVEFKTlBKSVRWUjhkX3ZaVDdneXJkaDdKMGNuZUZXZUNfSXRHdEd0WWROV1l4MllFSm90bXNLUks2Smxrc2FhdWhzQ1Rlc3hYR0N0M0FpTDlkNTd4Y0szcXFpSzhyZ0V6YjJMR2FaM1dz?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-22T13:52:38Z",
-   "markiert": true
-  },
-  {
-   "titel": "Siegmund leitet Rundfunk-Kündigung ein – und vermutet Sabotage bei Amtsübergabe",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdHhja2V2bnFJVUI5ckFBNjE2UHR6SWZnamUwX0dRSzVPWmhzdHc3eVdWQjBpa0llSkl6M1lhejE2T0N5RFZqVm5FT1V0YTlnZGVkWkpjc1pKeld3UEJuZFNVNjFHby1oYWNnYVEwZTgtWnpEMVVpdzhNaXhsbVUwdWJoNzhlblloMjk3blZGblkzZzdTZG9GRHpVN2FiMGJSb3U5RkJMVEFKTlBKSVRWUjhkX3ZaVDdneXJkaDdKMGNuZUZXZUNfSXRHdEd0WWROV1l4MllFSm90bXNLUks2Smxrc2FhdWhzQ1Rlc3hYR0N0M0FpTDlkNTd4Y0szcXFpSzhyZ0V6YjJMR2FaM1dz?oc=5",
-   "quelle": "WELT",
-   "datum": "2026-12-22T13:52:38Z",
-   "markiert": true
-  },
-  {
-   "titel": "Siegmund stößt Kündigung der Rundfunkverträge in Sachsen-Anhalt an",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnEtck0tUWRfTE1tNmNYV0pRRG5fVVNFaC1VamZPN0E5Nld1TmpJVlFHWFcyXzZld3ZRX1ZfZDBOalk5NDJsSG9rQ01wTFoydG9RSnR4MFEtd0FmV0dWU2EyVmt0aWVaakVtR1ktWDNzWWczZjhJa0w5eXZmdDcyR0l6UGlKUXRZcG1NT3NTRkc5dVpINGh2MXpBQQ?oc=5",
-   "quelle": "Audimax.de",
-   "datum": "2026-12-22T13:43:48Z",
-   "markiert": true
   }
  ]
 };
