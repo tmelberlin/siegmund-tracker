@@ -1,12 +1,33 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-31T13:49:25Z",
+ "aktualisiert": "2026-12-31T20:45:53Z",
  "items": [
+  {
+   "titel": "Was sagt Sachsen-Anhalts Ministerpräsident Siegmund in der Neujahrsansprache? Brandmauer, Finanzen, Kinder",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHcyNmFFak9EekV0Rzc1eHd1ZXhhalEzSThRUXo0UHQwaHdtMkx3UE9tWV9aVmJnSXVIUjNCYUJfeHpkbFM1SmZ2YjRxZkRYSFUzSXhQZ3FJb2FUU2E0WUM0S3NyX2xvRmVNZlI5Zzd6NXRicUF0cmVSWFZXXzdDUnJkSHgxLTB0NlpTR0lxX2plVWRoQ2p3TXVrX3VjQ0lRUVpZdzhXbC1mLXZvX2FpYm1Kek96WTFGUncyVU15SjYySUk?oc=5",
+   "quelle": "Nacionale",
+   "datum": "2026-12-31T19:54:47Z",
+   "markiert": false
+  },
+  {
+   "titel": "Siegmund fordert AfD-Zusammenarbeit in Sachsen-Anhalt 2026",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNHplMUVVQzV6ektxVzVuRURjcFJyaDVYaFNsMWdaak9ZcDVCZkpMQ0VZYS1nV01iOUc2UERiSjIzdENyZnlzeTBPY29XTVNLcXBEc0RfN0ZDbkQwN2Zzemk3cFFQTUhyX0JzZ1VYTTZuUWZ1QWtVZDhWRlEwZ1V5SWFFemFxUUlJV0xEMGRhMA?oc=5",
+   "quelle": "Berlin Morgen Zeitschrift",
+   "datum": "2026-12-31T15:48:36Z",
+   "markiert": false
+  },
   {
    "titel": "Neujahrsansprache: Siegmund bittet: „Geben Sie uns eine faire Chance“",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPemppLWNaNzVydER3U3ZrUjk1MEt1MWhUTUh5OXk0bkNlblFPZHdtbG5ZZEdqOVRQanFsYkpQMXVBcE5CajZ6bnY2UVhYRHktQXVNeFBnelJzMFZqMW5rbmlKTVh4c2xSQWNqMEI3T0xUZUJqNGk5UV9Wa3dQRndCVjZNQU1PMk5McmJqNWpKc3laRHFOaXo5a3F2SzY1NEo1elVhdVpILUYwa3k0TThmUGkyNVB6TVI0RzNHZWJSMzJmZw?oc=5",
    "quelle": "STERN.de",
    "datum": "2026-12-31T13:02:16Z",
+   "markiert": false
+  },
+  {
+   "titel": "Siegmund bittet: „Geben Sie uns eine faire Chance“",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUwxbFdXdkEzQVZab25MckJ2STNkdW0tVWpWOVFkUGhESmMyYjBPTkFlTWFDR0hmX2tGS1FIcFRzOFItNGFYWG16TGR3bUxLMTV4SllvMlhCa3JjcmNmUk1BR0hpb1B2dTlXOWZJOHVGeEYwc1c3ZVF3dXpzQVNBWTJHVF9QV3pOaGJMTTV3UU8zVmVPb0pwNW12aURQOEFKcGNuVkZaRl9za2xu?oc=5",
+   "quelle": "noz.de",
+   "datum": "2026-12-31T13:02:00Z",
    "markiert": false
   },
   {
@@ -115,6 +136,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "„Siegmund wird sich seine Mehrheiten suchen müssen“",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOEpOQVVRZDRseWV6RkY1ZWVnWjdLeWhfdm1rME1rOExQckIweGZPdXRaVlVBdWFCbUJOdFB1eXRndGtKOVYzTjFFVFZKSWUyd1VzSWtBVW00VFJtZkhYc0RwSUNMWG41T1JSTjVadGQxS0Z6LWZ1eXZfbUh4N0VEQUtvbHpXRTk2aU15OUk3dFB2SG1HbmdqUEdlRQ?oc=5",
+   "quelle": "SWR",
+   "datum": "2026-12-29T23:00:00Z",
+   "markiert": false
+  },
+  {
    "titel": "Ministerpräsidentenkonferenz Ost - Woidke macht Treffen von Kurs der AfD-Regierung in Sachsen-Anhalt abhängig",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGN6SmFlMzRJemNxdU1WQkdIeGwwVGRvVXpyWmlOUy14VFZQcXF0TjVuMzVJN1F3eFhuT0Z5aFVkWXlySWtGcmxhTGtVUXd6RkNTSGw0ZlktSGRob2VkRE1PcGVVZDlfM1R3OC1jbEVEZmk4NFNXOVNhUDBES3d6SjBEOGtxaW9fa3lYdmJ6LThBUlNSMDVTNVlfRXhTWm0wcUZral9tUVNaWGZ0bFlHclhFYS1pdw?oc=5",
    "quelle": "Deutschlandfunk",
@@ -192,6 +220,13 @@ window.NEWS = {
    "markiert": true
   },
   {
+   "titel": "Ulrich Siegmund: Welche Pläne er allein umsetzen kann",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdk1LQkRyeERoajVKbmhEU3JDTVFnbXBURWh1SEN5X09KWEJLSkRDRDdKMEhDRGxaMEFHSmpLa243Y0V6QldVQzc5Y3VrbUNCbXlmcHp6dG9Jek5RRzNuLTFpN3RVUktsYzFSVF9DNndaRHpBdUd5WWVrT3pVUENPR2VoRXE?oc=5",
+   "quelle": "AktienCheck.de",
+   "datum": "2026-12-27T12:44:03Z",
+   "markiert": false
+  },
+  {
    "titel": "353.000 Pflegekräfte ohne deutschen Pass: Die Zahlen zeigen das Problem hinter Siegmunds Vorstoß",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2RpQ2FDWXJGSzFlRzktOEx5MVBZMFE3NFBLWmw0S1BPeUlaU0dJUnNCT1pmamxJNWVGNUNoYnAxUEp5TnpUUGhLQnIxRE9rY1RqdE14UHpsYW4wcjFNRWRxUEJTc0U4WlI2cXpFdU05Z082ZUw0bTN6eXJRVWQ2RWJEaUE4VzgxcmZyeFRvQkh0MVlFaWJ1WkpwWkxjS1NrWUZEUmZrU0lic0N6X01ENVpDUQ?oc=5",
    "quelle": "Frankfurter Rundschau",
@@ -231,6 +266,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeXhxYWtaZE9uQUJhUTJubkhLcXdJcmI4R05pWDNWLUxzdHAySzcwdUlMWFZkVFA2Tm81TVpCeXVYM1E0SzZ3a1JBajB1bUpuUUZKR1g0aVB1UU93Qm1mMkwtOU5ob0g0Wl9KbzR2ZXNCMlBwWkVHMUxZZzY2dGdmejh4Z25HdjJTdXVBblZ2d1B1cFByR3B2S1NkLU9mcWN2cGFNVmppalNyMnA5bW8xVFNzamdMdjVvZVhUQmZZQmdHNG1qWTZZX0JlUWF1eFg1NlZpeg?oc=5",
    "quelle": "Deutschlandfunk",
    "datum": "2026-12-24T17:33:56Z",
+   "markiert": false
+  },
+  {
+   "titel": "Sachsen-Anhalt: Mitarbeiter erklären Löschaktion vor AfD-Wahl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRENKQk1KNlJTcjNvQkg4NGpMd2NFVWQzRElYVkxPcGU2Q2JDdXRFa3ZYdUVwNV9IcVJHTkpGUjdWN1VYOEZPY3YzOTNHVjczNjAtb0ptdTYwVVlPRldtVkpGWi12NTFHNlF6dkU4c0Z0NFdPdHZYdGVEUzVZejl1eUZnLW5zb2RBRHhhQlJyWWY2VDZoak04cU1FV0dMMnd4VW5Fd2pFdndwdG8yQkFkNEswZU56ejNCUUVCSTNZTQ?oc=5",
+   "quelle": "BILD",
+   "datum": "2026-12-24T16:43:53Z",
    "markiert": false
   },
   {
@@ -332,15 +374,22 @@ window.NEWS = {
    "markiert": false
   },
   {
-   "titel": "AfD-Regierung Sachsen-Anhalt kündigt Medienstaatsverträge und stoppt Entwaffnung ihrer Mitglieder",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOWRJc09IVDFsSm13S3FiQTN6VHd2S1pUNmpoUGVnTm1lREVhcHBtVm1HSUhIMjhnVzlaSHRnNVAzd3JfX0VrSkFoM05yQTU0SVlldElkWmdSU2xLQmo5dDltME9qWF9FQ0ppT3NSem5LTkdKdy1URGhHNnh1Q29KWTQ1VjViVVRjSkxVRkVKTTF2UGJGclVIZy1ZUVBFWXkxTml0WGZUTVNyWkRoU2hjS0dZX3VDa1htbDBWNnlUN2dQQklheVp6ZWR0WDZxR2tzYXhxU21YS2Y?oc=5",
+   "titel": "AfD in Sachsen-Anhalt: LKA-Beamter rückt ins Machtzentrum der Landesregierung",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2pSQWdIX2lYRzQtUURRNTQ5U2tUbk5zY25PNTNBZ2c1bWJiSEY2RUp4MlFHemRha0I4Nm5ySllmRk9IZjNoTzJSMldlVktiTjhTcFJJc1RfSGtzanVoT0xKRHRkQXNma24zaUlncXNBSVN2Nk9uX1FEdFMzSzE1WGVJWUt3NGplcHNtRlBLWlNCUmVMVVBfYjJQQWVNYkFwMWc5SmRhbGMtY2dVaHNpQ3B0b19PTW1OZ0ZjNUpQTWRnNUJ3My16T0EzSmFyQ0tXNUNZVmEwT25SRENrLWRheTdMWQ?oc=5",
+   "quelle": "Spiegel",
+   "datum": "2026-12-23T08:00:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "\"War abzusehen, dass es kommt\": Biobauer will Altmark nach Siegmund-Wahl verlassen",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVlsVVBfOG5weVd5TWdVTGxKMXE2NU5lNG9ZV3ExbFNNRkRKUzB4T1p2cU5LdFdSTEQ3aGtvWGRpRXBIRktxS2RzQ0Z2R2VuWW5DSmlkVFUtQ3VTRk1Ec1pFbzNYcjBKYW5SOUswUDIxa1JkMVRybUxYNnVUVlYteTN6OEpGc2dZZkVFb3VQRlRoNkx2YlRCMF9QV0FxOER0VGtBTi1ieGg4d2VhUVNidGcxX1FJMGJDVWdfcFFHdmMyZnJlS0JR?oc=5",
    "quelle": "MDR.de",
    "datum": "2026-12-23T08:00:00Z",
    "markiert": true
   },
   {
-   "titel": "\"War abzusehen, dass es kommt\": Biobauer will Altmark nach Siegmund-Wahl verlassen",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVlsVVBfOG5weVd5TWdVTGxKMXE2NU5lNG9ZV3ExbFNNRkRKUzB4T1p2cU5LdFdSTEQ3aGtvWGRpRXBIRktxS2RzQ0Z2R2VuWW5DSmlkVFUtQ3VTRk1Ec1pFbzNYcjBKYW5SOUswUDIxa1JkMVRybUxYNnVUVlYteTN6OEpGc2dZZkVFb3VQRlRoNkx2YlRCMF9QV0FxOER0VGtBTi1ieGg4d2VhUVNidGcxX1FJMGJDVWdfcFFHdmMyZnJlS0JR?oc=5",
+   "titel": "AfD-Regierung Sachsen-Anhalt kündigt Medienstaatsverträge und stoppt Entwaffnung ihrer Mitglieder",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOWRJc09IVDFsSm13S3FiQTN6VHd2S1pUNmpoUGVnTm1lREVhcHBtVm1HSUhIMjhnVzlaSHRnNVAzd3JfX0VrSkFoM05yQTU0SVlldElkWmdSU2xLQmo5dDltME9qWF9FQ0ppT3NSem5LTkdKdy1URGhHNnh1Q29KWTQ1VjViVVRjSkxVRkVKTTF2UGJGclVIZy1ZUVBFWXkxTml0WGZUTVNyWkRoU2hjS0dZX3VDa1htbDBWNnlUN2dQQklheVp6ZWR0WDZxR2tzYXhxU21YS2Y?oc=5",
    "quelle": "MDR.de",
    "datum": "2026-12-23T08:00:00Z",
    "markiert": true
@@ -372,55 +421,6 @@ window.NEWS = {
    "quelle": "Google News",
    "datum": "2026-12-23T05:47:00Z",
    "markiert": false
-  },
-  {
-   "titel": "Mysteriöser Vorgang in Sachsen-Anhalt: Ganzes Pressearchiv des Landes am Wahlabend gelöscht",
-   "url": "https://de.nachrichten.yahoo.com/mysteri%C3%B6ser-vorgang-sachsen-anhalt-ganzes-122251885.html",
-   "quelle": "Google News",
-   "datum": "2026-12-22T20:22:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Wie weit reichen die Remigrationspläne der AfD?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWVdqQUpkNURjek5MbVRIWkRvVm1BaHl4VVIwWEplVkN4czRHV01JMjN2VXJiQ0dvdTNQR1MwQ1BjdE82NHUwbWVnV2puOTh2MHhYbC1ONUk2ME1NU0FTeGFzTjNNSEplMng1UmdXSE5XanBsTmp1NUM2ZjBVdHB5SFh4d2w3RGQ4VmthLVpvTXlWWHZpSWJ2M1VuQXMxSzVhb0NJeldqU2Q?oc=5",
-   "quelle": "Dosya Haber",
-   "datum": "2026-12-22T19:36:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: AfD-Justizminister heuert verurteilten Gewalttäter an",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0hOeWloVTlaQkh1V2tYZ3FrTkRBVnhuSzg1dzByTzJoTXpveDJoaUF0dW8yMnlJU0dPZTdWU05sVDhsZ0hMODVLc1RfZEMxWUJQMkdKVFJmU29KYTlhV3FZUXFSZ193N0JPcXZscU1vZktuQW9zampLbUZlWlQyeGZKVlU0ank4ZU43TXNBQTVXQURCdFdNb1E4a2REb3FKcFQ2Yzg4Unk4WVVYNzNUd09RZndLMHlveEpQYk5McXEwR1BCc2RxQnkyS284blNUcVdlcEQ3UEVMNDJOUXpxTjNFNW0?oc=5",
-   "quelle": "T-Online",
-   "datum": "2026-12-22T19:34:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "\"Natürlich muss man zusammenarbeiten\": Kretschmer über die neue Regierung in Sachsen-Anhalt",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdnhGeHNia3RsMDFIR205WW5KLXRGNENCbml5LWNxTGw4RjBDM3ZZdGtTYXloRW9HWm5TUzM4d1dBNVpIT0QzaTZpTmlRQzFVVm5oQ25mUHBxMFUybTdVd3BvSlhIOTVFVEFlTXdFRjBWc2dUcWVUYXZlWC1fY2dWU0FlVExBM2RjczlmOV8zd1g3SGhiZ3JHVGNsVnBwbWpoRGU4bm9yck8xTlVqMm5XVmVBVGlwUEFOZXVRWmUyd2tic1U?oc=5",
-   "quelle": "ZDFheute",
-   "datum": "2026-12-22T18:52:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Siegmund meldet Löschung des gesamten Pressearchivs im Sozialministerium",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlVnUHBfaGVvS2FSVVR0ZTI4dFVHaGUyTnpsWXktYlgwMGFvWHl1em5HWHFFeE1lcEVhS3M4bDBkZ3JnSEV2UmlVODlXU29VWGgwcFRudHZfdDIxQUR4VHBIekc0dVJBbTk0RUVuVWktV1RfcjBoWEM5TFctUHlrVWlwalktZ2RfRTFWMTVCVkJEMVZSQkpnd0ZTc1FtY3RfXzVCUWdNb2R4RU9SVENBX3ZYWGlucGhuS05IckpIZzFaU2VUem5WNUFNbWk4XzE4cVVz?oc=5",
-   "quelle": "Berliner Zeitung",
-   "datum": "2026-12-22T18:29:51Z",
-   "markiert": false
-  },
-  {
-   "titel": "Staatskanzlei-Chef in Sachsen-Anhalt AfD-Minister Laurens Nothdurft war bis vor Kurzem Beauftragter für rechtsextremen Verlag",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUlVGaGNDRGEybGNIdHQwdEFQcGFTUnZNcmp2eDUtU2FUUXJQRlhkWThBcFR3RkM2a0UyS1hoVjZvT2xpNkgtNUQ5cDNoaXBKUWh0N0trSVpUWjF2b0dEY1BzLXMxcWdicWU2bXVUTEtKazBZVHd5ZzVUcnhxeTlfd1VDTkpURUw0cFJuTXlKcmgxV0tkSEtmcmlXb3BFMm1yNi1rRVVtdTktMy1kT2xyNHZNLXlNbWRXNG1uYjBoRDBfT2xxcnpDdXd3Y2dldXZfaHN4aGJwODY2TDhIZF8zQW1KWGprRGVycF82M0ZZYlJKTnRTT1BmcXlqeWxfYUk4RnVGSg?oc=5",
-   "quelle": "Der Tagesspiegel",
-   "datum": "2026-12-22T17:42:53Z",
-   "markiert": false
-  },
-  {
-   "titel": "Medienstaatverträge: Sachsen-Anhalt bringt Kündigung auf den Weg",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOWRJc09IVDFsSm13S3FiQTN6VHd2S1pUNmpoUGVnTm1lREVhcHBtVm1HSUhIMjhnVzlaSHRnNVAzd3JfX0VrSkFoM05yQTU0SVlldElkWmdSU2xLQmo5dDltME9qWF9FQ0ppT3NSem5LTkdKdy1URGhHNnh1Q29KWTQ1VjViVVRjSkxVRkVKTTF2UGJGclVIZy1ZUVBFWXkxTml0WGZUTVNyWkRoU2hjS0dZX3VDa1htbDBWNnlUN2dQQklheVp6ZWR0WDZxR2tzYXhxU21YS2Y?oc=5",
-   "quelle": "MDR.de",
-   "datum": "2026-12-22T16:53:09Z",
-   "markiert": true
   }
  ]
 };
