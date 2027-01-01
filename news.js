@@ -1,7 +1,28 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2026-12-31T20:45:53Z",
+ "aktualisiert": "2027-01-01T14:25:08Z",
  "items": [
+  {
+   "titel": "AfD-Regierung in Sachsen-Anhalt: Siegmund kündigt in Neujahrsansprache Kurswechsel an",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUzNlMTJOcWJsbVlfX3EzVTFXaHc5RHhORDlkYl8ydmREWlN5blprMlRldFlFdkVtaDBleVFVSVp5anJlUTU2ZXJMNkdGaWs2bG9uTnZpSzhCTkc1VUVVcWR2UXpiNXBqNlF6VEJROU5rS1EyeGxPR3ppcG02cEhUbXlLOE1pSUZpU0Q3MG5ZZ2ZWbHQzcEdYbXJiRWFhNUlILTNIU0pkTDI5dHpKMVhvYi1uYkhDYUhOYlJlQlU1U25NaFhOcTd4TWZQMDlsa2xIcmJtdjJUN2FFTG9HQTZUWnFMMTUtZmVDaTFydFFR?oc=5",
+   "quelle": "TAG24",
+   "datum": "2027-01-01T13:47:34Z",
+   "markiert": true
+  },
+  {
+   "titel": "Neujahrsrede von AfD-Ministerpräsident Siegmund „Lassen Sie uns nochmals eine Mauer einreißen – dieses Mal eine Brandmauer”",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWE9pWkhRT3dpaHQwOG1PYUs3V3VTaWZ3Y1I0NXhoWDh0ZkhpOGdZYkZrcU9RaWF3UFhCemdfdC1yWnlzUi1qaU5BR0h6XzFzZ3piT3NBdEItd2EyT19XQnlJY1hxVXNwcFhxNzdUc2JKOE56TC1kSk9DWVdKSGVodVUwNHk1Q3VUcXgyVl9VMHdPeVFFVW1LaFRwajVpNTh5UTBtczdTVEl4Uk5rMGQ5ejAtRDR3TktRcTZwVzNrTlVLVzV5czh3Z2t2NjVQOGM3eWpLXzBJVm9feS1yWTNidDZMUWdNSjhhZmZsVjFnXzhpelVNa2xvS2VWZUJpbXB3MVV4bERB?oc=5",
+   "quelle": "Tagesspiegel",
+   "datum": "2027-01-01T12:30:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "«Wir müssen es aus eigener Kraft schaffen»: AfD-Ministerpräsident Siegmund kündigt Kehrtwende von «desaströser» Finanzlage an",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNemZiM2dRZEFjbnI5akNWbEVUSHo0YmM1YzVWSE03alRqYVBTd0RGU3NJVXRLMmlLT09iM0tNZl9LeUJmdGgweWxGYkZLWC1hSVVwOEluZlJnT2k0YWRrbGg4eDZhZEt5c00tQmhDSVRBUERGVXI4MThsZGd0aVVuQjhjSzdUcnBCSklKbHZiNlNwRkE4eU11MnRYZlg0eVBmQmlMUmw4bDZUS1FWT09Ua1FJRW9wTnYxZ25aUU9xeWlTYUpwU3pZdzFOZWZrY0dZY0t0dEtfSHExWFk2ZnNVTXZvVFZMbFE?oc=5",
+   "quelle": "Die Weltwoche",
+   "datum": "2027-01-01T07:07:35Z",
+   "markiert": true
+  },
   {
    "titel": "Was sagt Sachsen-Anhalts Ministerpräsident Siegmund in der Neujahrsansprache? Brandmauer, Finanzen, Kinder",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHcyNmFFak9EekV0Rzc1eHd1ZXhhalEzSThRUXo0UHQwaHdtMkx3UE9tWV9aVmJnSXVIUjNCYUJfeHpkbFM1SmZ2YjRxZkRYSFUzSXhQZ3FJb2FUU2E0WUM0S3NyX2xvRmVNZlI5Zzd6NXRicUF0cmVSWFZXXzdDUnJkSHgxLTB0NlpTR0lxX2plVWRoQ2p3TXVrX3VjQ0lRUVpZdzhXbC1mLXZvX2FpYm1Kek96WTFGUncyVU15SjYySUk?oc=5",
@@ -17,25 +38,18 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Siegmund bittet: «Geben Sie uns eine faire Chance»",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1TWxlRnc5YnlyTDk4MkxDeVZ2aTFzUHRUNHJYTXVzVW0xNE1qU21JQ1pxQXlaZmhELWIwWGNEbWxBeU1pbG1wRWpnSGgxbEV1c182VHBYUU12ZTNEMkpBV3B2T3k?oc=5",
+   "quelle": "Heidenheimer Zeitung",
+   "datum": "2026-12-31T13:03:00Z",
+   "markiert": false
+  },
+  {
    "titel": "Neujahrsansprache: Siegmund bittet: „Geben Sie uns eine faire Chance“",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPemppLWNaNzVydER3U3ZrUjk1MEt1MWhUTUh5OXk0bkNlblFPZHdtbG5ZZEdqOVRQanFsYkpQMXVBcE5CajZ6bnY2UVhYRHktQXVNeFBnelJzMFZqMW5rbmlKTVh4c2xSQWNqMEI3T0xUZUJqNGk5UV9Wa3dQRndCVjZNQU1PMk5McmJqNWpKc3laRHFOaXo5a3F2SzY1NEo1elVhdVpILUYwa3k0TThmUGkyNVB6TVI0RzNHZWJSMzJmZw?oc=5",
    "quelle": "STERN.de",
    "datum": "2026-12-31T13:02:16Z",
    "markiert": false
-  },
-  {
-   "titel": "Siegmund bittet: „Geben Sie uns eine faire Chance“",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUwxbFdXdkEzQVZab25MckJ2STNkdW0tVWpWOVFkUGhESmMyYjBPTkFlTWFDR0hmX2tGS1FIcFRzOFItNGFYWG16TGR3bUxLMTV4SllvMlhCa3JjcmNmUk1BR0hpb1B2dTlXOWZJOHVGeEYwc1c3ZVF3dXpzQVNBWTJHVF9QV3pOaGJMTTV3UU8zVmVPb0pwNW12aURQOEFKcGNuVkZaRl9za2xu?oc=5",
-   "quelle": "noz.de",
-   "datum": "2026-12-31T13:02:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Siegmund kündigt in Neujahrsansprache Kurswechsel an",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUzNlMTJOcWJsbVlfX3EzVTFXaHc5RHhORDlkYl8ydmREWlN5blprMlRldFlFdkVtaDBleVFVSVp5anJlUTU2ZXJMNkdGaWs2bG9uTnZpSzhCTkc1VUVVcWR2UXpiNXBqNlF6VEJROU5rS1EyeGxPR3ppcG02cEhUbXlLOE1pSUZpU0Q3MG5ZZ2ZWbHQzcEdYbXJiRWFhNUlILTNIU0pkTDI5dHpKMVhvYi1uYkhDYUhOYlJlQlU1U25NaFhOcTd4TWZQMDlsa2xIcmJtdjJUN2FFTG9HQTZUWnFMMTUtZmVDaTFydFFR?oc=5",
-   "quelle": "TAG24",
-   "datum": "2026-12-31T09:17:44Z",
-   "markiert": true
   },
   {
    "titel": "Neujahrsansprache von Ulrich Siegmund: AfD-Ministerpräsident bittet um \"faire Chance\" - Politik - SZ.de",
@@ -136,8 +150,29 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "AfD in Sachsen-Anhalt will Medienstaatsvertrag kündigen: Darum warnt Özdemir davor",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUlUb3Fhc1VKanlMR2NLUVRCQXoyZXlsdVg2aUxPUmZkMjNKMkFkdDBacDZuQi1URWxHcGotTFVwckdjb1RpZ2Z0eDhHX2VfQjIxUHZBTm42Rll6TDluM0NORlpWMmg5SS1INWpDSDZOVFVYQVdhR3hEb1lQRlRLY291M25CY2ZzS0xrRW1LOElNLVlwQVFneVhmUjY3Tk43Nnc2NEJINi14NkdWeDE0?oc=5",
+   "quelle": "SWR",
+   "datum": "2026-12-29T23:00:00Z",
+   "markiert": true
+  },
+  {
+   "titel": "AfD-Ministerpräsident: Ulrich Siegmund ist gewählt - die anderen Bundesländer sind vorbereitet",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR01kRzd2LWVkNDJUa3FGblIwQ2lzemJTdUExOEVaSXAwall0X1FrWl9kLVo2RjNQbnlnejY1Q0Z6Z1ZCbGU1MnU2cUhwZVl6QUd2NlZfNnYzZUlzRUxtcURmMkxBa3pnWkFzdl90bVpsRl90WThsMzVQZDBZYlNFaEkzemM5QVQ3TERKbktOcERFY2pQbk52MjlpVEsyVW84OVA4VWtnQVdINmhoT0gtbS0wX1NuQlR4UVA0eEpkTTNLcDR2VlhIbkk5enoyWGxVVktIbFZjRkhZTnlI?oc=5",
+   "quelle": "SWR",
+   "datum": "2026-12-29T23:00:00Z",
+   "markiert": false
+  },
+  {
    "titel": "„Siegmund wird sich seine Mehrheiten suchen müssen“",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOEpOQVVRZDRseWV6RkY1ZWVnWjdLeWhfdm1rME1rOExQckIweGZPdXRaVlVBdWFCbUJOdFB1eXRndGtKOVYzTjFFVFZKSWUyd1VzSWtBVW00VFJtZkhYc0RwSUNMWG41T1JSTjVadGQxS0Z6LWZ1eXZfbUh4N0VEQUtvbHpXRTk2aU15OUk3dFB2SG1HbmdqUEdlRQ?oc=5",
+   "quelle": "SWR",
+   "datum": "2026-12-29T23:00:00Z",
+   "markiert": false
+  },
+  {
+   "titel": "Wegen AfD-Ministerpräsident Siegmund: Droht Sachsen-Anhalt politische Isolation?",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGtaRDF2X3RMNGMzQ0Jla1c5S2M2ektDUkV0OTlyekM0WVVCSld0SzhQOFNPSVg1ZkFIbFBlX1BNd1Z6TDJoVjZGOHM4cE1pNmxBZW1NcEU0NWZZUlRDRmZqN01QcWRXckdTWVNvRFJiNFFMZ1JWWFJPeG1WNFRQTS0wTWlGbVlfaklIUTQ3QzVNekQ0MkMtXzlCWmQ3enBqb1l4WDNRUmZrVGxNd0NtazgzQ0c0ZE1HQ3I2QlFrUHR0QQ?oc=5",
    "quelle": "SWR",
    "datum": "2026-12-29T23:00:00Z",
    "markiert": false
@@ -197,13 +232,6 @@ window.NEWS = {
    "quelle": "Frankfurter Rundschau",
    "datum": "2026-12-28T09:50:39Z",
    "markiert": false
-  },
-  {
-   "titel": "AfD in Sachsen-Anhalt will Medienstaatsvertrag kündigen: Darum warnt Özdemir davor",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUlUb3Fhc1VKanlMR2NLUVRCQXoyZXlsdVg2aUxPUmZkMjNKMkFkdDBacDZuQi1URWxHcGotTFVwckdjb1RpZ2Z0eDhHX2VfQjIxUHZBTm42Rll6TDluM0NORlpWMmg5SS1INWpDSDZOVFVYQVdhR3hEb1lQRlRLY291M25CY2ZzS0xrRW1LOElNLVlwQVFneVhmUjY3Tk43Nnc2NEJINi14NkdWeDE0?oc=5",
-   "quelle": "SWR",
-   "datum": "2026-12-27T23:00:00Z",
-   "markiert": true
   },
   {
    "titel": "Merz macht nach Siegmund-Wahl alles noch schlimmer – und merkt es offenbar nicht",
@@ -388,38 +416,10 @@ window.NEWS = {
    "markiert": true
   },
   {
-   "titel": "AfD-Regierung Sachsen-Anhalt kündigt Medienstaatsverträge und stoppt Entwaffnung ihrer Mitglieder",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOWRJc09IVDFsSm13S3FiQTN6VHd2S1pUNmpoUGVnTm1lREVhcHBtVm1HSUhIMjhnVzlaSHRnNVAzd3JfX0VrSkFoM05yQTU0SVlldElkWmdSU2xLQmo5dDltME9qWF9FQ0ppT3NSem5LTkdKdy1URGhHNnh1Q29KWTQ1VjViVVRjSkxVRkVKTTF2UGJGclVIZy1ZUVBFWXkxTml0WGZUTVNyWkRoU2hjS0dZX3VDa1htbDBWNnlUN2dQQklheVp6ZWR0WDZxR2tzYXhxU21YS2Y?oc=5",
-   "quelle": "MDR.de",
+   "titel": "Sachsen-Anhalt: AfD-Justizminister heuert verurteilten Gewalttäter an",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0hOeWloVTlaQkh1V2tYZ3FrTkRBVnhuSzg1dzByTzJoTXpveDJoaUF0dW8yMnlJU0dPZTdWU05sVDhsZ0hMODVLc1RfZEMxWUJQMkdKVFJmU29KYTlhV3FZUXFSZ193N0JPcXZscU1vZktuQW9zampLbUZlWlQyeGZKVlU0ank4ZU43TXNBQTVXQURCdFdNb1E4a2REb3FKcFQ2Yzg4Unk4WVVYNzNUd09RZndLMHlveEpQYk5McXEwR1BCc2RxQnkyS284blNUcVdlcEQ3UEVMNDJOUXpxTjNFNW0?oc=5",
+   "quelle": "T-Online",
    "datum": "2026-12-23T08:00:00Z",
-   "markiert": true
-  },
-  {
-   "titel": "Pressearchiv im Sozialministerium von Sachsen-Anhalt gelöscht: Siegmund spricht von möglichem strafrechtlichen Eingriff",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbEVEYWVoSWx0X1o1UzdTU3JfUjlPbTFUcDBkVHFQY3VSbV83SG1Kbng0Rmd5N1Z5Wlk4N3hOV0gycmRLbExobXNqdUFDTVZLMy0xdUhvSXJ2OHVEOGluVVZOeW1TcUp6QlZrcHVMaGNyN25ZYmxnT1dmMjlnZWJxUmhXZ2Q0bGhSRHJaMWJZc1FMSGwxdkZhREhSSVRJNjNBbGpublhYS2h0UWx6QnhxVVJjMDZmS0ZzbHl4VFZCNTk3MDVYWXVNVWZqTzdyS190d0lTTWlRZm1BQ1lER3RINUR3RVBCaXN0UEcxR244b09adXFnVktJZTk3a2V5OVZrYXlEeVZmRkFVQQ?oc=5",
-   "quelle": "Die Freie Welt",
-   "datum": "2026-12-23T07:00:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: Vor Regierungsübernahme Daten gelöscht",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY0tpdlg5Rl9WQkpCcnljRlVvQ1ZBQ2JvU1VmalZVMzRTR0kzTDF0RmJDSThVWkxZcWg4a0prWlkxOVRSamdrdG5fSk9YdkIzdWJSd1d3M0M2SV9BeURRQVV2b2R4S0lEcElmVHRlVkpJeHRvbGlGcHJiRGJQcEVoV3VIWXJYQQ?oc=5",
-   "quelle": "Tichys Einblick",
-   "datum": "2026-12-23T06:35:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Siegmund steigt im Politikerranking: AfD-Ministerpräsident jetzt auf Platz sechs",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSUZxRTMwZUZoR200dTRLSnJ3SEp4VDg2WlN0S2x4UFlrYkRhTV9qQ1VnWE8wSkxHeU1DdmZyN1A4aTU0UXFYWGo2amhfQVRaTkVlb2ZWMnhYZE5hVjVEU3F3NWdEYnktbHlpbDF5RFRpWnh3d2dXb21NcnZJeFYtQzllR3g0TEQ0RVV0eWZVNTVaWUFzMWgzYkNwWVBtY0k2cWdRWDNPcDQ?oc=5",
-   "quelle": "Berliner Zeitung",
-   "datum": "2026-12-23T06:31:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Sachsen-Anhalt: AfD-Regierung unter Siegmund nach zwei Wochen im Check",
-   "url": "https://www.new-facts.eu/deutschland-welt/politik/2026/12/23/sachsen-anhalt-afd-regierung-siegmund-bilanz/748995/",
-   "quelle": "Google News",
-   "datum": "2026-12-23T05:47:00Z",
    "markiert": false
   }
  ]
