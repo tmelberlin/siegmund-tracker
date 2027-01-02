@@ -1,7 +1,35 @@
 // Automatisch erzeugt von update_news.py, nicht von Hand ändern.
 window.NEWS = {
- "aktualisiert": "2027-01-01T14:25:08Z",
+ "aktualisiert": "2027-01-02T12:55:47Z",
  "items": [
+  {
+   "titel": "„Mehr als bedenklich“ – Siegmund kritisiert MDR wegen Umgangs mit seiner Neujahrsansprache",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUU5MMVRGMzBOd2pXWXFra2dvNGJwdl85ZnJwSk1nQWJDU2FnWm9JOGpLaEJHaEtTVHhoWUMzWTVMeDhyM0tEbmNXc3FkcXNPRlJVQUN1eHFrVWFUMzVSbUYyeS15WTJEVWFGME5WeDU3cFNjbEVEVXJQcFlHTjF1eDZIZFBuQXM5bTVqbmdYZFBETENVNzBBUmZROFBvMGpZcnl6OHlvQVZqdEJBRXVacU1LaE5Cd3otQkRGeXZoSjkyUnU1X3N2SHRMVGYzUUhFRlloNE1fMnlIc2ZpaWppTjk0UHQ3dlBtSG9QbGhOVFFoZGM4S0FCTFJjQ3lpQjFJSmY3QmhobWFldw?oc=5",
+   "quelle": "WELT",
+   "datum": "2027-01-02T12:27:36Z",
+   "markiert": false
+  },
+  {
+   "titel": "AfD-Regierung in Sachsen-Anhalt: Siegmund schießt nach Neujahrsansprache gegen MDR",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNHYzdmpROW9DM0hHLVpzUnctVW44MFkyUGNrSVJxNkZIWDBULVlyVW9IazVHNHluZzZZRHZ6V09Wc2syNHBrYTFnWWdmZTlPZTY1UW16UDB1Wjd2ODMzNE9pUU0ta19wZnRJdFFpSXpBaGhNdXZVYXJONkZOVEZkcFhSTTdvdWlqb1ZCeDFvOExZczFMeGhZTXhpUXhQYWszdjhFLXNhU0dnRnQ0R1A1NC1kRVViZjJPQmxaZzhrNWNla2ZYZXNPMzRBakxfaUVpT3RCNGVBVDNXX0JOenlqTkIzZDZzNm5PTlE?oc=5",
+   "quelle": "TAG24",
+   "datum": "2027-01-02T11:07:23Z",
+   "markiert": false
+  },
+  {
+   "titel": "„Wann gab es so etwas schon einmal?“– MDR lässt Siegmunds Neujahrsansprache von Experten einordnen",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOdk9INElZX2pNLUpoUkpXT0gyVlRtZTZjcjE2VWhKVWptVzNFdC10MWc3YUZfRXIwZ2ppZnFIcXZOd1JuQ0FYWF9yNUVCQlBIMW1mXzVDWExSaDBnaVFqX20xblRBSXNGRmduY0VRS2VINDVSdWhRWEdYYWJscEJjYlViNVlDYWlqaElIeEFocEFldFRrcjNDMlNCaGcxbkdVeVJHd19ZVE10d29ROHFwVkdZVzNKYkFJb0JjZ1BPQi1XY05oSXMyWllvWTRxUzFXU09hUWVDTUdjVUlNSTc0YVc0M0g3aWZ2YmRLT2loVXh6QWFCZGNIRGZONEM4czdtRENLM2p1dDBETjJhcllLU2xCdlVPQQ?oc=5",
+   "quelle": "WELT",
+   "datum": "2027-01-01T20:29:54Z",
+   "markiert": false
+  },
+  {
+   "titel": "Nachwuchs, Wirtschaft, Zusammenhalt: Das ist die Neujahrsrede von Ministerpräsident Ulrich Siegmund",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX2VpdFhnNUZqczU3SmFTaUNTeVBldW5aaDVuSXVyQl9RcVpEWjM4TFdUMU85VnI3ZjF0VVVXWGU1TWd1QmpCRXBwM1IyQnBnbWJXZS1mNnc5MHJ1T0RjaDVPVk9qY2x4dks3X3VrS1hvOUlJekRpRXRnd0cxY1l2R1hqX0ZPc1JURDZnYlI1V2F2UThrVTYzbm9BMWswaHNRcV9sQlVfUm1nMGdpWTVHNlBxNFBVUV9NOHkzVg?oc=5",
+   "quelle": "MDR.de",
+   "datum": "2027-01-01T17:00:58Z",
+   "markiert": false
+  },
   {
    "titel": "AfD-Regierung in Sachsen-Anhalt: Siegmund kündigt in Neujahrsansprache Kurswechsel an",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUzNlMTJOcWJsbVlfX3EzVTFXaHc5RHhORDlkYl8ydmREWlN5blprMlRldFlFdkVtaDBleVFVSVp5anJlUTU2ZXJMNkdGaWs2bG9uTnZpSzhCTkc1VUVVcWR2UXpiNXBqNlF6VEJROU5rS1EyeGxPR3ppcG02cEhUbXlLOE1pSUZpU0Q3MG5ZZ2ZWbHQzcEdYbXJiRWFhNUlILTNIU0pkTDI5dHpKMVhvYi1uYkhDYUhOYlJlQlU1U25NaFhOcTd4TWZQMDlsa2xIcmJtdjJUN2FFTG9HQTZUWnFMMTUtZmVDaTFydFFR?oc=5",
@@ -12,7 +40,7 @@ window.NEWS = {
   {
    "titel": "Neujahrsrede von AfD-Ministerpräsident Siegmund „Lassen Sie uns nochmals eine Mauer einreißen – dieses Mal eine Brandmauer”",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWE9pWkhRT3dpaHQwOG1PYUs3V3VTaWZ3Y1I0NXhoWDh0ZkhpOGdZYkZrcU9RaWF3UFhCemdfdC1yWnlzUi1qaU5BR0h6XzFzZ3piT3NBdEItd2EyT19XQnlJY1hxVXNwcFhxNzdUc2JKOE56TC1kSk9DWVdKSGVodVUwNHk1Q3VUcXgyVl9VMHdPeVFFVW1LaFRwajVpNTh5UTBtczdTVEl4Uk5rMGQ5ejAtRDR3TktRcTZwVzNrTlVLVzV5czh3Z2t2NjVQOGM3eWpLXzBJVm9feS1yWTNidDZMUWdNSjhhZmZsVjFnXzhpelVNa2xvS2VWZUJpbXB3MVV4bERB?oc=5",
-   "quelle": "Tagesspiegel",
+   "quelle": "Der Tagesspiegel",
    "datum": "2027-01-01T12:30:00Z",
    "markiert": false
   },
@@ -66,6 +94,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Jubel und Bestürzung: Heftige Reaktionen aus RLP auf die Siegmund-Wahl in Sachsen-Anhalt",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMkNqMUVlQzZnRThJZWQxNS1zRkR1ZEttZlNZY3BJWTdoaEFrdTlWbXM3NUpfcXFtQ0xQQkVKR0ZyYnBaa2k3TWdTTlQydlFtSjUzekpyU056TFlYQjBGR0RyX1YyRFNsVm1vYkJyRDVKMnNyb24xVFpObEFiMTV0dlJaUUViMldBdTI3b0hEY2psQkhicW40eVR0ei1JRzhEaWNEVEdEbmt1MWNjVGwwakIzdTdXSng0SUp3NWY4QzJoU2tKNzBvV1p6Yw?oc=5",
+   "quelle": "SWR",
+   "datum": "2026-12-30T23:00:00Z",
+   "markiert": false
+  },
+  {
    "titel": "Kurz bevor Siegmund an die Macht kam: Pistorius ließ geheimen Militärplan aus Magdeburg wegschaffen",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdmtzbjA0dDQ5cUVfVmpETUZ5a19GRHVSVFJ2Wm91WUlfUEFEdWZZdHlpRzRFSjBkSFRCNFV2XzRIWEZ5Y3Rqd3I4S3pMNWIwSHZ2WVB3OG9tZG1ycG83WEVHcGlBME55VlNGdk5DRUIwM3NPZkU1LUFGeXFGd3V4SmRtQVJaWlljemF1NHJNYVlFNlRpWFVkdE1IY0hEdE0?oc=5",
    "quelle": "DerWesten",
@@ -87,10 +122,10 @@ window.NEWS = {
    "markiert": false
   },
   {
-   "titel": "Nachwuchs, Wirtschaft, Zusammenhalt: Das ist die Neujahrsrede von Ministerpräsident Ulrich Siegmund",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX2VpdFhnNUZqczU3SmFTaUNTeVBldW5aaDVuSXVyQl9RcVpEWjM4TFdUMU85VnI3ZjF0VVVXWGU1TWd1QmpCRXBwM1IyQnBnbWJXZS1mNnc5MHJ1T0RjaDVPVk9qY2x4dks3X3VrS1hvOUlJekRpRXRnd0cxY1l2R1hqX0ZPc1JURDZnYlI1V2F2UThrVTYzbm9BMWswaHNRcV9sQlVfUm1nMGdpWTVHNlBxNFBVUV9NOHkzVg?oc=5",
-   "quelle": "MDR.de",
-   "datum": "2026-12-30T17:00:08Z",
+   "titel": "Ulrich Siegmunds Neujahrsansprache: „Geben Sie uns eine faire Chance“",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVjBEOEJsa0YtT3V2MTRLSWNXQjJCX3AtWXl5V0tvTHNOd0E0VllDVUJ1SkJEcE9aNlZNV0JwZjAwRnRXMF9FLVRMRVZ3VVI5TFdlTzRFTlpqYzAtT2hPLXNsdF96MDVWRG5VRXUtOEM0dUlIcWYwcGkzVDRiMkNzbU4zVGJfZDdvZFRXQ1Z5SkFOY05UalNKZWVuNGxOdFk3VXE5MlhZUV9wV1k1OFpGTEtZd3ZOaS1CeXJWa2plc0dXQQ?oc=5",
+   "quelle": "STERN.de",
+   "datum": "2026-12-30T16:45:00Z",
    "markiert": false
   },
   {
@@ -124,7 +159,7 @@ window.NEWS = {
   {
    "titel": "Sachsen-Anhalts Ministerpräsident Siegmund ernennt ehemaligen Diplomaten und AfD-Referenten Nader Amin Salehi zum neuen Staatssekretär im Bildungsministerium",
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQY2twVkMwZk1zcWRZVzd2emtfMVRyV0FMTDU1YTU2NkRSYlZwLS15M3Z2TnhmOHFkaEZDUlBFRDU5OU1UaUp6SlRXZ0ZFZGl3TTNLS1lxNl9ZZmhaeW11dkUwaWhVZXJXNXY1cUJMa21XdlRlUUtNMk9QRXBNZEdtSW1KZW1mSkZCb1h4bTl0c0Q5blQ2SkRYQzRJb2NsdkZuZUE2aDBRaXR0dUs2UVhfY0U5MWd0MDhSQmhMV2swVG0zZU9xUTZXUEpPNl9VQ1pJLWRLcndDUlNVRDlmOXRkcnZoSWZuRVl1NE52RFJ4MzVWSmFPbnhhZjFWbE9jNkszU0swc1kxRU9YVDNMQktTOQ?oc=5",
-   "quelle": "dubisthalle",
+   "quelle": "Du bist Halle",
    "datum": "2026-12-30T12:16:52Z",
    "markiert": false
   },
@@ -150,6 +185,13 @@ window.NEWS = {
    "markiert": false
   },
   {
+   "titel": "Wegen AfD-Ministerpräsident Siegmund: Droht Sachsen-Anhalt politische Isolation?",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGtaRDF2X3RMNGMzQ0Jla1c5S2M2ektDUkV0OTlyekM0WVVCSld0SzhQOFNPSVg1ZkFIbFBlX1BNd1Z6TDJoVjZGOHM4cE1pNmxBZW1NcEU0NWZZUlRDRmZqN01QcWRXckdTWVNvRFJiNFFMZ1JWWFJPeG1WNFRQTS0wTWlGbVlfaklIUTQ3QzVNekQ0MkMtXzlCWmQ3enBqb1l4WDNRUmZrVGxNd0NtazgzQ0c0ZE1HQ3I2QlFrUHR0QQ?oc=5",
+   "quelle": "SWR",
+   "datum": "2026-12-29T23:00:00Z",
+   "markiert": false
+  },
+  {
    "titel": "AfD in Sachsen-Anhalt will Medienstaatsvertrag kündigen: Darum warnt Özdemir davor",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRUlUb3Fhc1VKanlMR2NLUVRCQXoyZXlsdVg2aUxPUmZkMjNKMkFkdDBacDZuQi1URWxHcGotTFVwckdjb1RpZ2Z0eDhHX2VfQjIxUHZBTm42Rll6TDluM0NORlpWMmg5SS1INWpDSDZOVFVYQVdhR3hEb1lQRlRLY291M25CY2ZzS0xrRW1LOElNLVlwQVFneVhmUjY3Tk43Nnc2NEJINi14NkdWeDE0?oc=5",
    "quelle": "SWR",
@@ -166,13 +208,6 @@ window.NEWS = {
   {
    "titel": "„Siegmund wird sich seine Mehrheiten suchen müssen“",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOEpOQVVRZDRseWV6RkY1ZWVnWjdLeWhfdm1rME1rOExQckIweGZPdXRaVlVBdWFCbUJOdFB1eXRndGtKOVYzTjFFVFZKSWUyd1VzSWtBVW00VFJtZkhYc0RwSUNMWG41T1JSTjVadGQxS0Z6LWZ1eXZfbUh4N0VEQUtvbHpXRTk2aU15OUk3dFB2SG1HbmdqUEdlRQ?oc=5",
-   "quelle": "SWR",
-   "datum": "2026-12-29T23:00:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "Wegen AfD-Ministerpräsident Siegmund: Droht Sachsen-Anhalt politische Isolation?",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONGtaRDF2X3RMNGMzQ0Jla1c5S2M2ektDUkV0OTlyekM0WVVCSld0SzhQOFNPSVg1ZkFIbFBlX1BNd1Z6TDJoVjZGOHM4cE1pNmxBZW1NcEU0NWZZUlRDRmZqN01QcWRXckdTWVNvRFJiNFFMZ1JWWFJPeG1WNFRQTS0wTWlGbVlfaklIUTQ3QzVNekQ0MkMtXzlCWmQ3enBqb1l4WDNRUmZrVGxNd0NtazgzQ0c0ZE1HQ3I2QlFrUHR0QQ?oc=5",
    "quelle": "SWR",
    "datum": "2026-12-29T23:00:00Z",
    "markiert": false
@@ -259,6 +294,13 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2RpQ2FDWXJGSzFlRzktOEx5MVBZMFE3NFBLWmw0S1BPeUlaU0dJUnNCT1pmamxJNWVGNUNoYnAxUEp5TnpUUGhLQnIxRE9rY1RqdE14UHpsYW4wcjFNRWRxUEJTc0U4WlI2cXpFdU05Z082ZUw0bTN6eXJRVWQ2RWJEaUE4VzgxcmZyeFRvQkh0MVlFaWJ1WkpwWkxjS1NrWUZEUmZrU0lic0N6X01ENVpDUQ?oc=5",
    "quelle": "Frankfurter Rundschau",
    "datum": "2026-12-27T12:03:43Z",
+   "markiert": false
+  },
+  {
+   "titel": "Nach der Wahl von Ulrich Siegmund",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DMVVVeXM4LVhnaEZ6M3c4VkFSLWtDdzdUT0RQNG5CbFk0OVVrd09lOW1WZEk5VzFQSmg5RkFIV0lTaVJtcmxmUHJaVHZvUEh2U1o3VFFyS0tSUQ?oc=5",
+   "quelle": "art-in.de",
+   "datum": "2026-12-26T08:00:00Z",
    "markiert": false
   },
   {
@@ -378,48 +420,6 @@ window.NEWS = {
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeUIzNHpFcVlsdERUQXZtRzFyT2lDY2lFYnhfUUlrSGozakpiTGtJX0gweFoya19HY0hlTGVoSVl1eEZoQVFjRDlZaE9VcTlHRDc4MGo4UXdzWUtyX083YXNsTGM4aDhGblVTaWFTbTdsT1FaTzNMRXRTODlVYTNERXQ4NzN6TkdJTmtkemV2SkhjTWR3S2Z5d3h4OTl1NU1WdHB0azhmVTNDc0QydTd2SjUzOGZ4TEU1aGlLTzJFcw?oc=5",
    "quelle": "BILD",
    "datum": "2026-12-23T14:09:06Z",
-   "markiert": false
-  },
-  {
-   "titel": "Siegmund: Gesetz zur Kündigung der Rundfunkverträge geplant - Panorama - SZ.de",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUy1HbWVIWTFTd09yS3dQbnJJc3A4b3B4YXhXbFJwNGZOYURTRkRJN2FDM29Hd1IxaklNLTlod1VjODlGMTJoV2RrVUc3RnY1bWJ6SmU2UE5XQW5MX3JlN0lneFAyY0hkeElTYVJacEFYaUx3bHAxQUFLM3RVbWNweGFGcGNfTGRKTXQtQUFMa0JOMUptVmJxc3RLVFNLRUFOQWlzLUNYaWYwbXVF?oc=5",
-   "quelle": "SZ.de",
-   "datum": "2026-12-23T12:20:29Z",
-   "markiert": true
-  },
-  {
-   "titel": "From Protest to Power – die AfD-Regierung in Sachsen-Anhalt",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54N2RuMk5YWjY4eVJWOXlQQk96ZFZOelF0VkQzczNXUXFzUmVmUjhTcWdIdjhLY2FLRUFVTFR1eW5yUmp1RVl1bzRFQy1pMzJwSENNTll5cVdVSHRDUWVqaHlDcUNOcDA?oc=5",
-   "quelle": "Ipsos",
-   "datum": "2026-12-23T11:06:25Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD-Regierung in Sachsen-Anhalt: Neonazis und Gewalttäter machen Karriere",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcGhubUV3aWNMWURHaVhoekJIVlpFM3NKNDJWay1ydkNCeExzMUpzbkxNNEJfMHVYd0w2WTVtWWs0UFVadjYzb2hPcGVBQTBqQWl1MVREMzlJWkhkci1JdjBQajR3Q21URFVyT0J2QmZoRElsdnItbmtQUWp6Ty1BSmR6UVdSQ0pTeWFLVGxQenUxemZWODMybnpJNEtmc19YQndVUTd1TVl4R3V6TzJNM2xJOTRpbkRIZTNFZ3VOWmFsa1dJc2duTTktOA?oc=5",
-   "quelle": "FAZ",
-   "datum": "2026-12-23T10:45:18Z",
-   "markiert": false
-  },
-  {
-   "titel": "AfD in Sachsen-Anhalt: LKA-Beamter rückt ins Machtzentrum der Landesregierung",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2pSQWdIX2lYRzQtUURRNTQ5U2tUbk5zY25PNTNBZ2c1bWJiSEY2RUp4MlFHemRha0I4Nm5ySllmRk9IZjNoTzJSMldlVktiTjhTcFJJc1RfSGtzanVoT0xKRHRkQXNma24zaUlncXNBSVN2Nk9uX1FEdFMzSzE1WGVJWUt3NGplcHNtRlBLWlNCUmVMVVBfYjJQQWVNYkFwMWc5SmRhbGMtY2dVaHNpQ3B0b19PTW1OZ0ZjNUpQTWRnNUJ3My16T0EzSmFyQ0tXNUNZVmEwT25SRENrLWRheTdMWQ?oc=5",
-   "quelle": "Spiegel",
-   "datum": "2026-12-23T08:00:00Z",
-   "markiert": false
-  },
-  {
-   "titel": "\"War abzusehen, dass es kommt\": Biobauer will Altmark nach Siegmund-Wahl verlassen",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVlsVVBfOG5weVd5TWdVTGxKMXE2NU5lNG9ZV3ExbFNNRkRKUzB4T1p2cU5LdFdSTEQ3aGtvWGRpRXBIRktxS2RzQ0Z2R2VuWW5DSmlkVFUtQ3VTRk1Ec1pFbzNYcjBKYW5SOUswUDIxa1JkMVRybUxYNnVUVlYteTN6OEpGc2dZZkVFb3VQRlRoNkx2YlRCMF9QV0FxOER0VGtBTi1ieGg4d2VhUVNidGcxX1FJMGJDVWdfcFFHdmMyZnJlS0JR?oc=5",
-   "quelle": "MDR.de",
-   "datum": "2026-12-23T08:00:00Z",
-   "markiert": true
-  },
-  {
-   "titel": "Sachsen-Anhalt: AfD-Justizminister heuert verurteilten Gewalttäter an",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0hOeWloVTlaQkh1V2tYZ3FrTkRBVnhuSzg1dzByTzJoTXpveDJoaUF0dW8yMnlJU0dPZTdWU05sVDhsZ0hMODVLc1RfZEMxWUJQMkdKVFJmU29KYTlhV3FZUXFSZ193N0JPcXZscU1vZktuQW9zampLbUZlWlQyeGZKVlU0ank4ZU43TXNBQTVXQURCdFdNb1E4a2REb3FKcFQ2Yzg4Unk4WVVYNzNUd09RZndLMHlveEpQYk5McXEwR1BCc2RxQnkyS284blNUcVdlcEQ3UEVMNDJOUXpxTjNFNW0?oc=5",
-   "quelle": "T-Online",
-   "datum": "2026-12-23T08:00:00Z",
    "markiert": false
   }
  ]
